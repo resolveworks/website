@@ -4,7 +4,6 @@
   --color-gray: #a5a5a5;
   --text-color-dark: #000000;
   --text-color-light: #ffffff;
-  --shadow-light: 0 0 1em var(--color-light), 0 0 2em var(--color-light);
   --shadow-dark: 0 0 1em var(--color-dark), 0 0 2em var(--color-dark);
 
   --color-primary: #0077b2;
@@ -243,10 +242,6 @@ body > footer > * {
   margin-top: 1rem;
 }
 
-.hero-block > p.hero-cta {
-  text-shadow: none;
-}
-
 .hero-block > p > a:visited,
 .hero-block > p > a {
   color: var(--text-color-light);
@@ -258,16 +253,6 @@ body > footer > * {
   border-radius: 0.25rem;
   transition: background-color 0.05s ease;
   padding: 1rem 2rem 1rem 1.5rem;
-  position: relative;
-}
-
-.hero-block > p > a::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  border-radius: inherit;
-  box-shadow: var(--shadow-light);
-  z-index: -1;
 }
 
 .hero-block > p > a:hover,
@@ -301,9 +286,6 @@ body > footer > * {
   z-index: 1;
 }
 
-.section-light {
-  text-shadow: var(--shadow-light);
-}
 .section-dark {
   background: var(--color-dark);
   color: var(--text-color-light);
@@ -352,7 +334,6 @@ footer.section a:hover {
 
 body > nav > .site-name {
   color: var(--color-gray);
-  text-shadow: var(--shadow-light);
 }
 
 body > nav > .site-name:hover {
