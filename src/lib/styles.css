@@ -208,22 +208,6 @@ body > footer > * {
   pointer-events: none;
 }
 
-.visualization-container > .visualization > svg {
-  width: 100%;
-  height: 100%;
-}
-
-/* Visualization Node and Edge Styles */
-.visualization line {
-  stroke: #d5d5d5;
-  transition: stroke-opacity 0.2s ease;
-}
-
-.visualization circle {
-  stroke: var(--color-light);
-  cursor: pointer;
-}
-
 /* Tooltip */
 .tooltip {
   position: fixed;
@@ -436,11 +420,6 @@ footer.section > a.site-name:hover {
   align-items: start;
 }
 
-.home-page .visualization-container > .visualization,
-.article-page .visualization-container > .visualization {
-  filter: brightness(1.2) blur(0.35rem);
-}
-
 /* Related articles (article page): dt un-bolded to match the homepage's
    latest-articles list */
 .related-articles dt {
@@ -473,38 +452,8 @@ footer.section > a.site-name:hover {
    Tablet (768px)
    ========================================================================== */
 @media (min-width: 768px) {
-  .home-page .visualization-container > .visualization,
-  .article-page .visualization-container > .visualization {
-    filter: none;
+  .visualization-container > .visualization {
     pointer-events: auto;
-  }
-
-  .section.section-hero > .hero-block > p.tagline {
-    position: relative;
-  }
-
-  .home-page .section.section-hero > .hero-block > p.tagline::before,
-  .home-page .section:nth-child(2) > *:nth-child(1)::before,
-  .article-page .section.section-hero > .hero-block > p.tagline::before,
-  .article-page .section:nth-child(1) > *:nth-child(1)::before {
-    content: "";
-    position: absolute;
-    inset: -25rem -32rem;
-    backdrop-filter: brightness(1.2) blur(0.35rem);
-    mask-image: radial-gradient(
-      ellipse closest-side at center,
-      #fff 40%,
-      transparent 100%
-    );
-    z-index: -1;
-    pointer-events: none;
-  }
-
-  .home-page .section:nth-child(2) > *:nth-child(1)::before {
-    bottom: -100vh !important;
-  }
-  .article-page .section:nth-child(1) > *:nth-child(1)::before {
-    bottom: -200vh !important;
   }
 
   .article-page article .section > * {

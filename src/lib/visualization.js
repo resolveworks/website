@@ -5,6 +5,7 @@ import * as d3 from 'd3';
 export class EmbeddingVisualization {
   constructor(container, data) {
     this.container = container;
+    this.background = !!container.closest(".visualization-container");
     this.nodes = data.nodes || [];
     this.edges = data.edges || [];
     this.hue = data.hue ?? 200;
@@ -33,14 +34,12 @@ export class EmbeddingVisualization {
   }
 
   getNodeRadius(z) {
-    const baseSize = this.getBaseSize();
-    const minRadius = baseSize * 0.0075;
-    const maxRadius = baseSize * 0.025;
-    return minRadius + z * (maxRadius - minRadius);
+    const scale = this.background ? 0.8 : 1;
+    return this.getBaseSize() * scale * (0.0075 + 0.0175 * z);
   }
 
   getStrokeWidth() {
-    return this.getBaseSize() * 0.0012;
+    return this.getBaseSize() * (this.background ? 0.0008 : 0.0012);
   }
 
   positionTooltip(tooltip, event) {
@@ -68,21 +67,19 @@ export class EmbeddingVisualization {
       .attr("preserveAspectRatio", "xMidYMid meet");
   }
 
-  getNodeColor(position) {
-    // Interpolate between colors based on position in article
-    // Uses content-derived hue as centerpoint with a 90° spread
-    const hueSpread = 90;
-    const currentHue = this.hue - hueSpread / 2 + position * hueSpread;
-    return d3.hsl(currentHue, 0.5, 0.55).clamp().formatHex();
+  getNodeColor({ position, z }, highlighted = false) {
+    // Sentence order sets the hue; depth changes lightness without changing the palette.
+    const hue = this.hue + (position - 0.5) * 90;
+    if (!this.background) return d3.hsl(hue, 0.5, 0.55).formatHex();
+    const lightness = highlighted ? 0.52 : 0.76 - 0.14 * z;
+    return d3.hsl(hue, 0.65, lightness).formatHex();
   }
 
   render() {
     if (!this.svg || this.nodes.length === 0) return;
 
-    // Calculate padding to ensure nodes with strokes stay within bounds
-    const maxRadius = this.getNodeRadius(1); // z=1 gives max radius
     const strokeWidth = this.getStrokeWidth();
-    const padding = maxRadius + strokeWidth / 2;
+    const padding = this.getNodeRadius(1) + strokeWidth / 2;
 
     const xScale = d3
       .scaleLinear()
@@ -102,20 +99,8 @@ export class EmbeddingVisualization {
     // Build node lookup for edges
     const nodeById = new Map(this.nodes.map((n) => [n.id, n]));
 
-    // Base edge opacity from connection strength (0-1, set by the generator)
-    const edgeOpacity = (d) => 0.35 + 0.65 * (d.strength ?? 1);
-
-    // Adjacency for hover highlighting: node id -> incident edges
-    const adjacency = new Map(
-      this.nodes.map((n) => [n.id, { edges: new Set() }])
-    );
-    for (const e of this.edges) {
-      adjacency.get(e.source).edges.add(e);
-      adjacency.get(e.target).edges.add(e);
-    }
-
-    // Draw edges using precomputed strengths. Opacity via style (not attr)
-    // so the CSS transition applies on hover.
+    const maxOpacity = this.background ? 0.55 : 1;
+    const edgeOpacity = (d) => (0.35 + 0.65 * (d.strength ?? 1)) * maxOpacity;
     const lines = g
       .selectAll("line")
       .data(this.edges)
@@ -125,41 +110,38 @@ export class EmbeddingVisualization {
       .attr("y1", (d) => yScale(nodeById.get(d.source).y))
       .attr("x2", (d) => xScale(nodeById.get(d.target).x))
       .attr("y2", (d) => yScale(nodeById.get(d.target).y))
-      .attr("stroke-width", this.getStrokeWidth())
-      .style("stroke-opacity", edgeOpacity);
+      .attr("stroke", this.background ? "#a5a5a5" : "#d5d5d5")
+      .attr("stroke-width", strokeWidth)
+      .attr("stroke-opacity", edgeOpacity);
 
-    // Draw nodes (sorted by z so larger nodes appear in front)
-    const sortedNodes = [...this.nodes].sort((a, b) => a.z - b.z);
-    const nodeGroups = g
-      .selectAll("g.node")
-      .data(sortedNodes)
-      .enter()
-      .append("g")
+    // Paint back to front so overlap agrees with depth.
+    const dots = g
+      .selectAll("circle")
+      .data([...this.nodes].sort((a, b) => a.z - b.z))
+      .join("circle")
       .attr("class", "node")
-      .attr("transform", (d) => `translate(${xScale(d.x)}, ${yScale(d.y)})`);
-
-    // Node circles with z-based radius
-    nodeGroups
-      .append("circle")
+      .attr("cx", (d) => xScale(d.x))
+      .attr("cy", (d) => yScale(d.y))
       .attr("r", (d) => this.getNodeRadius(d.z))
-      .attr("fill", (d) => this.getNodeColor(d.position))
-      .attr("stroke-width", this.getStrokeWidth());
+      .attr("fill", (d) => this.getNodeColor(d))
+      .attr("stroke", "var(--color-light)")
+      .attr("stroke-width", strokeWidth)
+      .attr("cursor", "pointer");
 
-    // Tooltips on hover (kept on the instance so destroy() can remove them)
-    this.tooltip = null;
+    const highlight = (node, active) => {
+      const neighbours = new Set([node.id]);
+      lines.filter((e) => e.source === node.id || e.target === node.id)
+        .each((e) => neighbours.add(e.source).add(e.target))
+        .attr("stroke-opacity", active ? 1 : edgeOpacity)
+        .attr("stroke-width", active ? strokeWidth * 2 : strokeWidth);
+      dots.filter((d) => neighbours.has(d.id))
+        .attr("fill", (d) => this.getNodeColor(d, active))
+        .attr("stroke", (d) => active && d === node ? "var(--color-dark)" : "var(--color-light)");
+    };
 
-    nodeGroups
+    dots
       .on("mouseenter", (event, d) => {
-        d3.select(event.currentTarget)
-          .select("circle")
-          .attr("r", this.getNodeRadius(d.z) + 4);
-        // Highlight the node's connections while leaving all nodes fully opaque.
-        const { edges } = adjacency.get(d.id);
-        lines
-          .style("stroke-opacity", (e) => (edges.has(e) ? 1 : 0.04))
-          .attr("stroke-width", (e) =>
-            edges.has(e) ? this.getStrokeWidth() * 1.8 : this.getStrokeWidth()
-          );
+        highlight(d, true);
         this.tooltip = d3
           .select("body")
           .append("div")
@@ -173,12 +155,7 @@ export class EmbeddingVisualization {
         }
       })
       .on("mouseleave", (event, d) => {
-        d3.select(event.currentTarget)
-          .select("circle")
-          .attr("r", this.getNodeRadius(d.z));
-        lines
-          .style("stroke-opacity", edgeOpacity)
-          .attr("stroke-width", this.getStrokeWidth());
+        highlight(d, false);
         if (this.tooltip) {
           this.tooltip.remove();
           this.tooltip = null;
