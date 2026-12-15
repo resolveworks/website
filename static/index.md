@@ -45,24 +45,6 @@ Fifteen years of production work keeps circling back to the same set of capabili
 
     I continuously experiment. The field changes, so I change with it. Curiosity drives me to explore how new technology can move us forward.
 
-## From roadmap to rollout
-
-1.  **Find the hard part**
-
-    Every project has one. We go there first, with real data.
-
-2.  **Try the smallest useful thing**
-
-    A prototype that does something real, within weeks.
-
-3.  **Learn where it breaks**
-
-    Real users, real edge cases. What did we miss?
-
-4.  **Make it boring**
-
-    Tested, monitored, documented: software you can run without me.
-
 ## Current work
 
 - **Project** — [PoliLoom](https://loom.everypolitician.org), part of [EveryPolitician](https://everypolitician.org/): structuring politicians' data for investigators and the accountability sector.

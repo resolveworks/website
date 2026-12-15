@@ -5165,1556 +5165,1368 @@
     "nodes": [
       {
         "id": 0,
-        "x": 0.5522630678029674,
-        "y": 0.4729903369648892,
-        "z": 0.026590870321517256,
+        "x": 0.6099726713087247,
+        "y": 0.6857953978212601,
+        "z": 0.8658820877495855,
         "text": "Something resembling a plan.",
         "position": 0
       },
       {
         "id": 1,
-        "x": 0.07453502948145307,
-        "y": 0.44800810729492546,
-        "z": 0.6138449602192773,
+        "x": 0.8462324129592719,
+        "y": 0.9415568248149662,
+        "z": 0.6445597987564585,
         "text": "Every engagement starts with the best plan we can make — and the near-certainty that real data will punch holes in it.",
-        "position": 0.00819672131147541
+        "position": 0.009009009009009009
       },
       {
         "id": 2,
-        "x": 0.004158231907962937,
-        "y": 0.36318629460289087,
-        "z": 0.2890706606271213,
+        "x": 0.7744857676426704,
+        "y": 0.8613943770087875,
+        "z": 0.9138190788232821,
         "text": "What stays fixed is how I work: in the open, in small pieces, with you close enough to steer.",
-        "position": 0.01639344262295082
+        "position": 0.018018018018018018
       },
       {
         "id": 3,
-        "x": 0.49133525629344016,
-        "y": 0.20049692465473704,
-        "z": 0.05215883486743459,
+        "x": 0.10018920028244806,
+        "y": 0.5337322788357183,
+        "z": 0.8735379776232772,
         "text": "Show, don't tell.",
-        "position": 0.02459016393442623
+        "position": 0.02702702702702703
       },
       {
         "id": 4,
-        "x": 0.14082415874125712,
-        "y": 0.5134928073738897,
-        "z": 0.45963721545499053,
+        "x": 0.7946446281453043,
+        "y": 0.9772750561271314,
+        "z": 0.715306560466402,
         "text": "You judge working software running against your data, early enough that changing course is still cheap.",
-        "position": 0.03278688524590164
+        "position": 0.036036036036036036
       },
       {
         "id": 5,
-        "x": 0.660059904669627,
-        "y": 0.27595697952318105,
-        "z": 0.08654009726676953,
+        "x": 0.23666807635689144,
+        "y": 0.5011342992390647,
+        "z": 0.8462881495605861,
         "text": "Dead ends included.",
-        "position": 0.040983606557377046
+        "position": 0.04504504504504504
       },
       {
         "id": 6,
-        "x": 0.08616031045131965,
-        "y": 0.29444128155122723,
-        "z": 0.30285839986489016,
+        "x": 0.5654754198724008,
+        "y": 0.9718864222114204,
+        "z": 0.7827795655448647,
         "text": "I write down what didn't work and why.",
-        "position": 0.04918032786885246
+        "position": 0.05405405405405406
       },
       {
         "id": 7,
-        "x": 0.5405034648610832,
-        "y": 0.49824155345771853,
-        "z": 0.7283570774639899,
+        "x": 0.37004134345361345,
+        "y": 0.6379590502557371,
+        "z": 0.4056026970245703,
         "text": "Read the PoliLoom devlog to see what that looks like.",
-        "position": 0.05737704918032787
+        "position": 0.06306306306306306
       },
       {
         "id": 8,
-        "x": 0.5313321979898206,
-        "y": 0.16836711680252836,
-        "z": 0,
+        "x": 0.1640220440467191,
+        "y": 0.511651766210779,
+        "z": 0.9165278787772236,
         "text": "You keep the keys.",
-        "position": 0.06557377049180328
+        "position": 0.07207207207207207
       },
       {
         "id": 9,
-        "x": 0.33198189023784946,
-        "y": 0.46865140846633074,
-        "z": 0.32160223082029965,
+        "x": 0.824261326054252,
+        "y": 0.789036661150174,
+        "z": 0.5328980268154092,
         "text": "Code, documentation, and a team that understands what's running.",
-        "position": 0.07377049180327869
+        "position": 0.08108108108108109
       },
       {
         "id": 10,
-        "x": 0.03598792648906194,
-        "y": 0.43773660230829037,
-        "z": 0.341124338853126,
+        "x": 0.7636330507901894,
+        "y": 0.7426914520439947,
+        "z": 0.8230170626751911,
         "text": "Built to hand over, not to be needed.",
-        "position": 0.08196721311475409
+        "position": 0.09009009009009009
       },
       {
         "id": 11,
-        "x": 0,
-        "y": 0.444954516763135,
-        "z": 0.3224184588034692,
+        "x": 0.8778238988954633,
+        "y": 0.9470546906793688,
+        "z": 0.7687962162751716,
         "text": "Fifteen years of production work keeps circling back to the same set of capabilities:",
-        "position": 0.09016393442622951
+        "position": 0.0990990990990991
       },
       {
         "id": 12,
-        "x": 0.440679679964498,
-        "y": 0.36537753253913174,
-        "z": 0.8604321295005388,
+        "x": 0.5933015918647528,
+        "y": 0.5468968964463669,
+        "z": 0.18306349219362233,
         "text": "AI agents & search",
-        "position": 0.09836065573770492
+        "position": 0.10810810810810811
       },
       {
         "id": 13,
-        "x": 0.43794561880778865,
-        "y": 0.45361242299377846,
-        "z": 0.8746954080147163,
+        "x": 0.49325268312760256,
+        "y": 0.6911813769350943,
+        "z": 0.19718559847529687,
         "text": "Structured facts from unstructured documents, and agents that do the research.",
-        "position": 0.10655737704918032
+        "position": 0.11711711711711711
       },
       {
         "id": 14,
-        "x": 0.3777196584786936,
-        "y": 0.30257562708580493,
-        "z": 0.96898239727419,
+        "x": 0.6195193376976114,
+        "y": 0.5671149345929708,
+        "z": 0.06380547990574334,
         "text": "Underneath both is hybrid search, reconciling records across sources and languages over millions of entities.",
-        "position": 0.11475409836065574
+        "position": 0.12612612612612611
       },
       {
         "id": 15,
-        "x": 0.16724755941397068,
-        "y": 0.6890255243598818,
-        "z": 0.5864956285475327,
+        "x": 0.7773089767825769,
+        "y": 0.7751950742205136,
+        "z": 0.30584948939270207,
         "text": "Interfaces for working with data",
-        "position": 0.12295081967213115
+        "position": 0.13513513513513514
       },
       {
         "id": 16,
-        "x": 0.2803149508917769,
-        "y": 0.6196515403867515,
-        "z": 0.5781919806480081,
+        "x": 0.7676891262630517,
+        "y": 0.6492708857388326,
+        "z": 0.44669801395236963,
         "text": "Review screens, research tools, search frontends: interfaces where people judge, correct and explore.",
-        "position": 0.13114754098360656
+        "position": 0.14414414414414414
       },
       {
         "id": 17,
-        "x": 0.10346968579410411,
-        "y": 0.376251734981423,
-        "z": 0.5489965859846989,
+        "x": 0.7533696686773753,
+        "y": 0.9306778205131652,
+        "z": 0.5450677346644102,
         "text": "Built for people whose work depends on the data being right.",
-        "position": 0.13934426229508196
+        "position": 0.15315315315315314
       },
       {
         "id": 18,
-        "x": 0.6058377654683543,
-        "y": 0.47182468940128663,
-        "z": 0.3868050478113322,
+        "x": 0.6410723288318262,
+        "y": 0.47068009190090315,
+        "z": 0.7706090208704571,
         "text": "The full stack",
-        "position": 0.14754098360655737
+        "position": 0.16216216216216217
       },
       {
         "id": 19,
-        "x": 0.17154716123857575,
-        "y": 0.7466655189210967,
-        "z": 0.5290770417565497,
+        "x": 0.9172699418752238,
+        "y": 0.7414710851679709,
+        "z": 0.43507173913819486,
         "text": "Database, pipelines, API, the interface people work with, and the servers it runs on—auth, backups, deploys and monitoring included.",
-        "position": 0.1557377049180328
+        "position": 0.17117117117117117
       },
       {
         "id": 20,
-        "x": 0.676340155380981,
-        "y": 0.18211410419788096,
-        "z": 0.11621989854934282,
+        "x": 0.2610049113118373,
+        "y": 0.5731842733409431,
+        "z": 0.7501009733181805,
         "text": "Stay up to date",
-        "position": 0.16393442622950818
+        "position": 0.18018018018018017
       },
       {
         "id": 21,
-        "x": 0.12183557838267209,
-        "y": 0.3432452492770387,
-        "z": 0.11083273965465876,
+        "x": 0.42912333252432655,
+        "y": 0.690268650152965,
+        "z": 0.9706574141574918,
         "text": "I continuously experiment.",
-        "position": 0.1721311475409836
+        "position": 0.1891891891891892
       },
       {
         "id": 22,
-        "x": 0.08190507631915415,
-        "y": 0.3427278036225804,
-        "z": 0.16802501086712782,
+        "x": 0.46047040862652344,
+        "y": 0.7171950177088889,
+        "z": 1,
         "text": "The field changes, so I change with it.",
-        "position": 0.18032786885245902
+        "position": 0.1981981981981982
       },
       {
         "id": 23,
-        "x": 0.2497393996334779,
-        "y": 0.37026946963476814,
-        "z": 0.12198190050852845,
+        "x": 0.4367193346301173,
+        "y": 0.7679478777016006,
+        "z": 0.9949376233429886,
         "text": "Curiosity drives me to explore how new technology can move us forward.",
-        "position": 0.1885245901639344
+        "position": 0.2072072072072072
       },
       {
         "id": 24,
-        "x": 0.6988553005031926,
-        "y": 0.48868188431087023,
-        "z": 0.1721712629665665,
-        "text": "From roadmap to rollout",
-        "position": 0.19672131147540983
+        "x": 0.4387032285085712,
+        "y": 0.5612776291622564,
+        "z": 0.9467162658044471,
+        "text": "Current work",
+        "position": 0.21621621621621623
       },
       {
         "id": 25,
-        "x": 0.4569282717311677,
-        "y": 0.2931109939707376,
-        "z": 0.14353110470480457,
-        "text": "Find the hard part",
-        "position": 0.20491803278688525
+        "x": 0.30476614982159655,
+        "y": 0.5781602634248575,
+        "z": 0.29067370451764324,
+        "text": "PoliLoom, part of EveryPolitician: structuring politicians' data for investigators and the accountability sector.",
+        "position": 0.22522522522522523
       },
       {
         "id": 26,
-        "x": 0.12195018445311247,
-        "y": 0.4607478254937653,
-        "z": 0.08295446847098234,
-        "text": "Every project has one.",
-        "position": 0.21311475409836064
+        "x": 0.15449170263583636,
+        "y": 0.4130588746368978,
+        "z": 0.8134279077593466,
+        "text": "OpenSanctions",
+        "position": 0.23423423423423423
       },
       {
         "id": 27,
-        "x": 0.13847728914356933,
-        "y": 0.5021196579761608,
-        "z": 0.6380677316291967,
-        "text": "We go there first, with real data.",
-        "position": 0.22131147540983606
+        "x": 0.28030722227128785,
+        "y": 0.38093773218650945,
+        "z": 0.4395915261482002,
+        "text": "Project lead, EveryPolitician (2025–present)",
+        "position": 0.24324324324324326
       },
       {
         "id": 28,
-        "x": 0.5213602867523485,
-        "y": 0.4098199956731825,
-        "z": 0.07984341216275506,
-        "text": "Try the smallest useful thing",
-        "position": 0.22950819672131148
+        "x": 0.1763126312921102,
+        "y": 0.8080753984533489,
+        "z": 0.7458539936652859,
+        "text": "The problem",
+        "position": 0.25225225225225223
       },
       {
         "id": 29,
-        "x": 0.059137833085655504,
-        "y": 0.6500896994907774,
-        "z": 0.2194803538083539,
-        "text": "A prototype that does something real, within weeks.",
-        "position": 0.23770491803278687
+        "x": 0.34824751673133103,
+        "y": 0.5256674420401949,
+        "z": 0.24752622851527675,
+        "text": "Assemble and verify structured politician data from Wikipedia/Wikidata and the wider web, across languages, ensuring provenance, correctness, and scale.",
+        "position": 0.26126126126126126
       },
       {
         "id": 30,
-        "x": 0.48714702635952994,
-        "y": 0.3622708824135923,
-        "z": 0.19355851408365815,
-        "text": "Learn where it breaks",
-        "position": 0.2459016393442623
+        "x": 0.09334388615237284,
+        "y": 0.5317740778761452,
+        "z": 0.676055748032344,
+        "text": "Solution highlights",
+        "position": 0.2702702702702703
       },
       {
         "id": 31,
-        "x": 0.23097629744093626,
-        "y": 0.5031472414172118,
-        "z": 0.6116084421673799,
-        "text": "Real users, real edge cases.",
-        "position": 0.2540983606557377
+        "x": 0.6382371748371866,
+        "y": 0.5823011471428061,
+        "z": 0.04295439333550283,
+        "text": "Two-stage extraction pipeline: LLM extracts free-text positions → hybrid search maps to existing entities → LLM reconciles.",
+        "position": 0.27927927927927926
       },
       {
         "id": 32,
-        "x": 0.40526853078080444,
-        "y": 0.18014973732792325,
-        "z": 0.11507062902764877,
-        "text": "What did we miss?",
-        "position": 0.26229508196721313
+        "x": 0.6001668330076328,
+        "y": 0.5393274363608161,
+        "z": 0.08577777669070057,
+        "text": "Fast hybrid search: Meilisearch with OpenAI embeddings for combined semantic and lexical entity matching",
+        "position": 0.2882882882882883
       },
       {
         "id": 33,
-        "x": 0.5776594678564424,
-        "y": 0.33993475723074595,
-        "z": 0.06690509905638423,
-        "text": "Make it boring",
-        "position": 0.27049180327868855
+        "x": 0.4179688955214383,
+        "y": 0.48497752448095643,
+        "z": 0.2812819606972369,
+        "text": "Source verification: web sources archived as MHTML via Playwright and reviewed through a FastAPI + Next.js confirmation UI",
+        "position": 0.2972972972972973
       },
       {
         "id": 34,
-        "x": 0.2767627244927587,
-        "y": 0.5023042926898362,
-        "z": 0.4143460850622418,
-        "text": "Tested, monitored, documented: software you can run without me.",
-        "position": 0.2786885245901639
+        "x": 0.4262321093142424,
+        "y": 0.610272399994742,
+        "z": 0.021405114810902338,
+        "text": "Receipts: Every extracted fact links to the exact sentence in the archived source page, highlighted for the evaluator.",
+        "position": 0.3063063063063063
       },
       {
         "id": 35,
-        "x": 0.5993717507627847,
-        "y": 0.17578844419094458,
-        "z": 0.3064206435337011,
-        "text": "Current work",
-        "position": 0.28688524590163933
+        "x": 0.394920702660327,
+        "y": 0.5507025610305769,
+        "z": 0.09255502501052315,
+        "text": "Upstream: Confirmed statements are pushed to Wikidata on the evaluator's behalf.",
+        "position": 0.3153153153153153
       },
       {
         "id": 36,
-        "x": 0.6286948221383039,
-        "y": 0.42245169224726875,
-        "z": 0.760782969327331,
-        "text": "PoliLoom, part of EveryPolitician: structuring politicians' data for investigators and the accountability sector.",
-        "position": 0.29508196721311475
+        "x": 0.4974471953969939,
+        "y": 0.6003212451395943,
+        "z": 0,
+        "text": "It learns: Rejected statements feed back into improving the extraction.",
+        "position": 0.32432432432432434
       },
       {
         "id": 37,
-        "x": 0.7483727059666657,
-        "y": 0.06830871817928592,
-        "z": 0.2726798689647532,
-        "text": "OpenSanctions",
-        "position": 0.30327868852459017
+        "x": 0.5618400792110113,
+        "y": 0.6193031689562218,
+        "z": 0.02179253487612756,
+        "text": "LLM entity reconciliation actually works well, and with human-in-the-loop verification, it's both accurate and accountable.",
+        "position": 0.3333333333333333
       },
       {
         "id": 38,
-        "x": 0.7023710874452513,
-        "y": 0.4489815936253846,
-        "z": 0.6501325422780501,
-        "text": "Project lead, EveryPolitician (2025–present)",
-        "position": 0.3114754098360656
+        "x": 0.4301763114162747,
+        "y": 0.7095493630266078,
+        "z": 0.47574947386041283,
+        "text": "Read the devlog, or the Wikimedia Deutschland interview about the project.",
+        "position": 0.34234234234234234
       },
       {
         "id": 39,
-        "x": 0.34106585104812415,
-        "y": 0.019577736083340194,
-        "z": 0.23462435481930619,
-        "text": "The problem",
-        "position": 0.319672131147541
+        "x": 0.4939402927602171,
+        "y": 0.8930791660320202,
+        "z": 0.702480849508416,
+        "text": "The Kolkhoz & Pravda projects ask the next question: can the same ideas work on any page — and how do you find the pages worth reading?",
+        "position": 0.35135135135135137
       },
       {
         "id": 40,
-        "x": 0.6203835380393488,
-        "y": 0.387327077292552,
-        "z": 0.8721457074849291,
-        "text": "Assemble and verify structured politician data from Wikipedia/Wikidata and the wider web, across languages, ensuring provenance, correctness, and scale.",
-        "position": 0.32786885245901637
+        "x": 0.16970624795205277,
+        "y": 0.6249251263455402,
+        "z": 0.9370064616195622,
+        "text": "Writing & speaking",
+        "position": 0.36036036036036034
       },
       {
         "id": 41,
-        "x": 0.4671684223083387,
-        "y": 0.2267538176818579,
-        "z": 0.16465228789208486,
-        "text": "Solution highlights",
-        "position": 0.3360655737704918
+        "x": 0.5015268756855582,
+        "y": 0.9316863046211736,
+        "z": 0.8273819892207015,
+        "text": "I think in public — essays on this site, talks at conferences and meetups.",
+        "position": 0.36936936936936937
       },
       {
         "id": 42,
-        "x": 0.46023312259337684,
-        "y": 0.3707703082567513,
-        "z": 0.9437262628663828,
-        "text": "Two-stage extraction pipeline: LLM extracts free-text positions → hybrid search maps to existing entities → LLM reconciles.",
-        "position": 0.3442622950819672
+        "x": 0.02414172509608877,
+        "y": 0.6139034671647194,
+        "z": 0.7756550972120861,
+        "text": "Latest articles",
+        "position": 0.3783783783783784
       },
       {
         "id": 43,
-        "x": 0.4294330333503079,
-        "y": 0.2836788196020504,
-        "z": 0.974384043288572,
-        "text": "Fast hybrid search: Meilisearch with OpenAI embeddings for combined semantic and lexical entity matching",
-        "position": 0.3524590163934426
+        "x": 0.6536331202715349,
+        "y": 0.5086673575866995,
+        "z": 0.7732172873189993,
+        "text": "Build your own",
+        "position": 0.38738738738738737
       },
       {
         "id": 44,
-        "x": 0.40105636906688846,
-        "y": 0.5736585194776519,
-        "z": 0.6175813249692185,
-        "text": "Source verification: web sources archived as MHTML via Playwright and reviewed through a FastAPI + Next.js confirmation UI",
-        "position": 0.36065573770491804
+        "x": 0.07923987488474955,
+        "y": 0.0005207744523172774,
+        "z": 0.7793358248945562,
+        "text": "October 29, 2026",
+        "position": 0.3963963963963964
       },
       {
         "id": 45,
-        "x": 0.4649731434225742,
-        "y": 0.4996488965629693,
-        "z": 0.8863843795284246,
-        "text": "Receipts: Every extracted fact links to the exact sentence in the archived source page, highlighted for the evaluator.",
-        "position": 0.36885245901639346
+        "x": 0.10729277859245183,
+        "y": 0.7190254725010633,
+        "z": 0.7692402417236486,
+        "text": "Reasoning matters",
+        "position": 0.40540540540540543
       },
       {
         "id": 46,
-        "x": 0.5549801262305313,
-        "y": 0.4637601844025322,
-        "z": 0.877803550836855,
-        "text": "Upstream: Confirmed statements are pushed to Wikidata on the evaluator's behalf.",
-        "position": 0.3770491803278688
+        "x": 0.11160713979279502,
+        "y": 0,
+        "z": 0.7708065873054075,
+        "text": "September 3, 2026",
+        "position": 0.4144144144144144
       },
       {
         "id": 47,
-        "x": 0.5093142201760309,
-        "y": 0.4483227451034799,
-        "z": 0.9159553958881357,
-        "text": "It learns: Rejected statements feed back into improving the extraction.",
-        "position": 0.38524590163934425
+        "x": 0.4376574513253715,
+        "y": 0.5563286861003125,
+        "z": 0.844984097668691,
+        "text": "Everything in its place",
+        "position": 0.42342342342342343
       },
       {
         "id": 48,
-        "x": 0.3395800392652212,
-        "y": 0.3014850911055723,
-        "z": 0.9004731779566699,
-        "text": "LLM entity reconciliation actually works well, and with human-in-the-loop verification, it's both accurate and accountable.",
-        "position": 0.39344262295081966
+        "x": 0.027271206898842944,
+        "y": 0.016936855628419307,
+        "z": 0.7473165514547389,
+        "text": "August 26, 2026",
+        "position": 0.43243243243243246
       },
       {
         "id": 49,
-        "x": 0.526139507584943,
-        "y": 0.46961868556637937,
-        "z": 0.7346546768165114,
-        "text": "Read the devlog, or the Wikimedia Deutschland interview about the project.",
-        "position": 0.4016393442622951
+        "x": 0.4482604086970719,
+        "y": 0.504465471870673,
+        "z": 0.547840590660321,
+        "text": "Pi is a really nice agent",
+        "position": 0.44144144144144143
       },
       {
         "id": 50,
-        "x": 0.0787785913223989,
-        "y": 0.24806400542852822,
-        "z": 0.3647911349450419,
-        "text": "The Kolkhoz & Pravda projects ask the next question: can the same ideas work on any page — and how do you find the pages worth reading?",
-        "position": 0.4098360655737705
+        "x": 0.06329103005108283,
+        "y": 0.05422709313599338,
+        "z": 0.7012573937369887,
+        "text": "July 30, 2026",
+        "position": 0.45045045045045046
       },
       {
         "id": 51,
-        "x": 0.628645809954273,
-        "y": 0.17508172449529727,
-        "z": 0.34331675619249435,
-        "text": "Writing & speaking",
-        "position": 0.4180327868852459
+        "x": 0.6341169257722847,
+        "y": 0.5842183828624761,
+        "z": 0.5913296300306132,
+        "text": "The tool is not the author",
+        "position": 0.4594594594594595
       },
       {
         "id": 52,
-        "x": 0.05286588705010381,
-        "y": 0.28128276062830876,
-        "z": 0.23877388027052301,
-        "text": "I think in public — essays on this site, talks at conferences and meetups.",
-        "position": 0.4262295081967213
+        "x": 0.0860448885750669,
+        "y": 0.01643881219470366,
+        "z": 0.7460299391571135,
+        "text": "April 10, 2026",
+        "position": 0.46846846846846846
       },
       {
         "id": 53,
-        "x": 0.6839767832200253,
-        "y": 0.05259852252232606,
-        "z": 0.20931672379624008,
-        "text": "Latest articles",
-        "position": 0.4344262295081967
+        "x": 0,
+        "y": 0.6148242000602497,
+        "z": 0.7938343641461766,
+        "text": "All articles →",
+        "position": 0.4774774774774775
       },
       {
         "id": 54,
-        "x": 0.3909548072623684,
-        "y": 0.6350880069938487,
-        "z": 0.24504905344474273,
-        "text": "Build your own",
-        "position": 0.4426229508196721
+        "x": 0.09833429873484041,
+        "y": 0.6502129340810311,
+        "z": 0.8767108741574361,
+        "text": "Latest talks",
+        "position": 0.4864864864864865
       },
       {
         "id": 55,
-        "x": 0.9739859925433513,
-        "y": 0.9612701355002196,
-        "z": 0.7026313124588514,
-        "text": "October 29, 2026",
-        "position": 0.45081967213114754
+        "x": 0.44326661168876896,
+        "y": 0.3876028062429769,
+        "z": 0.49092356562718514,
+        "text": "Who is running the world?",
+        "position": 0.4954954954954955
       },
       {
         "id": 56,
-        "x": 0.5314989493152361,
-        "y": 0.001097702601987436,
-        "z": 0.3060506415961052,
-        "text": "Reasoning matters",
-        "position": 0.45901639344262296
+        "x": 0.06577671322513579,
+        "y": 0.05011897340213955,
+        "z": 0.698284878983335,
+        "text": "Wikimania 2026, Paris — with Ada Homolova · July 21, 2026",
+        "position": 0.5045045045045045
       },
       {
         "id": 57,
-        "x": 1,
-        "y": 1,
-        "z": 0.6985118925869661,
-        "text": "September 3, 2026",
-        "position": 0.4672131147540984
+        "x": 0.5646113036333577,
+        "y": 0.5960481704494817,
+        "z": 0.13106216017650263,
+        "text": "Text embeddings: navigating text in high dimensions ↗",
+        "position": 0.5135135135135135
       },
       {
         "id": 58,
-        "x": 0.7324012917629573,
-        "y": 0.31161426806389925,
-        "z": 0.1838479861209709,
-        "text": "Everything in its place",
-        "position": 0.47540983606557374
+        "x": 0.10476746086629986,
+        "y": 0.08653206487925397,
+        "z": 0.6652028147878147,
+        "text": "Dataharvest 2026 — with Ada Homolova · May 31, 2026",
+        "position": 0.5225225225225225
       },
       {
         "id": 59,
-        "x": 0.9964469927238809,
-        "y": 0.9965658254008943,
-        "z": 0.6989701540640944,
-        "text": "August 26, 2026",
-        "position": 0.48360655737704916
+        "x": 0.3896885785933268,
+        "y": 0.5138065282409898,
+        "z": 0.15597123644815486,
+        "text": "PoliLoom: Verification-First AI for Political Data in Wikidata ↗",
+        "position": 0.5315315315315315
       },
       {
         "id": 60,
-        "x": 0.5558543277401468,
-        "y": 0.5706536254432019,
-        "z": 0.2363622700026223,
-        "text": "Pi is a really nice agent",
-        "position": 0.4918032786885246
+        "x": 0.1726750050722332,
+        "y": 0.2657325341700103,
+        "z": 0.49025910249355165,
+        "text": "WikiDataCon 2025 — with Brenna Maeve · November 2, 2025",
+        "position": 0.5405405405405406
       },
       {
         "id": 61,
-        "x": 0.9705444088668143,
-        "y": 0.9557557116431348,
-        "z": 0.6617581049836704,
-        "text": "July 30, 2026",
-        "position": 0.5
+        "x": 0.17670834475847622,
+        "y": 0.5481255374561907,
+        "z": 0.5854747343967837,
+        "text": "Finding connections ↗",
+        "position": 0.5495495495495496
       },
       {
         "id": 62,
-        "x": 0.35932286441321526,
-        "y": 0.4868160479555717,
-        "z": 0.38666221004354473,
-        "text": "The tool is not the author",
-        "position": 0.5081967213114754
+        "x": 0.11557591082122638,
+        "y": 0.22107774398512314,
+        "z": 0.5516675331897898,
+        "text": "Road to NODES 2025 (Neo4j) · September 1, 2025",
+        "position": 0.5585585585585585
       },
       {
         "id": 63,
-        "x": 0.9664239506477718,
-        "y": 0.9517387351863663,
-        "z": 0.6584819307518934,
-        "text": "April 10, 2026",
-        "position": 0.5163934426229508
+        "x": 0.43956382964780055,
+        "y": 0.6382173558743822,
+        "z": 0.20776731115977826,
+        "text": "Finding connections: transform your document collections into a graph visualisation ↗",
+        "position": 0.5675675675675675
       },
       {
         "id": 64,
-        "x": 0.6654802776864589,
-        "y": 0.10858772095053575,
-        "z": 0.1915320846969831,
-        "text": "All articles →",
-        "position": 0.5245901639344263
+        "x": 0.13866656318755766,
+        "y": 0.18414837734750988,
+        "z": 0.5942902326488252,
+        "text": "Dataharvest 2025 — with Lasse Edfast · May 23, 2025",
+        "position": 0.5765765765765766
       },
       {
         "id": 65,
-        "x": 0.6966372752979191,
-        "y": 0.048148271715805636,
-        "z": 0.2571061059186114,
-        "text": "Latest talks",
-        "position": 0.5327868852459017
+        "x": 0.43915980308893093,
+        "y": 0.3573426814767004,
+        "z": 0.5934976463511193,
+        "text": "About Johan",
+        "position": 0.5855855855855856
       },
       {
         "id": 66,
-        "x": 0.47208088982138396,
-        "y": 0.511419845720308,
-        "z": 0.29175243041616544,
-        "text": "Who is running the world?",
-        "position": 0.5409836065573771
+        "x": 0.888857308846097,
+        "y": 0.9942122135083117,
+        "z": 0.5614815396464072,
+        "text": "I am an autodidact software and data engineer with fifteen-plus years of experience, most of it for organizations doing public-interest work.",
+        "position": 0.5945945945945946
       },
       {
         "id": 67,
-        "x": 0.922130043413589,
-        "y": 0.8793204824884215,
-        "z": 0.6185380210414521,
-        "text": "Wikimania 2026, Paris — with Ada Homolova · July 21, 2026",
-        "position": 0.5491803278688525
+        "x": 0.5527627957151571,
+        "y": 0.5903140613363035,
+        "z": 0.9659385762309727,
+        "text": "I work remotely, Europe-focused but global clients welcome.",
+        "position": 0.6036036036036037
       },
       {
         "id": 68,
-        "x": 0.4643835030094432,
-        "y": 0.27400842788252683,
-        "z": 0.9443305056547998,
-        "text": "Text embeddings: navigating text in high dimensions ↗",
-        "position": 0.5573770491803278
+        "x": 0.3341565740600367,
+        "y": 0.5449638202492375,
+        "z": 0.9141780765526496,
+        "text": "Selected experience",
+        "position": 0.6126126126126126
       },
       {
         "id": 69,
-        "x": 0.9498554460416713,
-        "y": 0.9196116768907782,
-        "z": 0.6506186318745144,
-        "text": "Dataharvest 2026 — with Ada Homolova · May 31, 2026",
-        "position": 0.5655737704918032
+        "x": 0.16632393118098274,
+        "y": 0.421463599031898,
+        "z": 0.8009890002350348,
+        "text": "OpenSanctions",
+        "position": 0.6216216216216216
       },
       {
         "id": 70,
-        "x": 0.6006817674569512,
-        "y": 0.3818046561087926,
-        "z": 0.8452790789245452,
-        "text": "PoliLoom: Verification-First AI for Political Data in Wikidata ↗",
-        "position": 0.5737704918032787
+        "x": 0.30090741773366053,
+        "y": 0.39395858726084265,
+        "z": 0.42029086333039944,
+        "text": "Project lead, EveryPolitician (2025–present)",
+        "position": 0.6306306306306306
       },
       {
         "id": 71,
-        "x": 0.8621015530173637,
-        "y": 0.694977303432006,
-        "z": 0.5308455118925549,
-        "text": "WikiDataCon 2025 — with Brenna Maeve · November 2, 2025",
-        "position": 0.5819672131147541
+        "x": 0.1998570988296615,
+        "y": 0.45532867014546047,
+        "z": 0.7750584183420197,
+        "text": "Follow the Money",
+        "position": 0.6396396396396397
       },
       {
         "id": 72,
-        "x": 0.7422908150937638,
-        "y": 0.34597557507154464,
-        "z": 0.34265505383345846,
-        "text": "Finding connections ↗",
-        "position": 0.5901639344262295
+        "x": 0.5662355082529673,
+        "y": 0.4147889783388382,
+        "z": 0.7707967507434964,
+        "text": "Full Stack Developer (2021–2025)",
+        "position": 0.6486486486486487
       },
       {
         "id": 73,
-        "x": 0.8273493352523642,
-        "y": 0.6278994935019918,
-        "z": 0.432538713483276,
-        "text": "Road to NODES 2025 (Neo4j) · September 1, 2025",
-        "position": 0.5983606557377049
+        "x": 0.3314781010136954,
+        "y": 0.39444178112668404,
+        "z": 0.7139848362560792,
+        "text": "Forest.host",
+        "position": 0.6576576576576577
       },
       {
         "id": 74,
-        "x": 0.5189867027816817,
-        "y": 0.30001077069641535,
-        "z": 0.8709293710036687,
-        "text": "Finding connections: transform your document collections into a graph visualisation ↗",
-        "position": 0.6065573770491803
+        "x": 0.2875609387500067,
+        "y": 0.34346804495655886,
+        "z": 0.5304192233224843,
+        "text": "Founder (2017–2021)",
+        "position": 0.6666666666666666
       },
       {
         "id": 75,
-        "x": 0.8819349564484514,
-        "y": 0.782490484233065,
-        "z": 0.5790871248420534,
-        "text": "Dataharvest 2025 — with Lasse Edfast · May 23, 2025",
-        "position": 0.6147540983606558
+        "x": 0.17263253247497135,
+        "y": 0.588398586045021,
+        "z": 0.7407056486538964,
+        "text": "Let's get in touch",
+        "position": 0.6756756756756757
       },
       {
         "id": 76,
-        "x": 0.6568343212607829,
-        "y": 0.6823407088371113,
-        "z": 0.34912861857575106,
-        "text": "About Johan",
-        "position": 0.6229508196721312
+        "x": 0.45285615954977987,
+        "y": 0.3675279715774915,
+        "z": 0.5409509914812403,
+        "text": "https://www.linkedin.com/in/johanschuijt/",
+        "position": 0.6846846846846847
       },
       {
         "id": 77,
-        "x": 0.028123253819278993,
-        "y": 0.43362937298414134,
-        "z": 0.4591158522855724,
-        "text": "I am an autodidact software and data engineer with fifteen-plus years of experience, most of it for organizations doing public-interest work.",
-        "position": 0.6311475409836066
+        "x": 0.42586676660420214,
+        "y": 0.4207256468381262,
+        "z": 0.7128884344065628,
+        "text": "https://fosstodon.org/@monneyboi",
+        "position": 0.6936936936936937
       },
       {
         "id": 78,
-        "x": 0.5423254035704563,
-        "y": 0.24972988510943278,
-        "z": 0.3588634146334487,
-        "text": "I work remotely, Europe-focused but global clients welcome.",
-        "position": 0.639344262295082
+        "x": 0.4770266421528184,
+        "y": 0.45856360411381314,
+        "z": 0.7013397040168509,
+        "text": "https://github.com/monneyboi/",
+        "position": 0.7027027027027027
       },
       {
         "id": 79,
-        "x": 0.5977427381086489,
-        "y": 0.3061951136609967,
-        "z": 0.21402012211626706,
-        "text": "Selected experience",
-        "position": 0.6475409836065574
+        "x": 0.47226805689199913,
+        "y": 0.38699962652238945,
+        "z": 0.6112425641287679,
+        "text": "johan@resolve.works",
+        "position": 0.7117117117117117
       },
       {
         "id": 80,
-        "x": 0.7540388262297097,
-        "y": 0.09823058673296725,
-        "z": 0.28222465547751185,
-        "text": "OpenSanctions",
-        "position": 0.6557377049180327
+        "x": 0.12886164738880118,
+        "y": 0.7760745514459614,
+        "z": 0.7674613365691499,
+        "text": "Frequently asked questions",
+        "position": 0.7207207207207207
       },
       {
         "id": 81,
-        "x": 0.7056092215800523,
-        "y": 0.4436647156358641,
-        "z": 0.6711729779889284,
-        "text": "Project lead, EveryPolitician (2025–present)",
-        "position": 0.6639344262295082
+        "x": 0.2574494122763587,
+        "y": 0.9084052608667,
+        "z": 0.7347359192910177,
+        "text": "What kinds of problems are you best at solving?",
+        "position": 0.7297297297297297
       },
       {
         "id": 82,
-        "x": 0.6992934596721363,
-        "y": 0.3886884686923401,
-        "z": 0.1595888985274162,
-        "text": "Follow the Money",
-        "position": 0.6721311475409836
+        "x": 0.5514604954364919,
+        "y": 0.7374809800167549,
+        "z": 0.18963726138059114,
+        "text": "Data problems where information is scattered, unstructured, or trapped in formats that don't talk to each other.",
+        "position": 0.7387387387387387
       },
       {
         "id": 83,
-        "x": 0.6163047274379106,
-        "y": 0.4490234648130095,
-        "z": 0.453142428253493,
-        "text": "Full Stack Developer (2021–2025)",
-        "position": 0.680327868852459
+        "x": 0.6123125212036702,
+        "y": 0.692181500113597,
+        "z": 0.13677721861998768,
+        "text": "Think: extracting structured facts from thousands of documents, connecting data across systems, or building pipelines that turn messy inputs into something reliable and searchable.",
+        "position": 0.7477477477477478
       },
       {
         "id": 84,
-        "x": 0.6745527890411582,
-        "y": 0.5262622764789072,
-        "z": 0.26054103403204004,
-        "text": "Forest.host",
-        "position": 0.6885245901639344
+        "x": 0.5151685915080384,
+        "y": 0.7085130763564451,
+        "z": 0.9103778829931705,
+        "text": "I strive for simple solutions.",
+        "position": 0.7567567567567568
       },
       {
         "id": 85,
-        "x": 0.7081552508971195,
-        "y": 0.4691702440571613,
-        "z": 0.5195986906038892,
-        "text": "Founder (2017–2021)",
-        "position": 0.6967213114754098
+        "x": 0.31063880839546304,
+        "y": 0.9388251994354454,
+        "z": 0.7272593503053552,
+        "text": "If your problem is better solved with a spreadsheet or a well-written SQL query, I'll tell you that.",
+        "position": 0.7657657657657657
       },
       {
         "id": 86,
-        "x": 0.7388493549338382,
-        "y": 0.24123509680327188,
-        "z": 0.20946302188059424,
-        "text": "Let's get in touch",
-        "position": 0.7049180327868853
+        "x": 0.7352890437009227,
+        "y": 0.8672454026838203,
+        "z": 0.6835242944407368,
+        "text": "How involved does our team need to be?",
+        "position": 0.7747747747747747
       },
       {
         "id": 87,
-        "x": 0.6264284596884065,
-        "y": 0.6642337043756565,
-        "z": 0.3499608211719317,
-        "text": "https://www.linkedin.com/in/johanschuijt/",
-        "position": 0.7131147540983607
+        "x": 0.8713569952419385,
+        "y": 0.8066003451675213,
+        "z": 0.9131980403369088,
+        "text": "More at the start, less over time.",
+        "position": 0.7837837837837838
       },
       {
         "id": 88,
-        "x": 0.6172634665700584,
-        "y": 0.5200350885369582,
-        "z": 0.15092070520495832,
-        "text": "https://fosstodon.org/@monneyboi",
-        "position": 0.7213114754098361
+        "x": 0.6671575377756663,
+        "y": 1,
+        "z": 0.5220139552730785,
+        "text": "Early on I need access to the people who understand the problem—what's painful, what the data looks like, what \"good enough\" means.",
+        "position": 0.7927927927927928
       },
       {
         "id": 89,
-        "x": 0.6217473178898472,
-        "y": 0.5510791575198065,
-        "z": 0.15665663387752318,
-        "text": "https://github.com/monneyboi/",
-        "position": 0.7295081967213115
+        "x": 0.935316308367882,
+        "y": 0.8222592674122389,
+        "z": 0.8861624320539622,
+        "text": "That might be a few hours in the first week or two.",
+        "position": 0.8018018018018018
       },
       {
         "id": 90,
-        "x": 0.5921523574893148,
-        "y": 0.6526798131951371,
-        "z": 0.3173894642419483,
-        "text": "johan@resolve.works",
-        "position": 0.7377049180327869
+        "x": 0.6004944673738416,
+        "y": 0.9395774637566143,
+        "z": 0.8409914886273563,
+        "text": "During prototyping I'll share work frequently and need feedback.",
+        "position": 0.8108108108108109
       },
       {
         "id": 91,
-        "x": 0.4287958907783503,
-        "y": 0,
-        "z": 0.20784978478670268,
-        "text": "Frequently asked questions",
-        "position": 0.7459016393442623
+        "x": 0.7334595504473652,
+        "y": 0.8409802700309773,
+        "z": 0.7685934241855537,
+        "text": "Once we're building for real, involvement drops to occasional check-ins and testing.",
+        "position": 0.8198198198198198
       },
       {
         "id": 92,
-        "x": 0.2744197937467139,
-        "y": 0.051866838488135905,
-        "z": 0.20548298275685875,
-        "text": "What kinds of problems are you best at solving?",
-        "position": 0.7540983606557377
+        "x": 0.8521920329672323,
+        "y": 0.8366957916316483,
+        "z": 0.6993851786732789,
+        "text": "By handover, the goal is that your team understands what's running and can operate it without me.",
+        "position": 0.8288288288288288
       },
       {
         "id": 93,
-        "x": 0.33876610883711644,
-        "y": 0.10936803210514218,
-        "z": 0.3429621675995773,
-        "text": "Data problems where information is scattered, unstructured, or trapped in formats that don't talk to each other.",
-        "position": 0.7622950819672131
+        "x": 0.9538531303332061,
+        "y": 0.822728925794836,
+        "z": 0.8278941032571442,
+        "text": "What does a typical project timeline look like?",
+        "position": 0.8378378378378378
       },
       {
         "id": 94,
-        "x": 0.4623155381347211,
-        "y": 0.3798617130831967,
-        "z": 1,
-        "text": "Think: extracting structured facts from thousands of documents, connecting data across systems, or building pipelines that turn messy inputs into something reliable and searchable.",
-        "position": 0.7704918032786885
+        "x": 0.21890271280051915,
+        "y": 0.8814406158895365,
+        "z": 0.7525517396885445,
+        "text": "It depends entirely on the problem.",
+        "position": 0.8468468468468469
       },
       {
         "id": 95,
-        "x": 0.3876574987132885,
-        "y": 0.31887245189639724,
-        "z": 0.10108995205029277,
-        "text": "I strive for simple solutions.",
-        "position": 0.7786885245901639
+        "x": 1,
+        "y": 0.8077632475117619,
+        "z": 0.4681376830316726,
+        "text": "A small integration might take a few weeks; a complex data pipeline with verification workflows takes months and evolves as we learn what works.",
+        "position": 0.8558558558558559
       },
       {
         "id": 96,
-        "x": 0.26441210796777526,
-        "y": 0.0062148948549436,
-        "z": 0.24286548398556793,
-        "text": "If your problem is better solved with a spreadsheet or a well-written SQL query, I'll tell you that.",
-        "position": 0.7868852459016393
+        "x": 0.8638748781590987,
+        "y": 0.8489081796749406,
+        "z": 0.9237532299055331,
+        "text": "What I can promise: I ship early and often.",
+        "position": 0.8648648648648649
       },
       {
         "id": 97,
-        "x": 0.25420818495609954,
-        "y": 0.3367230588587494,
-        "z": 0.20464381107086596,
-        "text": "How involved does our team need to be?",
-        "position": 0.7950819672131147
+        "x": 0.8686993267648577,
+        "y": 0.8856129043599041,
+        "z": 0.8695933630743553,
+        "text": "You'll see working pieces within the first few weeks, not a big reveal after months of silence.",
+        "position": 0.8738738738738738
       },
       {
         "id": 98,
-        "x": 0.027188497531973856,
-        "y": 0.5816044568135447,
-        "z": 0.2643547675116433,
-        "text": "More at the start, less over time.",
-        "position": 0.8032786885245902
+        "x": 0.727071597322466,
+        "y": 0.492656914560895,
+        "z": 0.6448631101848553,
+        "text": "Who owns the code?",
+        "position": 0.8828828828828829
       },
       {
         "id": 99,
-        "x": 0.07957016660379912,
-        "y": 0.3164863749912751,
-        "z": 0.5413760428620069,
-        "text": "Early on I need access to the people who understand the problem—what's painful, what the data looks like, what \"good enough\" means.",
-        "position": 0.8114754098360656
+        "x": 0.825894543819924,
+        "y": 0.5658771176060008,
+        "z": 0.6803993363618795,
+        "text": "Everything I build for you is yours—code, configurations, documentation.",
+        "position": 0.8918918918918919
       },
       {
         "id": 100,
-        "x": 0.05281757946948733,
-        "y": 0.6898360669032132,
-        "z": 0.24519026779695924,
-        "text": "That might be a few hours in the first week or two.",
-        "position": 0.819672131147541
+        "x": 0.7724950304034308,
+        "y": 0.603651888843178,
+        "z": 0.7566003600960257,
+        "text": "I prefer to build things that could be open-sourced if you wanted, and I'll actively suggest it when it makes sense.",
+        "position": 0.9009009009009009
       },
       {
         "id": 101,
-        "x": 0.04513592685399462,
-        "y": 0.4953065547259298,
-        "z": 0.2848320845367945,
-        "text": "During prototyping I'll share work frequently and need feedback.",
-        "position": 0.8278688524590164
+        "x": 0.699365100844348,
+        "y": 0.5240070360216241,
+        "z": 0.7361167532122953,
+        "text": "No vendor lock-in, no proprietary dependencies that tie you to me.",
+        "position": 0.9099099099099099
       },
       {
         "id": 102,
-        "x": 0.19903348316814018,
-        "y": 0.5534742743378525,
-        "z": 0.2906748397695575,
-        "text": "Once we're building for real, involvement drops to occasional check-ins and testing.",
-        "position": 0.8360655737704918
+        "x": 0.8646585680591259,
+        "y": 0.6530279645623475,
+        "z": 0.5487624954788491,
+        "text": "Do you also build the user interface, or just the backend?",
+        "position": 0.918918918918919
       },
       {
         "id": 103,
-        "x": 0.07836791729455196,
-        "y": 0.4464094219392875,
-        "z": 0.2526368936181799,
-        "text": "By handover, the goal is that your team understands what's running and can operate it without me.",
-        "position": 0.8442622950819673
+        "x": 0.9186785231076828,
+        "y": 0.7611442655895267,
+        "z": 0.4183233398642941,
+        "text": "I design and build the full system—data pipelines, APIs, and interfaces.",
+        "position": 0.9279279279279279
       },
       {
         "id": 104,
-        "x": 0.11358461982006696,
-        "y": 0.5936468101786236,
-        "z": 0.13635797582185988,
-        "text": "What does a typical project timeline look like?",
-        "position": 0.8524590163934426
+        "x": 0.792362371145886,
+        "y": 0.6579422687945641,
+        "z": 0.5727682313956856,
+        "text": "A clear UI isn't optional; it's what makes the difference between a tool that gets used and one that gets abandoned.",
+        "position": 0.9369369369369369
       },
       {
         "id": 105,
-        "x": 0.2247731209385577,
-        "y": 0.029133643532687162,
-        "z": 0.2969670243649478,
-        "text": "It depends entirely on the problem.",
-        "position": 0.860655737704918
+        "x": 0.17092856502866588,
+        "y": 0.5431648258458126,
+        "z": 0.816553009140705,
+        "text": "What do you charge?",
+        "position": 0.9459459459459459
       },
       {
         "id": 106,
-        "x": 0.1237279917387291,
-        "y": 0.6941591798530853,
-        "z": 0.3895815889819585,
-        "text": "A small integration might take a few weeks; a complex data pipeline with verification workflows takes months and evolves as we learn what works.",
-        "position": 0.8688524590163934
+        "x": 0.6383939372830505,
+        "y": 0.9669557908709308,
+        "z": 0.5792691768150843,
+        "text": "People hire me when the problem matters and the result has to hold up—if the deciding factor is price, I'm probably not the right hire.",
+        "position": 0.954954954954955
       },
       {
         "id": 107,
-        "x": 0.4178336647635578,
-        "y": 0.450294946548043,
-        "z": 0.09476495850242982,
-        "text": "What I can promise: I ship early and often.",
-        "position": 0.8770491803278688
+        "x": 0.5984589312335131,
+        "y": 0.9408647873954672,
+        "z": 0.6176971951563551,
+        "text": "What do you need from us to figure out if we're a good fit?",
+        "position": 0.963963963963964
       },
       {
         "id": 108,
-        "x": 0.06796518335441144,
-        "y": 0.6767742035360285,
-        "z": 0.25386563806033957,
-        "text": "You'll see working pieces within the first few weeks, not a big reveal after months of silence.",
-        "position": 0.8852459016393442
+        "x": 0.2329581835054973,
+        "y": 0.8507753522437599,
+        "z": 0.7004014525135436,
+        "text": "A conversation about the problem, and why it matters.",
+        "position": 0.972972972972973
       },
       {
         "id": 109,
-        "x": 0.39247359768798523,
-        "y": 0.5640502266697069,
-        "z": 0.30586160512891314,
-        "text": "Who owns the code?",
-        "position": 0.8934426229508197
+        "x": 0.7954042475533153,
+        "y": 0.9673029412623971,
+        "z": 0.5191945430256505,
+        "text": "I work best with organizations doing something meaningful: journalism, accountability, public interest, open data, or businesses that genuinely care about doing good work rather than just scaling revenue.",
+        "position": 0.9819819819819819
       },
       {
         "id": 110,
-        "x": 0.3180612388086805,
-        "y": 0.6169977032428363,
-        "z": 0.30350819041895283,
-        "text": "Everything I build for you is yours—code, configurations, documentation.",
-        "position": 0.9016393442622951
+        "x": 0.68320037348186,
+        "y": 0.9016029200777484,
+        "z": 0.47847252079023267,
+        "text": "If your goal is \"add AI to make investors happy,\" we're probably not a match.",
+        "position": 0.990990990990991
       },
       {
         "id": 111,
-        "x": 0.1493813606287214,
-        "y": 0.4057179305488004,
-        "z": 0.309826356163934,
-        "text": "I prefer to build things that could be open-sourced if you wanted, and I'll actively suggest it when it makes sense.",
-        "position": 0.9098360655737705
-      },
-      {
-        "id": 112,
-        "x": 0.17325375174283653,
-        "y": 0.43680023617643177,
-        "z": 0.3450985400866677,
-        "text": "No vendor lock-in, no proprietary dependencies that tie you to me.",
-        "position": 0.9180327868852459
-      },
-      {
-        "id": 113,
-        "x": 0.2626011170263951,
-        "y": 0.6682655677895386,
-        "z": 0.45255461791659324,
-        "text": "Do you also build the user interface, or just the backend?",
-        "position": 0.9262295081967213
-      },
-      {
-        "id": 114,
-        "x": 0.19684368488593218,
-        "y": 0.7288944643467076,
-        "z": 0.5020038272321276,
-        "text": "I design and build the full system—data pipelines, APIs, and interfaces.",
-        "position": 0.9344262295081968
-      },
-      {
-        "id": 115,
-        "x": 0.23226334457831452,
-        "y": 0.5863566293855432,
-        "z": 0.43407649931001685,
-        "text": "A clear UI isn't optional; it's what makes the difference between a tool that gets used and one that gets abandoned.",
-        "position": 0.9426229508196722
-      },
-      {
-        "id": 116,
-        "x": 0.5953009629158753,
-        "y": 0.21089453901115338,
-        "z": 0.11106779736510622,
-        "text": "What do you charge?",
-        "position": 0.9508196721311475
-      },
-      {
-        "id": 117,
-        "x": 0.21340940170686798,
-        "y": 0.13649322118340906,
-        "z": 0.4228657633001908,
-        "text": "People hire me when the problem matters and the result has to hold up—if the deciding factor is price, I'm probably not the right hire.",
-        "position": 0.9590163934426229
-      },
-      {
-        "id": 118,
-        "x": 0.25551995532681043,
-        "y": 0.24793441232141228,
-        "z": 0.20442449204151178,
-        "text": "What do you need from us to figure out if we're a good fit?",
-        "position": 0.9672131147540983
-      },
-      {
-        "id": 119,
-        "x": 0.33009095611674544,
-        "y": 0.023868628194069437,
-        "z": 0.31603557593415055,
-        "text": "A conversation about the problem, and why it matters.",
-        "position": 0.9754098360655737
-      },
-      {
-        "id": 120,
-        "x": 0.0167477449953746,
-        "y": 0.42250049643251814,
-        "z": 0.4884424851743457,
-        "text": "I work best with organizations doing something meaningful: journalism, accountability, public interest, open data, or businesses that genuinely care about doing good work rather than just scaling revenue.",
-        "position": 0.9836065573770492
-      },
-      {
-        "id": 121,
-        "x": 0.19396550311292982,
-        "y": 0.31844265785138337,
-        "z": 0.55347120364229,
-        "text": "If your goal is \"add AI to make investors happy,\" we're probably not a match.",
-        "position": 0.9918032786885246
-      },
-      {
-        "id": 122,
-        "x": 0.18739973858537068,
-        "y": 0.12506588195575694,
-        "z": 0.26278096302384063,
+        "x": 0.44656344657599223,
+        "y": 0.9165631138274649,
+        "z": 0.7144028265202957,
         "text": "If you're trying to solve a real problem and want to understand what you're building, let's talk.",
         "position": 1
       }
     ],
     "edges": [
       {
-        "source": 38,
-        "target": 81,
+        "source": 26,
+        "target": 69,
         "strength": 1
       },
       {
-        "source": 37,
-        "target": 80,
-        "strength": 0.9999995395026262
-      },
-      {
-        "source": 55,
-        "target": 59,
-        "strength": 0.508122920485558
-      },
-      {
-        "source": 55,
-        "target": 63,
-        "strength": 0.4954283163835872
-      },
-      {
-        "source": 36,
+        "source": 27,
         "target": 70,
-        "strength": 0.4868062861427152
+        "strength": 0.9999978401136714
       },
       {
-        "source": 59,
-        "target": 63,
-        "strength": 0.4329979706367688
+        "source": 44,
+        "target": 48,
+        "strength": 0.5702741211617037
       },
       {
-        "source": 57,
-        "target": 63,
-        "strength": 0.4198628707504595
+        "source": 44,
+        "target": 46,
+        "strength": 0.4265471938511598
       },
       {
-        "source": 55,
-        "target": 61,
-        "strength": 0.4109281800700699
+        "source": 44,
+        "target": 52,
+        "strength": 0.38139563995454295
       },
       {
-        "source": 59,
-        "target": 61,
-        "strength": 0.4108768105990553
+        "source": 14,
+        "target": 32,
+        "strength": 0.37801679579275854
       },
       {
-        "source": 55,
+        "source": 48,
+        "target": 50,
+        "strength": 0.36728154195144885
+      },
+      {
+        "source": 29,
+        "target": 59,
+        "strength": 0.3535440877281759
+      },
+      {
+        "source": 48,
+        "target": 52,
+        "strength": 0.3464284099298044
+      },
+      {
+        "source": 46,
+        "target": 50,
+        "strength": 0.3454560090133841
+      },
+      {
+        "source": 31,
+        "target": 32,
+        "strength": 0.34169783507071544
+      },
+      {
+        "source": 14,
+        "target": 31,
+        "strength": 0.3363372385169702
+      },
+      {
+        "source": 46,
+        "target": 48,
+        "strength": 0.3009186165435752
+      },
+      {
+        "source": 44,
+        "target": 50,
+        "strength": 0.2988990895200392
+      },
+      {
+        "source": 77,
+        "target": 78,
+        "strength": 0.2901496390438324
+      },
+      {
+        "source": 65,
+        "target": 79,
+        "strength": 0.2861041502925763
+      },
+      {
+        "source": 32,
         "target": 57,
-        "strength": 0.404960695487508
+        "strength": 0.2740156023666013
+      },
+      {
+        "source": 46,
+        "target": 52,
+        "strength": 0.2613821632840574
+      },
+      {
+        "source": 12,
+        "target": 32,
+        "strength": 0.2585667557176357
+      },
+      {
+        "source": 25,
+        "target": 59,
+        "strength": 0.25233367963391723
+      },
+      {
+        "source": 31,
+        "target": 57,
+        "strength": 0.24738449287724232
+      },
+      {
+        "source": 31,
+        "target": 83,
+        "strength": 0.24334661028543897
+      },
+      {
+        "source": 50,
+        "target": 52,
+        "strength": 0.23279295930315297
+      },
+      {
+        "source": 7,
+        "target": 38,
+        "strength": 0.23043758011916501
       },
       {
         "source": 61,
         "target": 63,
-        "strength": 0.39047861432901715
-      },
-      {
-        "source": 40,
-        "target": 70,
-        "strength": 0.37479444418418073
-      },
-      {
-        "source": 39,
-        "target": 119,
-        "strength": 0.33578809464647474
+        "strength": 0.21334525745804805
       },
       {
         "source": 57,
-        "target": 59,
-        "strength": 0.28594140654541206
+        "target": 63,
+        "strength": 0.20092759941283866
       },
       {
-        "source": 57,
-        "target": 61,
-        "strength": 0.2821003940788996
+        "source": 58,
+        "target": 64,
+        "strength": 0.20060934805083316
       },
       {
-        "source": 39,
-        "target": 92,
-        "strength": 0.2800742004706422
-      },
-      {
-        "source": 72,
-        "target": 74,
-        "strength": 0.26410214874858634
-      },
-      {
-        "source": 9,
-        "target": 34,
-        "strength": 0.2510240423689115
-      },
-      {
-        "source": 92,
-        "target": 119,
-        "strength": 0.21843319124852845
-      },
-      {
-        "source": 88,
-        "target": 89,
-        "strength": 0.21249052411738512
-      },
-      {
-        "source": 38,
-        "target": 85,
-        "strength": 0.21226478776850388
-      },
-      {
-        "source": 81,
-        "target": 85,
-        "strength": 0.21226478776850388
-      },
-      {
-        "source": 42,
-        "target": 94,
-        "strength": 0.20827053807443105
-      },
-      {
-        "source": 67,
-        "target": 69,
-        "strength": 0.20426273083732974
-      },
-      {
-        "source": 36,
-        "target": 40,
-        "strength": 0.19237753142255598
-      },
-      {
-        "source": 13,
-        "target": 94,
-        "strength": 0.1679556402160897
-      },
-      {
-        "source": 76,
-        "target": 87,
-        "strength": 0.16545838885872688
-      },
-      {
-        "source": 76,
-        "target": 90,
-        "strength": 0.16446821871051256
-      },
-      {
-        "source": 12,
-        "target": 43,
-        "strength": 0.16326750099267573
-      },
-      {
-        "source": 7,
-        "target": 36,
-        "strength": 0.14872143132961882
-      },
-      {
-        "source": 42,
-        "target": 43,
-        "strength": 0.14638947046660442
-      },
-      {
-        "source": 9,
-        "target": 110,
-        "strength": 0.1449023625128296
-      },
-      {
-        "source": 43,
-        "target": 94,
-        "strength": 0.13702925915070735
-      },
-      {
-        "source": 36,
-        "target": 38,
-        "strength": 0.13658564561960052
-      },
-      {
-        "source": 36,
-        "target": 81,
-        "strength": 0.13658564561960052
-      },
-      {
-        "source": 7,
-        "target": 49,
-        "strength": 0.13369719935251123
-      },
-      {
-        "source": 4,
-        "target": 9,
-        "strength": 0.13223076392476488
+        "source": 14,
+        "target": 83,
+        "strength": 0.20030571499458816
       },
       {
         "source": 4,
         "target": 17,
-        "strength": 0.13201305996871895
+        "strength": 0.18988593695591754
       },
       {
         "source": 12,
-        "target": 94,
-        "strength": 0.12684899457587853
-      },
-      {
-        "source": 4,
-        "target": 34,
-        "strength": 0.12537618524636923
-      },
-      {
-        "source": 69,
-        "target": 75,
-        "strength": 0.12381885704274301
-      },
-      {
-        "source": 74,
-        "target": 94,
-        "strength": 0.11338382188159216
-      },
-      {
-        "source": 56,
-        "target": 119,
-        "strength": 0.10578304261598802
-      },
-      {
-        "source": 25,
-        "target": 30,
-        "strength": 0.10191387520492645
-      },
-      {
-        "source": 29,
-        "target": 101,
-        "strength": 0.10162895659210679
-      },
-      {
-        "source": 30,
-        "target": 58,
-        "strength": 0.10143684078875204
-      },
-      {
-        "source": 10,
-        "target": 103,
-        "strength": 0.10118989884456007
-      },
-      {
-        "source": 9,
-        "target": 30,
-        "strength": 0.10015693189591232
-      },
-      {
-        "source": 43,
-        "target": 68,
-        "strength": 0.09714779064098222
-      },
-      {
-        "source": 28,
-        "target": 95,
-        "strength": 0.0895553333714981
-      },
-      {
-        "source": 40,
-        "target": 94,
-        "strength": 0.08168969349469858
-      },
-      {
-        "source": 61,
-        "target": 69,
-        "strength": 0.07400864581896008
-      },
-      {
-        "source": 63,
-        "target": 69,
-        "strength": 0.06986562124355976
-      },
-      {
-        "source": 68,
-        "target": 94,
-        "strength": 0.06962757631826845
-      },
-      {
-        "source": 2,
-        "target": 4,
-        "strength": 0.06829196285762319
-      },
-      {
-        "source": 14,
-        "target": 43,
-        "strength": 0.06605593562593601
-      },
-      {
-        "source": 9,
-        "target": 13,
-        "strength": 0.06581944069060212
-      },
-      {
-        "source": 12,
-        "target": 13,
-        "strength": 0.06303844884207073
-      },
-      {
-        "source": 20,
-        "target": 53,
-        "strength": 0.06273472175861115
-      },
-      {
-        "source": 12,
-        "target": 60,
-        "strength": 0.06133588413250061
-      },
-      {
-        "source": 92,
-        "target": 105,
-        "strength": 0.06055958039750055
-      },
-      {
-        "source": 59,
-        "target": 67,
-        "strength": 0.05917779095418516
-      },
-      {
-        "source": 28,
-        "target": 60,
-        "strength": 0.058470238376313856
-      },
-      {
-        "source": 59,
-        "target": 69,
-        "strength": 0.05742234718315997
-      },
-      {
-        "source": 51,
-        "target": 65,
-        "strength": 0.05641297876759233
-      },
-      {
-        "source": 9,
-        "target": 109,
-        "strength": 0.055992558737452854
-      },
-      {
-        "source": 4,
-        "target": 98,
-        "strength": 0.04692937923233391
-      },
-      {
-        "source": 87,
-        "target": 90,
-        "strength": 0.04419346268378763
-      },
-      {
-        "source": 2,
-        "target": 10,
-        "strength": 0.040003771193144314
-      },
-      {
-        "source": 28,
-        "target": 58,
-        "strength": 0.03636212030164175
-      },
-      {
-        "source": 18,
-        "target": 83,
-        "strength": 0.03618451151397177
-      },
-      {
-        "source": 72,
-        "target": 86,
-        "strength": 0.03590398224482241
-      },
-      {
-        "source": 42,
-        "target": 47,
-        "strength": 0.03251258889140887
-      },
-      {
-        "source": 28,
-        "target": 86,
-        "strength": 0.031103401827315476
+        "target": 14,
+        "strength": 0.18548026958382466
       },
       {
         "source": 13,
-        "target": 40,
-        "strength": 0.030234114085346646
+        "target": 83,
+        "strength": 0.1828338700610473
       },
       {
-        "source": 24,
-        "target": 82,
-        "strength": 0.0295845809578893
-      },
-      {
-        "source": 70,
-        "target": 94,
-        "strength": 0.029448434252117746
-      },
-      {
-        "source": 14,
-        "target": 42,
-        "strength": 0.027992474697903693
-      },
-      {
-        "source": 39,
-        "target": 105,
-        "strength": 0.027084065990790038
-      },
-      {
-        "source": 58,
-        "target": 86,
-        "strength": 0.027038029025645283
-      },
-      {
-        "source": 9,
-        "target": 97,
-        "strength": 0.02681548643453156
-      },
-      {
-        "source": 28,
-        "target": 92,
-        "strength": 0.026167234374558108
-      },
-      {
-        "source": 9,
-        "target": 103,
-        "strength": 0.02534059265529486
-      },
-      {
-        "source": 6,
-        "target": 9,
-        "strength": 0.023506897239519254
+        "source": 25,
+        "target": 29,
+        "strength": 0.17619275176119495
       },
       {
         "source": 27,
-        "target": 31,
-        "strength": 0.02320881775037478
+        "target": 74,
+        "strength": 0.17137340622916694
       },
       {
-        "source": 53,
-        "target": 65,
-        "strength": 0.0214743473430381
-      },
-      {
-        "source": 1,
-        "target": 27,
-        "strength": 0.02040100097825432
-      },
-      {
-        "source": 13,
-        "target": 56,
-        "strength": 0.01863916396042427
-      },
-      {
-        "source": 4,
-        "target": 30,
-        "strength": 0.018467580487618984
-      },
-      {
-        "source": 14,
-        "target": 48,
-        "strength": 0.016935411294592726
+        "source": 70,
+        "target": 74,
+        "strength": 0.17137340622916694
       },
       {
         "source": 47,
-        "target": 94,
-        "strength": 0.01669665589389244
-      },
-      {
-        "source": 55,
-        "target": 69,
-        "strength": 0.014798486962589018
-      },
-      {
-        "source": 13,
-        "target": 45,
-        "strength": 0.014519648071929745
-      },
-      {
-        "source": 97,
-        "target": 102,
-        "strength": 0.014168896335718304
-      },
-      {
-        "source": 9,
-        "target": 102,
-        "strength": 0.013204738350241215
-      },
-      {
-        "source": 20,
-        "target": 82,
-        "strength": 0.013096519190686337
-      },
-      {
-        "source": 20,
-        "target": 86,
-        "strength": 0.012984543929653413
-      },
-      {
-        "source": 14,
-        "target": 94,
-        "strength": 0.012129668303951766
-      },
-      {
-        "source": 58,
-        "target": 60,
-        "strength": 0.011645895266391995
-      },
-      {
-        "source": 76,
-        "target": 85,
-        "strength": 0.011638958848550781
-      },
-      {
-        "source": 39,
-        "target": 58,
-        "strength": 0.010797512493470518
-      },
-      {
-        "source": 32,
-        "target": 97,
-        "strength": 0.010188011264622862
-      },
-      {
-        "source": 19,
-        "target": 114,
-        "strength": 0.00811118619485919
-      },
-      {
-        "source": 51,
-        "target": 86,
-        "strength": 0.008014397424541951
-      },
-      {
-        "source": 2,
-        "target": 28,
-        "strength": 0.007059223562179018
-      },
-      {
-        "source": 4,
-        "target": 28,
-        "strength": 0.0069742132449766734
-      },
-      {
-        "source": 25,
-        "target": 41,
-        "strength": 0.005838330226380976
-      },
-      {
-        "source": 45,
-        "target": 47,
-        "strength": 0.005751678994564338
-      },
-      {
-        "source": 4,
-        "target": 77,
-        "strength": 0.0046175973656976555
-      },
-      {
-        "source": 9,
-        "target": 41,
-        "strength": 0.003454195955098549
+        "target": 71,
+        "strength": 0.16759708181183536
       },
       {
         "source": 42,
-        "target": 68,
-        "strength": 0.001513688000399114
+        "target": 53,
+        "strength": 0.16183470149465654
       },
       {
-        "source": 100,
+        "source": 18,
+        "target": 72,
+        "strength": 0.1389963510504641
+      },
+      {
+        "source": 20,
+        "target": 71,
+        "strength": 0.11886209113550136
+      },
+      {
+        "source": 12,
+        "target": 49,
+        "strength": 0.1168795344917691
+      },
+      {
+        "source": 31,
+        "target": 36,
+        "strength": 0.1111931289613074
+      },
+      {
+        "source": 28,
+        "target": 45,
+        "strength": 0.10433783159948673
+      },
+      {
+        "source": 31,
+        "target": 37,
+        "strength": 0.09335097315581792
+      },
+      {
+        "source": 12,
+        "target": 31,
+        "strength": 0.088833928922565
+      },
+      {
+        "source": 43,
+        "target": 99,
+        "strength": 0.086518720648195
+      },
+      {
+        "source": 28,
+        "target": 81,
+        "strength": 0.0852361399646038
+      },
+      {
+        "source": 63,
+        "target": 83,
+        "strength": 0.0849528150753535
+      },
+      {
+        "source": 28,
         "target": 108,
-        "strength": 0.00013878330196695124
+        "strength": 0.08104844199809759
       },
       {
-        "source": 58,
-        "target": 82,
+        "source": 3,
+        "target": 30,
+        "strength": 0.08033537997017737
+      },
+      {
+        "source": 81,
+        "target": 111,
+        "strength": 0.07704382179585018
+      },
+      {
+        "source": 12,
+        "target": 57,
+        "strength": 0.07208491304551644
+      },
+      {
+        "source": 56,
+        "target": 58,
+        "strength": 0.07205829673464433
+      },
+      {
+        "source": 27,
+        "target": 29,
+        "strength": 0.0697382147246804
+      },
+      {
+        "source": 29,
+        "target": 70,
+        "strength": 0.0697382147246804
+      },
+      {
+        "source": 20,
+        "target": 75,
+        "strength": 0.06490779293706579
+      },
+      {
+        "source": 14,
+        "target": 57,
+        "strength": 0.06383060503843635
+      },
+      {
+        "source": 13,
+        "target": 29,
+        "strength": 0.05851029075764277
+      },
+      {
+        "source": 57,
+        "target": 83,
+        "strength": 0.05738363721013152
+      },
+      {
+        "source": 89,
+        "target": 97,
+        "strength": 0.05433009814379718
+      },
+      {
+        "source": 47,
+        "target": 75,
+        "strength": 0.05324415902331686
+      },
+      {
+        "source": 32,
+        "target": 83,
+        "strength": 0.050083605090958556
+      },
+      {
+        "source": 47,
+        "target": 68,
+        "strength": 0.04840822410929962
+      },
+      {
+        "source": 40,
+        "target": 54,
+        "strength": 0.04730104507967494
+      },
+      {
+        "source": 3,
+        "target": 45,
+        "strength": 0.04563621886427702
+      },
+      {
+        "source": 3,
+        "target": 71,
+        "strength": 0.0383497624826579
+      },
+      {
+        "source": 45,
+        "target": 54,
+        "strength": 0.03628761587391508
+      },
+      {
+        "source": 19,
+        "target": 103,
+        "strength": 0.03409665199724115
+      },
+      {
+        "source": 68,
+        "target": 71,
+        "strength": 0.03296012133838595
+      },
+      {
+        "source": 28,
+        "target": 94,
+        "strength": 0.03287649149169255
+      },
+      {
+        "source": 20,
+        "target": 68,
+        "strength": 0.02994199520579198
+      },
+      {
+        "source": 29,
+        "target": 83,
+        "strength": 0.02815700078181969
+      },
+      {
+        "source": 12,
+        "target": 83,
+        "strength": 0.025052384859570998
+      },
+      {
+        "source": 14,
+        "target": 29,
+        "strength": 0.023883952546668637
+      },
+      {
+        "source": 5,
+        "target": 71,
+        "strength": 0.0236439780831108
+      },
+      {
+        "source": 28,
+        "target": 47,
+        "strength": 0.022110154964131122
+      },
+      {
+        "source": 20,
+        "target": 47,
+        "strength": 0.020499906733239096
+      },
+      {
+        "source": 9,
+        "target": 19,
+        "strength": 0.019863335133697195
+      },
+      {
+        "source": 15,
+        "target": 17,
+        "strength": 0.016998548770119096
+      },
+      {
+        "source": 87,
+        "target": 89,
+        "strength": 0.016711082516467912
+      },
+      {
+        "source": 18,
+        "target": 47,
+        "strength": 0.015242000641612647
+      },
+      {
+        "source": 30,
+        "target": 42,
+        "strength": 0.015080227609733383
+      },
+      {
+        "source": 13,
+        "target": 63,
+        "strength": 0.014278158588255412
+      },
+      {
+        "source": 30,
+        "target": 45,
+        "strength": 0.0122858503534534
+      },
+      {
+        "source": 32,
+        "target": 63,
+        "strength": 0.011604358339582252
+      },
+      {
+        "source": 14,
+        "target": 63,
+        "strength": 0.009159715964444553
+      },
+      {
+        "source": 36,
+        "target": 83,
+        "strength": 0.009029571871246533
+      },
+      {
+        "source": 7,
+        "target": 25,
+        "strength": 0.0079951383506325
+      },
+      {
+        "source": 20,
+        "target": 42,
+        "strength": 0.005958955261540103
+      },
+      {
+        "source": 61,
+        "target": 71,
+        "strength": 0.005098035966222488
+      },
+      {
+        "source": 59,
+        "target": 83,
+        "strength": 0.00462768542916146
+      },
+      {
+        "source": 61,
+        "target": 75,
+        "strength": 0.003798873483915317
+      },
+      {
+        "source": 25,
+        "target": 27,
+        "strength": 0.000360260503972608
+      },
+      {
+        "source": 25,
+        "target": 70,
+        "strength": 0.000360260503972608
+      },
+      {
+        "source": 59,
+        "target": 63,
         "strength": 0
       }
     ],
-    "hue": 21
+    "hue": 312
   }
 }

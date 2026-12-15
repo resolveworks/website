@@ -6,7 +6,6 @@
   import Hero from '$lib/components/Hero.svelte';
   import Features from '$lib/components/Features.svelte';
   import DefinitionList from '$lib/components/DefinitionList.svelte';
-  import Roadmap from '$lib/components/Roadmap.svelte';
   import Visualization from '$lib/components/Visualization.svelte';
   import About from '$lib/components/About.svelte';
   import JsonLd from '$lib/components/JsonLd.svelte';
@@ -114,28 +113,6 @@
           </p>
         </li>
       </Features>
-    </section>
-
-    <section class="section section-light">
-      <h2>From roadmap to rollout</h2>
-      <Roadmap>
-        <li>
-          <h3>Find the hard part</h3>
-          <p>Every project has one. We go there first, with real data.</p>
-        </li>
-        <li>
-          <h3>Try the smallest useful thing</h3>
-          <p>A prototype that does something real, within weeks.</p>
-        </li>
-        <li>
-          <h3>Learn where it breaks</h3>
-          <p>Real users, real edge cases. What did we miss?</p>
-        </li>
-        <li>
-          <h3>Make it boring</h3>
-          <p>Tested, monitored, documented: software you can run without me.</p>
-        </li>
-      </Roadmap>
     </section>
 
     <section id="work" class="section section-light">
