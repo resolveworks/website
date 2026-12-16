@@ -300,6 +300,10 @@ body > footer > * {
 }
 
 /* Features Block Styles */
+.features-block > li > p:last-child {
+  margin-bottom: 0;
+}
+
 .features-block + p {
   margin-top: 4rem;
 }
@@ -320,7 +324,7 @@ img.two-column-right {
 
 .home-page img.portrait {
   display: block;
-  width: 60%;
+  width: 80%;
   margin-inline: auto;
 }
 
