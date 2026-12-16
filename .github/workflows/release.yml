@@ -46,3 +46,15 @@ jobs:
           push: true
           tags: ${{ steps.metadata.outputs.tags }}
           labels: ${{ steps.metadata.outputs.labels }}
+
+      - name: Deploy to Dokploy
+        if: ${{ !github.event.release.prerelease }}
+        env:
+          DEPLOY_WEBHOOK_URL: ${{ secrets.DEPLOY_WEBHOOK_URL }}
+        run: |
+          status=$(curl --silent --show-error --max-time 30 --json '{}' \
+            --output /dev/null --write-out '%{http_code}' "$DEPLOY_WEBHOOK_URL")
+          if [[ $status != 2?? ]]; then
+            echo "::error::Dokploy returned HTTP $status"
+            exit 1
+          fi
