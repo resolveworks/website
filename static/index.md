@@ -95,23 +95,19 @@ Read [Ada’s writing](https://homolova.sk/) and Johan’s essays, or catch us a
 
 ## About us
 
-![Ada Homolova](https://resolve.works/ada.webp)
+-   ![Ada Homolova](https://resolve.works/ada.webp)**Ada Homolova**
 
-### Ada Homolova
+    **Data journalist and trainer**
 
-Data journalist and trainer
+    I investigate stories across borders and teach journalists how to find leads in data.
 
-I investigate stories across borders and teach journalists how to find leads in data.
+-   ![Johan Schuijt](https://resolve.works/avatar.webp)**Johan Schuijt**
 
-![Johan Schuijt](https://resolve.works/avatar.webp)
+    **Research and development engineer**
 
-### Johan Schuijt
+    I build tools to search documents and check facts against their sources.
 
-Research and development engineer
-
-I build tools to search documents and check facts against their sources.
-
-[Meet the team](https://resolve.works/team/) [hello@resolve.works](mailto:hello@resolve.works)
+[Meet the team](https://resolve.works/team/) · [hello@resolve.works](mailto:hello@resolve.works)
 
 ## Frequently asked questions
 

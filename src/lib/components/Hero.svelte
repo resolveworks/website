@@ -2,7 +2,7 @@
   import { formatDate } from '$lib/site.js';
 
   // Hero variants across the site: full (homepage, with CTA links),
-  // "small" (articles index, plain intro) and "medium" (article, with date).
+  // "small" (page intro) and "medium" (article, with date).
   let { title, size = null, tagline = null, intro = null, date = null, children = null } = $props();
 </script>
 
@@ -13,7 +13,7 @@
       <p class="tagline">{tagline}</p>
     {/if}
     {#if intro}
-      <p>{intro}</p>
+      <p>{#if typeof intro === 'string'}{intro}{:else}{@render intro()}{/if}</p>
     {/if}
     {#if date}
       <time datetime={date}>{formatDate(date)}</time>

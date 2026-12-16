@@ -11,7 +11,7 @@ We’re Ada and Johan, partners at Resolve. We often teach together. At [Datahar
 
 ## Ada Homolova
 
-Data journalist and trainer
+**Data journalist and trainer**
 
 I work with reporters across Europe. Together we’ve counted how many children went missing from asylum centres and investigated who benefits from EU farm subsidies.
 
@@ -27,7 +27,7 @@ I work with reporters across Europe. Together we’ve counted how many children 
 
 ## Johan Schuijt
 
-Research and development engineer
+**Research and development engineer**
 
 I’ve spent more than fifteen years building software. At OpenSanctions I build tools that let researchers check a claim about a politician against the exact sentence it came from.
 
