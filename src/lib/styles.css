@@ -318,6 +318,12 @@ img.two-column-right {
   margin-top: 2rem;
 }
 
+.home-page img.portrait {
+  display: block;
+  width: 60%;
+  margin-inline: auto;
+}
+
 footer.section {
   background: var(--color-dark);
   color: var(--text-color-light);
