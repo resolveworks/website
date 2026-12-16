@@ -8,7 +8,7 @@ date: "2026-09-03T13:55:28+00:00"
 
 Reasoning traces are valuable. They can tell you a lot about your prompt. Unless your provider has decided you may not look.
 
-September 3, 2026
+By Johan Schuijt · September 3, 2026
 
 Maybe like you, I prompt a lot. I think by now, everyone does. But does the model know what we mean? Prompts are almost always ambiguous. A modern model deals with that by weighing the possibilities for a while before answering: it tries one reading, catches itself, tries the other, until it's out of reasoning budget. The answer that follows is just where that reasoning happened to stop.
 

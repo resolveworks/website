@@ -1,5 +1,6 @@
 ---
 title: "The tool is not the author"
+author: "Johan Schuijt"
 intro: "Authorship has always been about direction and selection, not manual execution of every detail."
 date: "2026-04-10T15:42:11.774613+00:00"
 dateModified: "2026-04-10T15:42:11.774613+00:00"

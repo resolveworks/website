@@ -1,6 +1,5 @@
 <script>
   import business from '$lib/data/business.json';
-  import { ada } from '$lib/data/team.js';
   import { SITE_URL, SITE_DESCRIPTIONS, pageTitle, mailtoHref } from '$lib/site.js';
   import { organization, people, website } from '$lib/schema.js';
   import Seo from '$lib/components/Seo.svelte';
@@ -31,9 +30,9 @@
 </script>
 
 <Seo
-  title={pageTitle('Data journalism, training & software engineering')}
+  title={pageTitle('Software & data engineering for work that matters')}
   description={SITE_DESCRIPTIONS.home}
-  socialTitle="Data journalism, training & software engineering"
+  socialTitle="Software & data engineering for work that matters"
   ogImage={`${SITE_URL}/og/home.png`}
 />
 
@@ -45,7 +44,7 @@
   <main>
     <Hero
       title="Most IT work is pointless."
-      tagline="We’re Ada and Johan. We work on the part that isn’t: investigating stories, building research tools and teaching journalists how to work with data."
+      tagline="We take on the part that isn't: hard software and data problems for organizations doing work that matters."
     >
       <a href={mailtoHref(business.contact.subject, business.contact.body)}>
         <span aria-hidden="true">→</span>
@@ -84,33 +83,33 @@
 
     <section class="section section-dark">
       <h2>What we do</h2>
+      <p>Fifteen years of production work keeps circling back to the same set of capabilities:</p>
       <Features columns={2}>
         <li>
-          <h3>Data journalism</h3>
+          <h3>AI agents &amp; search</h3>
           <p>
-            Ada works with reporters across borders to investigate questions like who benefits from European farm
-            subsidies and how much governments spend on migration policy.
+            Structured facts from unstructured documents, and agents that do the research. Underneath both is hybrid
+            search, reconciling records across sources and languages over millions of entities.
           </p>
         </li>
         <li>
-          <h3>Research tools</h3>
+          <h3>Interfaces for working with data</h3>
           <p>
-            Johan builds software to search large document collections, match records across languages and check
-            extracted facts against their sources.
+            Review screens, research tools, search frontends: interfaces where people judge, correct and explore. Built
+            for people whose work depends on the data being right.
           </p>
         </li>
         <li>
-          <h3>Training &amp; mentoring</h3>
+          <h3>The full stack</h3>
           <p>
-            Ada teaches data skills and mentors journalists through <a href={ada.links['Data Frosch']}>Data Frosch</a>.
-            Together we run workshops on using tools like text embeddings in investigations.
+            Database, pipelines, API, the interface people work with, and the servers it runs on—auth, backups, deploys and
+            monitoring included.
           </p>
         </li>
         <li>
-          <h3>Full-stack engineering</h3>
+          <h3>Stay up to date</h3>
           <p>
-            Johan builds and runs the whole system, from the database and pipelines to the interface people use
-            to review, correct and explore the data.
+            We continuously experiment. The field changes, so we change with it. Curiosity drives us to explore how new technology can move us forward.
           </p>
         </li>
       </Features>
@@ -173,7 +172,7 @@
 
     <section class="section section-light">
       <h2>Writing &amp; speaking</h2>
-      <p>Read <a href="https://homolova.sk/">Ada’s writing</a> and Johan’s essays, or catch us at conferences and meetups.</p>
+      <p>We think in public — essays on this site, talks at conferences and meetups.</p>
       <div class="writing-speaking">
         <div>
           <h3>Latest articles</h3>

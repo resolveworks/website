@@ -8,7 +8,7 @@ date: "2026-10-29T11:25:07+01:00"
 
 Digital sovereignty is the wrong frame. What matters is control of your data, open protocols, and small tech — and with open source and coding agents, building your own is easier than ever.
 
-October 29, 2026
+By Johan Schuijt · October 29, 2026
 
 Lately in Europe, there has been more of a digital sovereignty movement. Now, I think it makes sense to try and keep control of your own application logic or platform, but I don't think it makes sense to tie this to the continent, or sovereignty.
 

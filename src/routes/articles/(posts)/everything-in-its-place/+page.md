@@ -1,5 +1,6 @@
 ---
 title: "Everything in its place"
+author: "Johan Schuijt"
 intro: "After years of backups inside backups and secrets scattered across machines, my devices now form one synced, encrypted whole that basically maintains itself."
 date: "2026-08-26T08:58:48.861087+00:00"
 dateModified: "2026-08-26T08:58:48.861087+00:00"

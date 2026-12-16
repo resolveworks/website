@@ -8,7 +8,7 @@ date: "2025-12-06T01:17:21.590384+00:00"
 
 More and more often, my agent can't fetch the pages I send it to read. The blocking is economic, not technical — and it doesn't even work.
 
-December 6, 2025
+By Johan Schuijt · December 6, 2025
 
 The way we access information online is changing. Sure you can use a web browser and search engines, but if you're like me, you're probably using AI agents to research everything. Having the model automatically fill its context with content from the web is great, however, more and more often it can't. Increasingly, the model is unable to fetch web pages. Why is this happening?
 

@@ -1,5 +1,6 @@
 ---
 title: "Build your own"
+author: "Johan Schuijt"
 intro: "Digital sovereignty is the wrong frame. What matters is control of your data, open protocols, and small tech — and with open source and coding agents, building your own is easier than ever."
 date: "2026-10-29T11:25:07+01:00"
 dateModified: "2026-10-29T11:25:07+01:00"

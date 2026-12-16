@@ -2,6 +2,7 @@
   {
     "slug": "build-your-own",
     "title": "Build your own",
+    "author": "Johan Schuijt",
     "intro": "Digital sovereignty is the wrong frame. What matters is control of your data, open protocols, and small tech — and with open source and coding agents, building your own is easier than ever.",
     "date": "2026-10-29T11:25:07+01:00",
     "dateModified": "2026-10-29T11:25:07+01:00"
@@ -9,6 +10,7 @@
   {
     "slug": "reasoning-matters",
     "title": "Reasoning matters",
+    "author": "Johan Schuijt",
     "intro": "Reasoning traces are valuable. They can tell you a lot about your prompt. Unless your provider has decided you may not look.",
     "date": "2026-09-03T13:55:28+00:00",
     "dateModified": "2026-09-03T13:55:28+00:00"
@@ -16,6 +18,7 @@
   {
     "slug": "everything-in-its-place",
     "title": "Everything in its place",
+    "author": "Johan Schuijt",
     "intro": "After years of backups inside backups and secrets scattered across machines, my devices now form one synced, encrypted whole that basically maintains itself.",
     "date": "2026-08-26T08:58:48.861087+00:00",
     "dateModified": "2026-08-26T08:58:48.861087+00:00"
@@ -23,6 +26,7 @@
   {
     "slug": "pi-is-a-really-nice-agent",
     "title": "Pi is a really nice agent",
+    "author": "Johan Schuijt",
     "intro": "Pi starts with a small core and lets you build the rest yourself. The result is an agent environment that works the way I think.",
     "date": "2026-07-30T19:06:28.631064+00:00",
     "dateModified": "2026-07-30T19:06:28.631064+00:00"
@@ -30,6 +34,7 @@
   {
     "slug": "the-tool-is-not-the-author",
     "title": "The tool is not the author",
+    "author": "Johan Schuijt",
     "intro": "Authorship has always been about direction and selection, not manual execution of every detail.",
     "date": "2026-04-10T15:42:11.774613+00:00",
     "dateModified": "2026-04-10T15:42:11.774613+00:00"
@@ -37,6 +42,7 @@
   {
     "slug": "ai-agents-are-human-too",
     "title": "AI agents are human too",
+    "author": "Johan Schuijt",
     "intro": "More and more often, my agent can't fetch the pages I send it to read. The blocking is economic, not technical — and it doesn't even work.",
     "date": "2025-12-06T01:17:21.590384+00:00",
     "dateModified": "2025-12-06T01:17:21.590384+00:00"

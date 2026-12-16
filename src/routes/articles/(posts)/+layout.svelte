@@ -3,12 +3,14 @@
   import Hero from '$lib/components/Hero.svelte';
   import Visualization from '$lib/components/Visualization.svelte';
   import JsonLd from '$lib/components/JsonLd.svelte';
-  import { johan as author } from '$lib/data/team.js';
+  import { team } from '$lib/data/team.js';
   import { SITE_URL, pageTitle, formatDate } from '$lib/site.js';
-  import { organization, johanPerson } from '$lib/schema.js';
+  import { organization, people } from '$lib/schema.js';
 
   let { data, children } = $props();
 
+  const author = $derived(team.find((member) => member.name === data.author));
+  const github = $derived(author.github ?? author.links.GitHub);
   const articleUrl = $derived(`${SITE_URL}/articles/${data.slug}/`);
 
   // Stable @ids: the same Person and Organization are declared on the
@@ -24,7 +26,7 @@
     image: `${SITE_URL}/og/articles/${data.slug}.png`,
     url: articleUrl,
     mainEntityOfPage: { '@type': 'WebPage', '@id': articleUrl },
-    author: johanPerson,
+    author: people.find((person) => person.name === data.author),
     publisher: {
       '@type': 'Organization',
       '@id': organization['@id'],
@@ -52,7 +54,7 @@
 
   <main>
     <article>
-      <Hero title={data.title} size="medium" tagline={data.intro} date={data.date} />
+      <Hero title={data.title} size="medium" tagline={data.intro} author={author.name} date={data.date} />
 
       <section class="section section-light">
         {@render children()}
@@ -82,7 +84,7 @@
           <div class="author-info">
             <h2 class="author-name">{author.name}</h2>
             <div class="author-bio">
-              {#each author.authorBio as paragraph}
+              {#each author.authorBio ?? [author.bio] as paragraph}
                 <p>{paragraph}</p>
               {/each}
             </div>
@@ -91,13 +93,15 @@
               <dd>
                 <a href={author.links.LinkedIn} target="_blank" rel="noopener noreferrer">{author.links.LinkedIn}</a>
               </dd>
-              <dt>Mastodon</dt>
-              <dd>
-                <a href={author.mastodon} target="_blank" rel="me noopener noreferrer">{author.mastodon}</a>
-              </dd>
+              {#if author.mastodon}
+                <dt>Mastodon</dt>
+                <dd>
+                  <a href={author.mastodon} target="_blank" rel="me noopener noreferrer">{author.mastodon}</a>
+                </dd>
+              {/if}
               <dt>GitHub</dt>
               <dd>
-                <a href={author.links.GitHub} target="_blank" rel="noopener noreferrer">{author.links.GitHub}</a>
+                <a href={github} target="_blank" rel="noopener noreferrer">{github}</a>
               </dd>
             </dl>
           </div>

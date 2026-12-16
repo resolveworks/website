@@ -3,7 +3,7 @@
  * Article index generator.
  *
  * Distils each article route's +page.md frontmatter into
- * src/lib/data/articles.json — slug, title, intro, date, dateModified
+ * src/lib/data/articles.json — slug, title, author, intro, date, dateModified
  * — sorted newest first. The listing pages (the
  * articles page, the homepage's latest-articles column) and the (posts)
  * layout read this manifest instead of globbing the route files: route
@@ -18,6 +18,7 @@
  */
 import { mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
+import { team } from '../src/lib/data/team.js';
 import { splitFrontmatter } from './lib/frontmatter.mjs';
 
 const ARTICLES_DIR = 'src/routes/articles/(posts)';
@@ -30,6 +31,9 @@ const articles = readdirSync(ARTICLES_DIR, { withFileTypes: true })
     const article = { slug: entry.name, ...splitFrontmatter(readFileSync(path, 'utf8'), path).meta };
     for (const field of ['slug', 'title', 'intro', 'date', 'dateModified']) {
       if (!article[field]) throw new Error(`${path}: missing "${field}"`);
+    }
+    if (!team.some((member) => member.name === article.author)) {
+      throw new Error(`${path}: expected an author from the team, got "${article.author}"`);
     }
     const published = new Date(article.date);
     const modified = new Date(article.dateModified);

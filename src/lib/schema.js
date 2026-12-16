@@ -59,9 +59,6 @@ export const organization = {
   member: people.map((person) => ({ '@id': person['@id'] })),
   sameAs: [business.githubOrg, business.bluesky, business.register.url],
   knowsAbout: [
-    'Data Journalism',
-    'Investigative Reporting',
-    'Training',
     'AI',
     'Machine Learning',
     'LLM',

@@ -1,11 +1,11 @@
 ---
-title: "Data journalism, training & software engineering - Resolve."
-description: "Ada Homolova and Johan Schuijt work with newsrooms and public-interest organizations on data journalism, training and software for investigations."
+title: "Software & data engineering for work that matters - Resolve."
+description: "Open software and data engineering: AI agents, interfaces for working with data, and full-stack product development for organizations with a mission."
 ---
 
 # Most IT work is pointless.
 
-We’re Ada and Johan. We work on the part that isn’t: investigating stories, building research tools and teaching journalists how to work with data.
+We take on the part that isn't: hard software and data problems for organizations doing work that matters.
 
 [Contact us](mailto:hello@resolve.works?subject=Up%20for%20a%20coffee%3F&body=Hi%20Ada%20and%20Johan%2C%0A%0AWe're%20curious%20about%20how%20you%20could%20help%20us%20with%20our%20current%20challenge.%0A%0A...%0A%0ABest%20regards%2C%0A...) [See our work](https://resolve.works/#work)
 
@@ -27,21 +27,23 @@ Every engagement starts with the best plan we can make — and the near-certaint
 
 ## What we do
 
--   **Data journalism**
+Fifteen years of production work keeps circling back to the same set of capabilities:
 
-    Ada works with reporters across borders to investigate questions like who benefits from European farm subsidies and how much governments spend on migration policy.
+-   **AI agents & search**
 
--   **Research tools**
+    Structured facts from unstructured documents, and agents that do the research. Underneath both is hybrid search, reconciling records across sources and languages over millions of entities.
 
-    Johan builds software to search large document collections, match records across languages and check extracted facts against their sources.
+-   **Interfaces for working with data**
 
--   **Training & mentoring**
+    Review screens, research tools, search frontends: interfaces where people judge, correct and explore. Built for people whose work depends on the data being right.
 
-    Ada teaches data skills and mentors journalists through [Data Frosch](https://datafrosch.fun/). Together we run workshops on using tools like text embeddings in investigations.
+-   **The full stack**
 
--   **Full-stack engineering**
+    Database, pipelines, API, the interface people work with, and the servers it runs on—auth, backups, deploys and monitoring included.
 
-    Johan builds and runs the whole system, from the database and pipelines to the interface people use to review, correct and explore the data.
+-   **Stay up to date**
+
+    We continuously experiment. The field changes, so we change with it. Curiosity drives us to explore how new technology can move us forward.
 
 ## Current work
 
@@ -73,7 +75,7 @@ LLM entity reconciliation actually works well, and with human-in-the-loop verifi
 
 ## Writing & speaking
 
-Read [Ada’s writing](https://homolova.sk/) and Johan’s essays, or catch us at conferences and meetups.
+We think in public — essays on this site, talks at conferences and meetups.
 
 ### Latest articles
 

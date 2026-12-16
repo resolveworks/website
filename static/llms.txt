@@ -1,6 +1,6 @@
 # Resolve.
 
-> Resolve. is a partnership between Ada Homolova and Johan Schuijt. They work with newsrooms and public-interest organizations on data journalism, training and software for investigations.
+> Resolve. is a partnership between Ada Homolova and Johan Schuijt. They work on software and data engineering for public-interest organizations: AI agents and search, interfaces for working with data, and full-stack development.
 
 Ada Homolova is a data journalist and trainer. She reports across borders, coordinates data skills training at Dataharvest and founded Data Frosch, a learning community for journalists.
 
@@ -21,7 +21,6 @@ Every page has a markdown version at the same path with `index.md` appended (e.g
 ## Optional
 
 - [RSS feed](https://resolve.works/rss.xml): New articles as they are published
-- [Ada’s website](https://homolova.sk/): Writing and investigations
 - [Data Frosch](https://datafrosch.fun/): Training and mentoring
 - [GitHub](https://github.com/resolveworks/): Open-source software
 - [Estonian business register](https://ariregister.rik.ee/eng/company/17154517/RESOLVE-SERVICES-OÜ): Resolve Services OÜ registration

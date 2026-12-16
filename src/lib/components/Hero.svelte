@@ -3,7 +3,7 @@
 
   // Hero variants across the site: full (homepage, with CTA links),
   // "small" (page intro) and "medium" (article, with date).
-  let { title, size = null, tagline = null, intro = null, date = null, children = null } = $props();
+  let { title, size = null, tagline = null, intro = null, date = null, author = null, children = null } = $props();
 </script>
 
 <section class="section section-hero{size ? ` section-hero-${size}` : ''} section-light">
@@ -13,10 +13,12 @@
       <p class="tagline">{tagline}</p>
     {/if}
     {#if intro}
-      <p>{#if typeof intro === 'string'}{intro}{:else}{@render intro()}{/if}</p>
+      <p>{intro}</p>
     {/if}
     {#if date}
-      <time datetime={date}>{formatDate(date)}</time>
+      <div>
+        {#if author}By {author} ·{/if} <time datetime={date}>{formatDate(date)}</time>
+      </div>
     {/if}
     {#if children}
       <p class="hero-cta">

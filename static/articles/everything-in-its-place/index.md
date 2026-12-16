@@ -8,7 +8,7 @@ date: "2026-08-26T08:58:48.861087+00:00"
 
 After years of backups inside backups and secrets scattered across machines, my devices now form one synced, encrypted whole that basically maintains itself.
 
-August 26, 2026
+By Johan Schuijt · August 26, 2026
 
 For years my documents lived in my Documents folder. Making a backup meant copying files onto an external drive, archiving them, and then putting the archive into a backup folder on the new computer. It worked, but over time I ended up with backups inside backups inside backups. I no longer had any idea what was where.
 

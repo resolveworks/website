@@ -5,7 +5,7 @@ description: "Meet Ada Homolova, data journalist and trainer, and Johan Schuijt,
 
 # Our team
 
-We’re Ada and Johan, partners at Resolve. We often teach together. At [Dataharvest](https://resolveworks.github.io/dataharvest2026/) we tackled a question we both run into: how do you find documents about the same thing when the authors use different words?
+We’re Ada and Johan, partners at Resolve.
 
 ![Ada Homolova](https://resolve.works/ada.webp)
 
@@ -13,11 +13,11 @@ We’re Ada and Johan, partners at Resolve. We often teach together. At [Datahar
 
 **Data journalist and trainer**
 
-I work with reporters across Europe. Together we’ve counted how many children went missing from asylum centres and investigated who benefits from EU farm subsidies.
+I’m a data journalist working with newsrooms across Europe.
 
 ### Selected work
 
-- **Lost in Europe** — Reported on children missing in migration
+- **CORRECTIV.Europe** — Work on data stories with regional journalists across Europe
 - **Data Frosch** — Founded a community for journalists learning to work with data
 - **Dataharvest** — Coordinate the data skills training programme
 

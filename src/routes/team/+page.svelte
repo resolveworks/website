@@ -33,13 +33,7 @@
   </div>
 
   <main>
-    <Hero title="Our team" size="small">
-      {#snippet intro()}
-        We’re Ada and Johan, partners at Resolve. We often teach together. At
-        <a href="https://resolveworks.github.io/dataharvest2026/">Dataharvest</a> we tackled a question we both run into:
-        how do you find documents about the same thing when the authors use different words?
-      {/snippet}
-    </Hero>
+    <Hero title="Our team" size="small" intro="We’re Ada and Johan, partners at Resolve." />
 
     {#each team as partner}
       <section class="section section-light">

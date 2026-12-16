@@ -1,5 +1,6 @@
 ---
 title: "Reasoning matters"
+author: "Johan Schuijt"
 intro: "Reasoning traces are valuable. They can tell you a lot about your prompt. Unless your provider has decided you may not look."
 date: "2026-09-03T13:55:28+00:00"
 dateModified: "2026-09-03T13:55:28+00:00"

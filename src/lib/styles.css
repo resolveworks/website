@@ -293,10 +293,6 @@ body > footer > * {
   z-index: 1;
 }
 
-.section-dark a {
-  color: var(--color-primary-lighter);
-}
-
 /* Reduce spacing between consecutive sections with same color */
 .section-light:has(+ .section-light),
 .section-dark:has(+ .section-dark) {
