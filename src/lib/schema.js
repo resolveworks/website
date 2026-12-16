@@ -1,21 +1,33 @@
 // Shared structured-data nodes, so every page's JSON-LD resolves to the same
 // entities via their @ids. Homepage declares them; article pages reference them.
 import business from '$lib/data/business.json';
-import author from '$lib/data/author.json';
-import { SITE_NAME, SITE_URL } from '$lib/site.js';
+import { ada, johan } from '$lib/data/team.js';
+import { SITE_NAME, SITE_URL, SITE_DESCRIPTIONS } from '$lib/site.js';
 
 const ORGANIZATION_ID = `${SITE_URL}/#organization`;
-const PERSON_ID = `${SITE_URL}/#person`;
 
-export const person = {
+export const adaPerson = {
   '@type': 'Person',
-  '@id': PERSON_ID,
-  name: author.name,
-  alternateName: [author.fullName],
-  jobTitle: author.jobTitle,
-  url: business.linkedin,
-  sameAs: [business.github, business.mastodon, business.bluesky, business.devto, business.medium]
+  '@id': `${SITE_URL}/#ada`,
+  name: ada.name,
+  jobTitle: ada.jobTitle,
+  image: SITE_URL + ada.avatar,
+  url: ada.links['Personal site'],
+  sameAs: [ada.links.LinkedIn, ada.github]
 };
+
+export const johanPerson = {
+  '@type': 'Person',
+  '@id': `${SITE_URL}/#person`,
+  name: johan.name,
+  alternateName: [johan.fullName],
+  jobTitle: johan.jobTitle,
+  image: SITE_URL + johan.avatar,
+  url: johan.links.LinkedIn,
+  sameAs: [johan.links.GitHub, johan.mastodon, johan.devto, johan.medium]
+};
+
+export const people = [adaPerson, johanPerson];
 
 // Organization, not ProfessionalService: schema.org deprecated the latter as a
 // catch-all. A remote consultancy has no customer-facing premises, so
@@ -26,8 +38,7 @@ export const organization = {
   name: SITE_NAME,
   alternateName: ['resolve.works'],
   legalName: business.legalName,
-  description:
-    'Software and data engineering for organizations doing public-interest work: LLM-assisted data pipelines with human verification, entity resolution, search infrastructure, and full product development.',
+  description: SITE_DESCRIPTIONS.home,
   url: `${SITE_URL}/`,
   logo: {
     '@type': 'ImageObject',
@@ -44,9 +55,13 @@ export const organization = {
   },
   vatID: business.vat,
   address: { '@type': 'PostalAddress', ...business.postalAddress },
-  founder: { '@id': PERSON_ID },
-  sameAs: [business.githubOrg, business.register.url],
+  founder: { '@id': johanPerson['@id'] },
+  member: people.map((person) => ({ '@id': person['@id'] })),
+  sameAs: [business.githubOrg, business.bluesky, business.register.url],
   knowsAbout: [
+    'Data Journalism',
+    'Investigative Reporting',
+    'Training',
     'AI',
     'Machine Learning',
     'LLM',

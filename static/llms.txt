@@ -1,24 +1,29 @@
 # Resolve.
 
-> Resolve. is the independent software and data engineering consultancy of Johan Schuijt: LLM extraction and search, interfaces for working with data, and full-stack product development, mostly for organizations doing public-interest work — journalism, accountability and open data.
+> Resolve. is a partnership between Ada Homolova and Johan Schuijt. They work with newsrooms and public-interest organizations on data journalism, training and software for investigations.
 
-Johan Schuijt is an autodidact software and data engineer with fifteen-plus years of experience. Current work: project lead of EveryPolitician at OpenSanctions, structuring politicians' data for investigators and the accountability sector through PoliLoom. Previously full-stack developer at Follow the Money. Resolve. is registered as Resolve Services OÜ in Estonia (e-residency), VAT EE102834268. Works remotely, Europe-focused, global clients welcome.
+Ada Homolova is a data journalist and trainer. She reports across borders, coordinates data skills training at Dataharvest and founded Data Frosch, a learning community for journalists.
 
-Contact: johan@resolve.works.
+Johan Schuijt is a research and development engineer. He leads EveryPolitician at OpenSanctions and builds tools to explore documents and verify claims against their sources.
+
+Resolve. is registered as Resolve Services OÜ in Estonia (e-residency), VAT EE102834268.
+
+Contact: hello@resolve.works.
 
 Every page has a markdown version at the same path with `index.md` appended (e.g. `/articles/reasoning-matters/index.md`).
 
 ## Pages
 
 - [Homepage](https://resolve.works/): Services, way of working, current work, selected experience, talks and FAQ
+- [Team](https://resolve.works/team/): The partners, their individual contributions and how to get in touch
 - [Articles](https://resolve.works/articles/): Essays on tools, data and the open web
 
 ## Optional
 
 - [RSS feed](https://resolve.works/rss.xml): New articles as they are published
-- [LinkedIn](https://www.linkedin.com/in/johanschuijt/): Johan Schuijt's profile
-- [Mastodon](https://fosstodon.org/@monneyboi): Johan Schuijt's posts
-- [GitHub](https://github.com/monneyboi/): Johan Schuijt's code
+- [Ada’s website](https://homolova.sk/): Writing and investigations
+- [Data Frosch](https://datafrosch.fun/): Training and mentoring
+- [GitHub](https://github.com/resolveworks/): Open-source software
 - [Estonian business register](https://ariregister.rik.ee/eng/company/17154517/RESOLVE-SERVICES-OÜ): Resolve Services OÜ registration
 
 ---

@@ -3,10 +3,9 @@
   import Hero from '$lib/components/Hero.svelte';
   import Visualization from '$lib/components/Visualization.svelte';
   import JsonLd from '$lib/components/JsonLd.svelte';
-  import author from '$lib/data/author.json';
-  import business from '$lib/data/business.json';
+  import { johan as author } from '$lib/data/team.js';
   import { SITE_URL, pageTitle, formatDate } from '$lib/site.js';
-  import { organization, person } from '$lib/schema.js';
+  import { organization, johanPerson } from '$lib/schema.js';
 
   let { data, children } = $props();
 
@@ -25,7 +24,7 @@
     image: `${SITE_URL}/og/articles/${data.slug}.png`,
     url: articleUrl,
     mainEntityOfPage: { '@type': 'WebPage', '@id': articleUrl },
-    author: person,
+    author: johanPerson,
     publisher: {
       '@type': 'Organization',
       '@id': organization['@id'],
@@ -39,6 +38,7 @@
   title={pageTitle(data.title)}
   socialTitle={data.title}
   description={data.intro}
+  author={author.name}
   ogType="article"
   ogImage={`${SITE_URL}/og/articles/${data.slug}.png`}
   publishedTime={data.date}
@@ -82,22 +82,22 @@
           <div class="author-info">
             <h2 class="author-name">{author.name}</h2>
             <div class="author-bio">
-              {#each author.bio as paragraph}
+              {#each author.authorBio as paragraph}
                 <p>{paragraph}</p>
               {/each}
             </div>
             <dl class="author-links">
               <dt>LinkedIn</dt>
               <dd>
-                <a href={business.linkedin} target="_blank" rel="noopener noreferrer">{business.linkedin}</a>
+                <a href={author.links.LinkedIn} target="_blank" rel="noopener noreferrer">{author.links.LinkedIn}</a>
               </dd>
               <dt>Mastodon</dt>
               <dd>
-                <a href={business.mastodon} target="_blank" rel="me noopener noreferrer">{business.mastodon}</a>
+                <a href={author.mastodon} target="_blank" rel="me noopener noreferrer">{author.mastodon}</a>
               </dd>
               <dt>GitHub</dt>
               <dd>
-                <a href={business.github} target="_blank" rel="noopener noreferrer">{business.github}</a>
+                <a href={author.links.GitHub} target="_blank" rel="noopener noreferrer">{author.links.GitHub}</a>
               </dd>
             </dl>
           </div>

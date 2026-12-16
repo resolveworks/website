@@ -1,17 +1,17 @@
 ---
-title: "Software & data engineering for work that matters - Resolve."
-description: "Open software and data engineering: AI agents, interfaces for working with data, and full-stack product development for organizations with a mission."
+title: "Data journalism, training & software engineering - Resolve."
+description: "Ada Homolova and Johan Schuijt work with newsrooms and public-interest organizations on data journalism, training and software for investigations."
 ---
 
 # Most IT work is pointless.
 
-I take on the part that isn't: hard software and data problems for organizations doing work that matters.
+We’re Ada and Johan. We work on the part that isn’t: investigating stories, building research tools and teaching journalists how to work with data.
 
-[Contact me](mailto:johan@resolve.works?subject=Up%20for%20a%20coffee%3F&body=Hi%2C%0A%0AWe're%20curious%20about%20how%20you%20could%20help%20us%20with%20our%20current%20challenge.%0A%0A...%0A%0ABest%20regards%2C%0A...) [See my work](https://resolve.works/#work)
+[Contact us](mailto:hello@resolve.works?subject=Up%20for%20a%20coffee%3F&body=Hi%20Ada%20and%20Johan%2C%0A%0AWe're%20curious%20about%20how%20you%20could%20help%20us%20with%20our%20current%20challenge.%0A%0A...%0A%0ABest%20regards%2C%0A...) [See our work](https://resolve.works/#work)
 
 ## Something resembling a plan.
 
-Every engagement starts with the best plan we can make — and the near-certainty that real data will punch holes in it. What stays fixed is how I work: in the open, in small pieces, with you close enough to steer.
+Every engagement starts with the best plan we can make — and the near-certainty that real data will punch holes in it. What stays fixed is how we work: in the open, in small pieces, with you close enough to steer.
 
 -   **Show, don't tell.**
 
@@ -19,37 +19,35 @@ Every engagement starts with the best plan we can make — and the near-certaint
 
 -   **Dead ends included.**
 
-    I write down **what didn't work** and why. Read the [PoliLoom devlog](https://discuss.opensanctions.org/t/poliloom-loom-for-weaving-politicians-data/121) to see what that looks like.
+    We write down **what didn't work** and why. Read Johan’s [PoliLoom devlog](https://discuss.opensanctions.org/t/poliloom-loom-for-weaving-politicians-data/121) to see what that looks like.
 
 -   **You keep the keys.**
 
     **Code, documentation, and a team** that understands what's running. Built to hand over, not to be needed.
 
-## What I do
+## What we do
 
-Fifteen years of production work keeps circling back to the same set of capabilities:
+-   **Data journalism**
 
--   **AI agents & search**
+    Ada works with reporters across borders to investigate questions like who benefits from European farm subsidies and how much governments spend on migration policy.
 
-    Structured facts from unstructured documents, and agents that do the research. Underneath both is hybrid search, reconciling records across sources and languages over millions of entities.
+-   **Research tools**
 
--   **Interfaces for working with data**
+    Johan builds software to search large document collections, match records across languages and check extracted facts against their sources.
 
-    Review screens, research tools, search frontends: interfaces where people judge, correct and explore. Built for people whose work depends on the data being right.
+-   **Training & mentoring**
 
--   **The full stack**
+    Ada teaches data skills and mentors journalists through [Data Frosch](https://datafrosch.fun/). Together we run workshops on using tools like text embeddings in investigations.
 
-    Database, pipelines, API, the interface people work with, and the servers it runs on—auth, backups, deploys and monitoring included.
+-   **Full-stack engineering**
 
--   **Stay up to date**
-
-    I continuously experiment. The field changes, so I change with it. Curiosity drives me to explore how new technology can move us forward.
+    Johan builds and runs the whole system, from the database and pipelines to the interface people use to review, correct and explore the data.
 
 ## Current work
 
 - **Project** — [PoliLoom](https://loom.everypolitician.org), part of [EveryPolitician](https://everypolitician.org/): structuring politicians' data for investigators and the accountability sector.
 - **Client** — [OpenSanctions](https://www.opensanctions.org/)
-- **Role** — Project lead, EveryPolitician (2025–present)
+- **Role** — Johan Schuijt — project lead, EveryPolitician (2025–present)
 
 -   **The problem**
 
@@ -75,7 +73,7 @@ LLM entity reconciliation actually works well, and with human-in-the-loop verifi
 
 ## Writing & speaking
 
-I think in public — essays on this site, talks at conferences and meetups.
+Read [Ada’s writing](https://homolova.sk/) and Johan’s essays, or catch us at conferences and meetups.
 
 ### Latest articles
 
@@ -89,32 +87,31 @@ I think in public — essays on this site, talks at conferences and meetups.
 
 ### Latest talks
 
-- **[Who is running the world?](https://opensanctions.github.io/wikimania2026/)** — Wikimania 2026, Paris — with Ada Homolova · July 21, 2026
-- **[Text embeddings: navigating text in high dimensions](https://resolveworks.github.io/dataharvest2026/)** — Dataharvest 2026 — with Ada Homolova · May 31, 2026
-- **[PoliLoom: Verification-First AI for Political Data in Wikidata](https://opensanctions.github.io/wikidatacon2025/)** — WikiDataCon 2025 — with Brenna Maeve · November 2, 2025
-- **[Finding connections](https://resolveworks.github.io/nodes2025/)** — Road to NODES 2025 (Neo4j) · September 1, 2025
-- **[Finding connections: transform your document collections into a graph visualisation](https://resolveworks.github.io/dataharvest2025/)** — Dataharvest 2025 — with Lasse Edfast · May 23, 2025
+- **[Who is running the world?](https://opensanctions.github.io/wikimania2026/)** — Wikimania 2026, Paris — Ada Homolova and Johan Schuijt · July 21, 2026
+- **[Text embeddings: navigating text in high dimensions](https://resolveworks.github.io/dataharvest2026/)** — Dataharvest 2026 — Ada Homolova and Johan Schuijt · May 31, 2026
+- **[PoliLoom: Verification-First AI for Political Data in Wikidata](https://opensanctions.github.io/wikidatacon2025/)** — WikiDataCon 2025 — Johan Schuijt and Brenna Maeve · November 2, 2025
+- **[Finding connections](https://resolveworks.github.io/nodes2025/)** — Road to NODES 2025 (Neo4j) — Johan Schuijt · September 1, 2025
+- **[Finding connections: transform your document collections into a graph visualisation](https://resolveworks.github.io/dataharvest2025/)** — Dataharvest 2025 — Johan Schuijt and Lasse Edfast · May 23, 2025
 
-## About Johan
+## About us
 
-I am an autodidact software and data engineer with fifteen-plus years of experience, most of it for organizations doing public-interest work.
+![Ada Homolova](https://resolve.works/ada.webp)
 
-I work remotely, Europe-focused but global clients welcome.
+### Ada Homolova
 
-![Profile shot of Johan Schuijt](https://resolve.works/avatar.webp)
+Data journalist and trainer
 
-### Selected experience
+I investigate stories across borders and teach journalists how to find leads in data.
 
-- **OpenSanctions** — Project lead, EveryPolitician (2025–present)
-- **Follow the Money** — Full Stack Developer (2021–2025)
-- **Forest.host** — Founder (2017–2021)
+![Johan Schuijt](https://resolve.works/avatar.webp)
 
-### Let's get in touch
+### Johan Schuijt
 
-- **LinkedIn** — [https://www.linkedin.com/in/johanschuijt/](https://www.linkedin.com/in/johanschuijt/)
-- **Mastodon** — [https://fosstodon.org/@monneyboi](https://fosstodon.org/@monneyboi)
-- **GitHub** — [https://github.com/monneyboi/](https://github.com/monneyboi/)
-- **Email** — [johan@resolve.works](mailto:johan@resolve.works?subject=Up%20for%20a%20coffee%3F&body=Hi%20Johan%2C%0D%0A%0D%0AWe're%20curious%20about%20how%20you%20could%20help%20us%20with%20our%20current%20challenge.%0D%0A%0D%0A...%0D%0A%0D%0ABest%20regards%2C%0D%0A...)
+Research and development engineer
+
+I build tools to search documents and check facts against their sources.
+
+[Meet the team](https://resolve.works/team/) [hello@resolve.works](mailto:hello@resolve.works)
 
 ## Frequently asked questions
 
@@ -122,34 +119,34 @@ I work remotely, Europe-focused but global clients welcome.
 
 Data problems where information is scattered, unstructured, or trapped in formats that don't talk to each other. Think: extracting structured facts from thousands of documents, connecting data across systems, or building pipelines that turn messy inputs into something reliable and searchable.
 
-I strive for simple solutions. If your problem is better solved with a spreadsheet or a well-written SQL query, I'll tell you that.
+We strive for simple solutions. If your problem is better solved with a spreadsheet or a well-written SQL query, we'll tell you that.
 
 **How involved does our team need to be?**
 
-More at the start, less over time. Early on I need access to the people who understand the problem—what's painful, what the data looks like, what "good enough" means. That might be a few hours in the first week or two.
+More at the start, less over time. Early on we need access to the people who understand the problem—what's painful, what the data looks like, what "good enough" means. That might be a few hours in the first week or two.
 
-During prototyping I'll share work frequently and need feedback. Once we're building for real, involvement drops to occasional check-ins and testing. By handover, the goal is that your team understands what's running and can operate it without me.
+During prototyping we'll share work frequently and need feedback. Once we're building for real, involvement drops to occasional check-ins and testing. By handover, the goal is that your team understands what's running and can operate it without us.
 
 **What does a typical project timeline look like?**
 
 It depends entirely on the problem. A small integration might take a few weeks; a complex data pipeline with verification workflows takes months and evolves as we learn what works.
 
-What I can promise: I ship early and often. You'll see working pieces within the first few weeks, not a big reveal after months of silence.
+What we can promise: we ship early and often. You'll see working pieces within the first few weeks, not a big reveal after months of silence.
 
 **Who owns the code?**
 
-You do. Everything I build for you is yours—code, configurations, documentation. I prefer to build things that could be open-sourced if you wanted, and I'll actively suggest it when it makes sense. No vendor lock-in, no proprietary dependencies that tie you to me.
+You do. Everything we build for you is yours—code, configurations, documentation. We prefer to build things that could be open-sourced if you wanted, and we'll actively suggest it when it makes sense. No vendor lock-in, no proprietary dependencies that tie you to us.
 
 **Do you also build the user interface, or just the backend?**
 
-Both. I design and build the full system—data pipelines, APIs, and interfaces. A clear UI isn't optional; it's what makes the difference between a tool that gets used and one that gets abandoned.
+Both. Johan designs and builds the full system—data pipelines, APIs, and interfaces. A clear UI isn't optional; it's what makes the difference between a tool that gets used and one that gets abandoned.
 
 **What do you charge?**
 
-People hire me when the problem matters and the result has to hold up—if the deciding factor is price, I'm probably not the right hire.
+People hire us when the problem matters and the result has to hold up—if the deciding factor is price, we're probably not the right hire.
 
 **What do you need from us to figure out if we're a good fit?**
 
-A conversation about the problem, and why it matters. I work best with organizations doing something meaningful: journalism, accountability, public interest, open data, or businesses that genuinely care about doing good work rather than just scaling revenue.
+A conversation about the problem, and why it matters. We work best with organizations doing something meaningful: journalism, accountability, public interest, open data, or businesses that genuinely care about doing good work rather than just scaling revenue.
 
 If your goal is "add AI to make investors happy," we're probably not a match. If you're trying to solve a real problem and want to understand what you're building, let's talk.

@@ -1,12 +1,7 @@
 {
-  "email": "johan@resolve.works",
-  "linkedin": "https://www.linkedin.com/in/johanschuijt/",
-  "mastodon": "https://fosstodon.org/@monneyboi",
-  "github": "https://github.com/monneyboi/",
+  "email": "hello@resolve.works",
   "githubOrg": "https://github.com/resolveworks/",
   "bluesky": "https://bsky.app/profile/resolve.works",
-  "devto": "https://dev.to/johanschuijt",
-  "medium": "https://medium.com/@johanschuijt",
   "legalName": "Resolve Services OÜ",
   "registryCode": "17154517",
   "foundingDate": "2025-01-13",
@@ -23,10 +18,12 @@
     "display": "https://ariregister.rik.ee"
   },
   "registrationNote": "Estonian e-residency program",
-  "taglines": ["Makes machines empower humans", "Made by 👨 and 🤖 in Europe"],
+  "taglines": [
+    "Makes machines empower humans",
+    "Made by Ada, Johan and 🤖 in Europe"
+  ],
   "contact": {
     "subject": "Up for a coffee?",
-    "body": "Hi,\n\nWe're curious about how you could help us with our current challenge.\n\n...\n\nBest regards,\n...",
-    "bodyPersonal": "Hi Johan,\r\n\r\nWe're curious about how you could help us with our current challenge.\r\n\r\n...\r\n\r\nBest regards,\r\n..."
+    "body": "Hi Ada and Johan,\n\nWe're curious about how you could help us with our current challenge.\n\n...\n\nBest regards,\n..."
   }
 }

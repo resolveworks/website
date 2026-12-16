@@ -2,6 +2,7 @@
   import '$lib/styles.css';
   import { SITE_NAME, formatAddress } from '$lib/site.js';
   import business from '$lib/data/business.json';
+  import { ada, johan } from '$lib/data/team.js';
 
   let { children } = $props();
 </script>
@@ -22,12 +23,10 @@
     </div>
     <address>
       <dl>
-        <dt>LinkedIn</dt>
-        <dd><a target="_blank" href={business.linkedin}>{business.linkedin}</a></dd>
-        <dt>Mastodon</dt>
-        <dd><a target="_blank" rel="me" href={business.mastodon}>{business.mastodon}</a></dd>
+        <dt>Team</dt>
+        <dd><a href="/team/">{ada.name} and {johan.name}</a></dd>
         <dt>GitHub</dt>
-        <dd><a target="_blank" href={business.github}>{business.github}</a></dd>
+        <dd><a href={business.githubOrg}>{business.githubOrg}</a></dd>
         <dt>Email</dt>
         <dd><a href={`mailto:${business.email}`}>{business.email}</a></dd>
       </dl>

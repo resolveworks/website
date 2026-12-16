@@ -67,7 +67,6 @@ h6 {
 /* Context-specific heading styling for correct visual hierarchy */
 .features-block-2 h3,
 .features-block-3 h3,
-.two-column-block h3,
 .writing-speaking h3,
 .related-articles h2 {
   font-size: var(--text-size-h4);
@@ -293,6 +292,10 @@ body > footer > * {
   z-index: 1;
 }
 
+.section-dark a {
+  color: var(--color-primary-lighter);
+}
+
 /* Reduce spacing between consecutive sections with same color */
 .section-light:has(+ .section-light),
 .section-dark:has(+ .section-dark) {
@@ -302,14 +305,6 @@ body > footer > * {
 /* Features Block Styles */
 .features-block + p {
   margin-top: 4rem;
-}
-
-/* Two Column Block Styles */
-img.two-column-left,
-img.two-column-right {
-  width: 100%;
-  border-radius: 50%;
-  margin-top: 2rem;
 }
 
 footer.section {
@@ -388,6 +383,112 @@ footer.section > a.site-name:hover {
   align-items: start;
 }
 
+.portrait {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 50%;
+}
+
+.partners {
+  display: grid;
+  gap: 3rem;
+}
+
+.partners .portrait {
+  width: 90%;
+  max-width: 22rem;
+}
+
+.partners h3 {
+  font-size: var(--text-size-h4);
+  margin: 1.55rem 0 0.4rem;
+}
+
+.partners p {
+  max-width: 26rem;
+  margin: 0.5rem 0 0;
+  text-wrap: pretty;
+}
+
+.role {
+  font-weight: 500;
+  line-height: 1.3;
+}
+
+.partners .role {
+  font-size: var(--text-size-h6);
+  margin: 0 0 0.7rem;
+}
+
+.team-links {
+  margin-top: 2rem;
+  display: flex;
+  gap: 0.55rem 1.25rem;
+  flex-wrap: wrap;
+}
+
+.team-page .visualization-container {
+  opacity: 0.4;
+}
+
+.team-page main {
+  max-width: 71rem;
+  margin: auto;
+  padding: 6.5rem 0 3rem;
+}
+
+.team-page h1 {
+  font-size: clamp(2.625rem, 5vw, var(--text-size-h0));
+  margin: 0 0 1rem;
+}
+
+.team-page .lead {
+  max-width: 49rem;
+  line-height: 1.5;
+  margin: 0;
+}
+
+.team-page .profile {
+  display: grid;
+  align-items: center;
+  gap: 1.5rem;
+  margin: 3rem auto 4.5rem;
+}
+
+.team-page .portrait {
+  width: min(90%, 32rem);
+  justify-self: center;
+}
+
+.team-page h2 {
+  font-size: clamp(2rem, 4vw, var(--text-size-h2));
+  margin: 0 0 0.625rem;
+}
+
+.team-page .role {
+  margin: 0 0 1.375rem;
+}
+
+.team-page .lead,
+.team-page .role,
+.team-page .contact,
+.team-page h3 {
+  font-size: clamp(1.25rem, 2vw, var(--text-size-h5));
+}
+
+.team-page h3 {
+  margin: 1.375rem 0 0.75rem;
+}
+
+.team-page dl {
+  margin: 0 0 1.5rem;
+}
+
+.team-page dd {
+  margin-bottom: 0.75rem;
+}
+
 /* Related articles (article page): dt un-bolded to match the homepage's
    latest-articles list */
 .related-articles dt {
@@ -442,19 +543,28 @@ footer.section > a.site-name:hover {
     gap: 2rem;
   }
 
-  img.two-column-right {
-    float: right;
-    width: 50%;
+  .partners,
+  .team-page .profile {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 4rem;
   }
 
-  img.two-column-left {
-    float: left;
-    width: 50%;
+  .partners .portrait {
+    width: 83%;
+    max-width: 28rem;
   }
 
-  img.two-column-left,
-  img.two-column-right {
-    margin-top: 0rem;
+  .team-page main {
+    padding: 8rem 0 4.5rem;
+  }
+
+  .team-page .profile {
+    margin: 5rem auto 6.25rem;
+  }
+
+  .team-page .portrait {
+    grid-area: 1 / 2;
+    width: 100%;
   }
 
   footer.section > section > div {

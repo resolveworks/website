@@ -1,6 +1,5 @@
 <script>
   import { page } from '$app/state';
-  import authorData from '$lib/data/author.json';
   import { SITE_NAME, SITE_URL, OG_IMAGE_WIDTH, OG_IMAGE_HEIGHT } from '$lib/site.js';
 
   let {
@@ -9,7 +8,7 @@
     canonical = `${SITE_URL}${page.url.pathname}`,
     socialTitle = null,
     robots = 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1',
-    author = authorData.name,
+    author = null,
     ogType = 'website',
     ogImage = null,
     // All og images are the pre-generated cards in static/og/ (rendered by

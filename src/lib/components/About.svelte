@@ -1,39 +1,19 @@
 <script>
-  import author from '$lib/data/author.json';
   import business from '$lib/data/business.json';
-  import { mailtoHref } from '$lib/site.js';
-
-  const emailHref = mailtoHref(business.contact.subject, business.contact.bodyPersonal);
+  import { team } from '$lib/data/team.js';
 </script>
 
-{#each author.bio as paragraph}
-  <p>{paragraph}</p>
-{/each}
-
-<div class="two-column-block">
-  <p>
-    <img src={author.avatar} alt="Profile shot of {author.name}" class="two-column-right" />
-  </p>
-
-  <h3>Selected experience</h3>
-  <dl>
-    {#each author.experience as item}
-      <dt>{item.company}</dt>
-      <dd>{item.role} ({item.range})</dd>
-    {/each}
-  </dl>
-
-  <h3>Let's get in touch</h3>
-  <address>
-    <dl>
-      <dt>LinkedIn</dt>
-      <dd><a target="_blank" href={business.linkedin}>{business.linkedin}</a></dd>
-      <dt>Mastodon</dt>
-      <dd><a target="_blank" rel="me" href={business.mastodon}>{business.mastodon}</a></dd>
-      <dt>GitHub</dt>
-      <dd><a target="_blank" href={business.github}>{business.github}</a></dd>
-      <dt>Email</dt>
-      <dd><a href={emailHref}>{business.email}</a></dd>
-    </dl>
-  </address>
+<div class="partners">
+  {#each team as partner}
+    <div>
+      <img class="portrait" src={partner.avatar} alt={partner.name} width="800" height="800" loading="lazy" />
+      <h3>{partner.name}</h3>
+      <p class="role">{partner.jobTitle}</p>
+      <p>{partner.intro}</p>
+    </div>
+  {/each}
 </div>
+<p class="team-links">
+  <a href="/team/">Meet the team <span aria-hidden="true">→</span></a>
+  <a href={`mailto:${business.email}`}>{business.email}</a>
+</p>

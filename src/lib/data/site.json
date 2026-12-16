@@ -2,7 +2,8 @@
   "name": "Resolve.",
   "url": "https://resolve.works",
   "descriptions": {
-    "home": "Open software and data engineering: AI agents, interfaces for working with data, and full-stack product development for organizations with a mission.",
+    "home": "Ada Homolova and Johan Schuijt work with newsrooms and public-interest organizations on data journalism, training and software for investigations.",
+    "team": "Meet Ada Homolova, data journalist and trainer, and Johan Schuijt, research and development engineer. Explore their work and get in touch.",
     "articles": "What I think about while the machines run. My day to day experiences from software and data engineering practice."
   },
   "ogImage": { "width": 1200, "height": 630 }

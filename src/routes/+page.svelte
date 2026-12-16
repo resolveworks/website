@@ -1,7 +1,8 @@
 <script>
   import business from '$lib/data/business.json';
+  import { ada } from '$lib/data/team.js';
   import { SITE_URL, SITE_DESCRIPTIONS, pageTitle, mailtoHref } from '$lib/site.js';
-  import { organization, person, website } from '$lib/schema.js';
+  import { organization, people, website } from '$lib/schema.js';
   import Seo from '$lib/components/Seo.svelte';
   import Hero from '$lib/components/Hero.svelte';
   import Features from '$lib/components/Features.svelte';
@@ -30,9 +31,9 @@
 </script>
 
 <Seo
-  title={pageTitle('Software & data engineering for work that matters')}
+  title={pageTitle('Data journalism, training & software engineering')}
   description={SITE_DESCRIPTIONS.home}
-  socialTitle="Software & data engineering for work that matters"
+  socialTitle="Data journalism, training & software engineering"
   ogImage={`${SITE_URL}/og/home.png`}
 />
 
@@ -44,15 +45,15 @@
   <main>
     <Hero
       title="Most IT work is pointless."
-      tagline="I take on the part that isn't: hard software and data problems for organizations doing work that matters."
+      tagline="We’re Ada and Johan. We work on the part that isn’t: investigating stories, building research tools and teaching journalists how to work with data."
     >
       <a href={mailtoHref(business.contact.subject, business.contact.body)}>
         <span aria-hidden="true">→</span>
-        Contact me
+        Contact us
       </a>
       <a href="#work" class="secondary">
         <span aria-hidden="true">↓</span>
-        See my work
+        See our work
       </a>
     </Hero>
 
@@ -60,7 +61,7 @@
       <h2>Something resembling a plan.</h2>
       <p>
         Every engagement starts with the best plan we can make — and the near-certainty that real data will punch holes in
-        it. What stays fixed is how I work: in the open, in small pieces, with you close enough to steer.
+        it. What stays fixed is how we work: in the open, in small pieces, with you close enough to steer.
       </p>
       <Features columns={3}>
         <li>
@@ -70,7 +71,7 @@
         <li>
           <h3>Dead ends included.</h3>
           <p>
-            I write down <b>what didn't work</b> and why. Read the <a
+            We write down <b>what didn't work</b> and why. Read Johan’s <a
               href="https://discuss.opensanctions.org/t/poliloom-loom-for-weaving-politicians-data/121">PoliLoom devlog</a> to see what that looks like.
           </p>
         </li>
@@ -82,34 +83,34 @@
     </section>
 
     <section class="section section-dark">
-      <h2>What I do</h2>
-      <p>Fifteen years of production work keeps circling back to the same set of capabilities:</p>
+      <h2>What we do</h2>
       <Features columns={2}>
         <li>
-          <h3>AI agents &amp; search</h3>
+          <h3>Data journalism</h3>
           <p>
-            Structured facts from unstructured documents, and agents that do the research. Underneath both is hybrid
-            search, reconciling records across sources and languages over millions of entities.
+            Ada works with reporters across borders to investigate questions like who benefits from European farm
+            subsidies and how much governments spend on migration policy.
           </p>
         </li>
         <li>
-          <h3>Interfaces for working with data</h3>
+          <h3>Research tools</h3>
           <p>
-            Review screens, research tools, search frontends: interfaces where people judge, correct and explore. Built
-            for people whose work depends on the data being right.
+            Johan builds software to search large document collections, match records across languages and check
+            extracted facts against their sources.
           </p>
         </li>
         <li>
-          <h3>The full stack</h3>
+          <h3>Training &amp; mentoring</h3>
           <p>
-            Database, pipelines, API, the interface people work with, and the servers it runs on—auth, backups, deploys and
-            monitoring included.
+            Ada teaches data skills and mentors journalists through <a href={ada.links['Data Frosch']}>Data Frosch</a>.
+            Together we run workshops on using tools like text embeddings in investigations.
           </p>
         </li>
         <li>
-          <h3>Stay up to date</h3>
+          <h3>Full-stack engineering</h3>
           <p>
-            I continuously experiment. The field changes, so I change with it. Curiosity drives me to explore how new technology can move us forward.
+            Johan builds and runs the whole system, from the database and pipelines to the interface people use
+            to review, correct and explore the data.
           </p>
         </li>
       </Features>
@@ -127,7 +128,7 @@
         <dt>Client</dt>
         <dd><a href="https://www.opensanctions.org/">OpenSanctions</a></dd>
         <dt>Role</dt>
-        <dd>Project lead, EveryPolitician (2025–present)</dd>
+        <dd>Johan Schuijt — project lead, EveryPolitician (2025–present)</dd>
       </DefinitionList>
       <Features columns={3}>
         <li>
@@ -172,7 +173,7 @@
 
     <section class="section section-light">
       <h2>Writing &amp; speaking</h2>
-      <p>I think in public — essays on this site, talks at conferences and meetups.</p>
+      <p>Read <a href="https://homolova.sk/">Ada’s writing</a> and Johan’s essays, or catch us at conferences and meetups.</p>
       <div class="writing-speaking">
         <div>
           <h3>Latest articles</h3>
@@ -206,7 +207,7 @@
     </section>
 
     <section class="section section-light">
-      <h2>About Johan</h2>
+      <h2>About us</h2>
       <About />
     </section>
 
@@ -225,6 +226,8 @@
 
   <JsonLd data={{ '@context': 'https://schema.org', ...website }} />
   <JsonLd data={{ '@context': 'https://schema.org', ...organization }} />
-  <JsonLd data={{ '@context': 'https://schema.org', ...person }} />
+  {#each people as person}
+    <JsonLd data={{ '@context': 'https://schema.org', ...person }} />
+  {/each}
   <JsonLd data={faqPage} />
 </div>
