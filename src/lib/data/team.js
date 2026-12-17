@@ -4,7 +4,7 @@ export const ada = {
   avatar: '/ada.webp',
   github: 'https://github.com/adahomolova',
   intro: 'I investigate stories across borders and teach journalists how to find leads in data.',
-  bio: 'I’m a data journalist working with newsrooms across Europe.',
+  bio: 'I work with newsrooms across Europe.',
   work: [
     ['CORRECTIV.Europe', 'Work on data stories with regional journalists across Europe'],
     ['Data Frosch', 'Founded a community for journalists learning to work with data'],

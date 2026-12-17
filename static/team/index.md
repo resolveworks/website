@@ -13,7 +13,7 @@ We’re Ada and Johan, partners at Resolve.
 
 **Data journalist and trainer**
 
-I’m a data journalist working with newsrooms across Europe.
+I work with newsrooms across Europe.
 
 ### Selected work
 
