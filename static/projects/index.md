@@ -47,40 +47,50 @@ Data Frosch brings together journalists who might otherwise never meet. We’re 
 
 A single freedom of information request can land you with thousands of pages of documents. Somewhere in those pages is the answer to a question you haven’t thought of asking yet.
 
-Insight started in the newsroom at Follow the Money. Today, we’re exploring how journalists can search, interrogate and share large collections of documents without having to hand them over to a third party.
+Insight started in the newsroom at Follow the Money. Today, we’re exploring how journalists can make sense of large collections of documents, together.
 
-Documents live on your computer and synchronise directly with your colleagues. Ask a question and follow the citations in the answer back to the original passages.
+-   **Finding a story**
+
+    Where do you start when you have more documents than you could possibly read? Ask a question, explore the answers and see where your curiosity takes you.
+
+-   **Checking the facts**
+
+    An answer is only as good as the evidence behind it. Follow along as the AI searches your documents, see what it reads and check its conclusions against the original passages.
+
+-   **Working together**
+
+    Investigations rarely stay within the walls of a single newsroom. Your documents live on your computer and synchronise directly with your colleagues, wherever they are.
 
 Insight is an ongoing research project.
 
 [Follow Insight on GitHub](https://github.com/resolveworks/insight)
 
-## Pathfinder
+-   **Pathfinder**
 
-We quite like AI agents. We’re less fond of having to choose a favourite.
+    We quite like AI agents. We’re less fond of having to choose a favourite.
 
-Pathfinder is a research agent for Android. It searches the web, reads websites and opens documents on your behalf. You can follow along, inspect what it finds and take the conversation in a different direction.
+    Pathfinder is a research agent for Android. It searches the web, reads websites and opens documents on your behalf. You can follow along, inspect what it finds and take the conversation in a different direction.
 
-Bring your own search engine and language models. You can even change your mind halfway through a conversation.
+    Bring your own search engine and language models. You can even change your mind halfway through a conversation.
 
-[Get Pathfinder for Android](https://usepathfinder.eu/)
+    [Get Pathfinder for Android](https://usepathfinder.eu/)
 
-## Scribe
+-   **Memex**
 
-We wanted a good voice keyboard for GrapheneOS. So we made one.
+    What if you could give anything a memory?
 
-Scribe lets you dictate text anywhere you would normally use a keyboard on your Android phone. Speech recognition runs entirely on the device. Nothing gets recorded, nothing gets sent anywhere, and it works just as well without an internet connection.
+    A house could remember the last time the roof leaked. A garden could remember what grew well last summer. A project could remember why you decided against a perfectly reasonable idea three years ago.
 
-[Get Scribe on GitHub](https://github.com/resolveworks/scribe)
+    Memex is a memory you can talk to. Tell it what you know, ask it what it remembers. If it doesn’t know the answer, it can remember the question.
 
-## Memex
+    Keep it to yourself, share it with other people, or give your AI agent the link.
 
-What if you could give anything a memory?
+    [Try Memex](https://usememex.eu/)
 
-A house could remember the last time the roof leaked. A garden could remember what grew well last summer. A project could remember why you decided against a perfectly reasonable idea three years ago.
+-   **Scribe**
 
-Memex is a memory you can talk to. Tell it what you know, ask it what it remembers. If it doesn’t know the answer, it can remember the question.
+    We wanted a good voice keyboard for GrapheneOS. So we made one.
 
-Keep it to yourself, share it with other people, or give your AI agent the link.
+    Scribe lets you dictate text anywhere you would normally use a keyboard on your Android phone. Speech recognition runs entirely on the device. Nothing gets recorded, nothing gets sent anywhere, and it works just as well without an internet connection.
 
-[Try Memex](https://usememex.eu/)
+    [Get Scribe on GitHub](https://github.com/resolveworks/scribe)

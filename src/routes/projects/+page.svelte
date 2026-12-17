@@ -113,57 +113,78 @@
         those pages is the answer to a question you haven’t thought of asking yet.
       </p>
       <p>
-        Insight started in the newsroom at Follow the Money. Today, we’re exploring how journalists can search,
-        interrogate and share large collections of documents without having to hand them over to a third party.
+        Insight started in the newsroom at Follow the Money. Today, we’re exploring how journalists can make
+        sense of large collections of documents, together.
       </p>
-      <p>
-        Documents live on your computer and synchronise directly with your colleagues. Ask a question and follow
-        the citations in the answer back to the original passages.
-      </p>
+      <Features columns={3}>
+        <li>
+          <h3>Finding a story</h3>
+          <p>
+            Where do you start when you have more documents than you could possibly read? Ask a question,
+            explore the answers and see where your curiosity takes you.
+          </p>
+        </li>
+        <li>
+          <h3>Checking the facts</h3>
+          <p>
+            An answer is only as good as the evidence behind it. Follow along as the AI searches your documents,
+            see what it reads and check its conclusions against the original passages.
+          </p>
+        </li>
+        <li>
+          <h3>Working together</h3>
+          <p>
+            Investigations rarely stay within the walls of a single newsroom. Your documents live on your
+            computer and synchronise directly with your colleagues, wherever they are.
+          </p>
+        </li>
+      </Features>
       <p>Insight is an ongoing research project.</p>
       <p>
         <a href="https://github.com/resolveworks/insight">Follow Insight on GitHub <span aria-hidden="true">↗</span></a>
       </p>
     </section>
 
-    <section id="pathfinder" class="section section-light">
-      <h2>Pathfinder</h2>
-      <p>We quite like AI agents. We’re less fond of having to choose a favourite.</p>
-      <p>
-        Pathfinder is a research agent for Android. It searches the web, reads websites and opens documents on
-        your behalf. You can follow along, inspect what it finds and take the conversation in a different direction.
-      </p>
-      <p>
-        Bring your own search engine and language models. You can even change your mind halfway through a
-        conversation.
-      </p>
-      <p><a href="https://usepathfinder.eu/">Get Pathfinder for Android <span aria-hidden="true">↗</span></a></p>
-    </section>
-
-    <section id="scribe" class="section section-light">
-      <h2>Scribe</h2>
-      <p>We wanted a good voice keyboard for GrapheneOS. So we made one.</p>
-      <p>
-        Scribe lets you dictate text anywhere you would normally use a keyboard on your Android phone. Speech
-        recognition runs entirely on the device. Nothing gets recorded, nothing gets sent anywhere, and it works
-        just as well without an internet connection.
-      </p>
-      <p><a href="https://github.com/resolveworks/scribe">Get Scribe on GitHub <span aria-hidden="true">↗</span></a></p>
-    </section>
-
-    <section id="memex" class="section section-light">
-      <h2>Memex</h2>
-      <p>What if you could give anything a memory?</p>
-      <p>
-        A house could remember the last time the roof leaked. A garden could remember what grew well last summer.
-        A project could remember why you decided against a perfectly reasonable idea three years ago.
-      </p>
-      <p>
-        Memex is a memory you can talk to. Tell it what you know, ask it what it remembers. If it doesn’t know
-        the answer, it can remember the question.
-      </p>
-      <p>Keep it to yourself, share it with other people, or give your AI agent the link.</p>
-      <p><a href="https://usememex.eu/">Try Memex <span aria-hidden="true">↗</span></a></p>
+    <section class="section section-light">
+      <Features columns={2}>
+        <li id="pathfinder">
+          <h2>Pathfinder</h2>
+          <p>We quite like AI agents. We’re less fond of having to choose a favourite.</p>
+          <p>
+            Pathfinder is a research agent for Android. It searches the web, reads websites and opens documents on
+            your behalf. You can follow along, inspect what it finds and take the conversation in a different direction.
+          </p>
+          <p>
+            Bring your own search engine and language models. You can even change your mind halfway through a
+            conversation.
+          </p>
+          <p><a href="https://usepathfinder.eu/">Get Pathfinder for Android <span aria-hidden="true">↗</span></a></p>
+        </li>
+        <li id="memex">
+          <h2>Memex</h2>
+          <p>What if you could give anything a memory?</p>
+          <p>
+            A house could remember the last time the roof leaked. A garden could remember what grew well last summer.
+            A project could remember why you decided against a perfectly reasonable idea three years ago.
+          </p>
+          <p>
+            Memex is a memory you can talk to. Tell it what you know, ask it what it remembers. If it doesn’t know
+            the answer, it can remember the question.
+          </p>
+          <p>Keep it to yourself, share it with other people, or give your AI agent the link.</p>
+          <p><a href="https://usememex.eu/">Try Memex <span aria-hidden="true">↗</span></a></p>
+        </li>
+        <li id="scribe">
+          <h2>Scribe</h2>
+          <p>We wanted a good voice keyboard for GrapheneOS. So we made one.</p>
+          <p>
+            Scribe lets you dictate text anywhere you would normally use a keyboard on your Android phone. Speech
+            recognition runs entirely on the device. Nothing gets recorded, nothing gets sent anywhere, and it works
+            just as well without an internet connection.
+          </p>
+          <p><a href="https://github.com/resolveworks/scribe">Get Scribe on GitHub <span aria-hidden="true">↗</span></a></p>
+        </li>
+      </Features>
     </section>
   </main>
 </div>
