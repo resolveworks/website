@@ -1,6 +1,6 @@
 # Resolve.
 
-> Resolve. is a partnership between Ada Homolova and Johan Schuijt. They work on software and data engineering for public-interest organizations: AI agents and search, interfaces for working with data, and full-stack development.
+> Resolve. is a small research and development unit in the mountains of Austria, run by Ada Homolova and Johan Schuijt. They build tools that help people find things out.
 
 Ada Homolova is a data journalist and trainer. She reports across borders, coordinates data skills training at Dataharvest and founded Data Frosch, a learning community for journalists.
 
