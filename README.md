@@ -1,47 +1,36 @@
-# Resolve.
+# [Resolve.](https://resolve.works/)
 
-Source for [resolve.works](https://resolve.works) — the site of **Resolve.**, the
-software and data engineering practice of [Johan Schuijt](https://www.linkedin.com/in/johanschuijt/):
-LLM extraction and search, interfaces for working with data, and the full stack
-underneath — for organizations doing work that matters.
+**We change the world.**<br>
+Together with the people doing work that matters.
 
-The site is **fully static**: prerendered HTML/CSS/JS, no database, no CMS. All
-content lives in this repo.
+We’re [Ada Homolova and Johan Schuijt](https://resolve.works/people/), partners at
+Resolve. We run a small R&D unit in the mountains of Austria. Ada is a data
+journalist and trainer. Johan is a research and development engineer.
 
-## Tech stack
+## Questions we’re working on
 
-- [SvelteKit 2](https://kit.svelte.dev/) + [Svelte 5](https://svelte.dev/), [mdsvex](https://mdsvex.pngwn.io/) for article markdown, [`@sveltejs/adapter-static`](https://github.com/sveltejs/kit/tree/master/packages/adapter-static)
-- [D3](https://d3js.org/) for the embedding scatter visualizations (the only runtime dependency)
-- Social cards prerendered from hand-serialized SVG to PNG with [resvg](https://github.com/yisibl/resvg-js)
-- [pnpm](https://pnpm.io/) for dependencies
+**Who was in office when a contract was signed?**<br>
+With [EveryPolitician](https://resolve.works/projects/#everypolitician), you can
+look up who held a political office on a given date and check the sources for
+yourself.
 
-## Local development
+**Who checks your numbers when you’re the only data journalist in the newsroom?**<br>
+[Data Frosch](https://resolve.works/projects/#data-frosch) brings journalists
+across Europe together to learn from each other.
 
-```bash
-pnpm install      # install dependencies
-pnpm dev          # dev server (http://localhost:5173)
-pnpm build        # prerender the static site into build/
-pnpm preview      # serve the built site locally
-```
+**Where do you start when you have more documents than you could possibly read?**<br>
+We’re building [Insight](https://resolve.works/projects/#insight) so journalists
+can explore a collection together and trace answers back to the original passages.
 
-## Content
+[All projects](https://resolve.works/projects/) · [Articles](https://resolve.works/articles/)
 
-Articles are mdsvex routes at `src/routes/articles/(posts)/<slug>/+page.md`,
-with `title`, `intro`, `date` and `description` frontmatter. Everything else is
-Svelte markup under `src/routes`.
+## What are you working on?
 
-After changing any page content:
+Tell us what you’re trying to figure out. Let’s see what we can do together.
 
-```bash
-pnpm generate
-```
+[hello@resolve.works](mailto:hello@resolve.works)
 
-This regenerates the article index, related-article data, embeddings, markdown
-siblings and social cards, rebuilding between steps. The individual generators
-(`generate-index`, `generate-related`, `generate-embeddings`,
-`generate-markdown`, `generate-og`) can also be run separately. Also update the
-affected `lastmod` values in `static/sitemap.xml`.
+---
 
-`src/lib/data/articles.json`, `src/lib/data/related.json`,
-`static/embeddings.json`, `static/**/index.md` and `static/og/` are generated —
-never hand-edit them. `static/llms.txt` is curated by hand.
+This repo is the source for [resolve.works](https://resolve.works/). To run the
+site locally, use `pnpm install` followed by `pnpm dev`.
