@@ -35,13 +35,9 @@ We take on the part that isn't: hard software and data problems for organization
 
     **Data journalist and trainer**
 
-    I investigate stories across borders and teach journalists how to find leads in data.
-
 -   ![Johan Schuijt](https://resolve.works/avatar.webp)**Johan Schuijt**
 
     **Research and development engineer**
-
-    I build tools to search documents and check facts against their sources.
 
 [Meet the team](https://resolve.works/team/) · [hello@resolve.works](mailto:hello@resolve.works)
 

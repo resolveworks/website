@@ -10,7 +10,6 @@
       <img class="portrait" src={partner.avatar} alt={partner.name} width="800" height="800" loading="lazy" />
       <h3>{partner.name}</h3>
       <p><b>{partner.jobTitle}</b></p>
-      <p>{partner.intro}</p>
     </li>
   {/each}
 </Features>
