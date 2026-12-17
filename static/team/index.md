@@ -1,9 +1,9 @@
 ---
-title: "Our team - Resolve."
+title: "Team - Resolve."
 description: "Meet Ada Homolova, data journalist and trainer, and Johan Schuijt, research and development engineer. Explore their work and get in touch."
 ---
 
-# Our team
+# Team
 
 We’re Ada and Johan, partners at Resolve.
 
@@ -29,7 +29,7 @@ I’m a data journalist working with newsrooms across Europe.
 
 **Research and development engineer**
 
-I’ve spent more than fifteen years building software. At OpenSanctions I build tools that let researchers check a claim about a politician against the exact sentence it came from.
+I build tools that help people find things out.
 
 ### Selected work
 
@@ -37,7 +37,7 @@ I’ve spent more than fifteen years building software. At OpenSanctions I build
 - **Insight** — Build tools for journalists exploring large document collections
 - **Follow the Money** — Worked as a full-stack developer from 2021 to 2025
 
-[Writing](https://resolve.works/articles/) ·  [GitHub](https://github.com/monneyboi/) ·  [LinkedIn](https://www.linkedin.com/in/johanschuijt/)
+[GitHub](https://github.com/monneyboi/) ·  [LinkedIn](https://www.linkedin.com/in/johanschuijt/)
 
 ## Get in touch
 

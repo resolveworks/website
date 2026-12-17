@@ -12,7 +12,7 @@
   const teamPage = {
     '@context': 'https://schema.org',
     '@type': 'AboutPage',
-    name: 'Our team',
+    name: 'Team',
     url: `${SITE_URL}/team/`,
     description: SITE_DESCRIPTIONS.team,
     about: organization,
@@ -21,8 +21,8 @@
 </script>
 
 <Seo
-  title={pageTitle('Our team')}
-  socialTitle="Our team"
+  title={pageTitle('Team')}
+  socialTitle="Team"
   description={SITE_DESCRIPTIONS.team}
   ogImage={`${SITE_URL}/og/team.png`}
 />
@@ -33,7 +33,7 @@
   </div>
 
   <main>
-    <Hero title="Our team" size="small" intro="We’re Ada and Johan, partners at Resolve." />
+    <Hero title="Team" size="small" intro="We’re Ada and Johan, partners at Resolve." />
 
     {#each team as partner}
       <section class="section section-light">

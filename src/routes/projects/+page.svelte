@@ -9,15 +9,15 @@
   const projectsPage = {
     '@context': 'https://schema.org',
     '@type': 'CollectionPage',
-    name: 'Our projects',
+    name: 'Projects',
     description: SITE_DESCRIPTIONS.projects,
     url: `${SITE_URL}/projects/`
   };
 </script>
 
 <Seo
-  title={pageTitle('Our projects')}
-  socialTitle="Our projects"
+  title={pageTitle('Projects')}
+  socialTitle="Projects"
   description={SITE_DESCRIPTIONS.projects}
   ogImage={`${SITE_URL}/og/projects.png`}
 />
@@ -28,7 +28,7 @@
   </div>
 
   <main>
-    <Hero title="Our projects" size="small" />
+    <Hero title="Projects" size="small" />
 
     <section id="everypolitician" class="section section-light">
       <h2>Every<wbr />Politician</h2>

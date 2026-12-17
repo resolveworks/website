@@ -1,9 +1,9 @@
 ---
-title: "Our projects - Resolve."
+title: "Projects - Resolve."
 description: "Explore EveryPolitician, Data Frosch and our tools for document research, web search, dictation and shared memory."
 ---
 
-# Our projects
+# Projects
 
 ## EveryPolitician
 

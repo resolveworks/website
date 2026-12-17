@@ -23,14 +23,13 @@ export const johan = {
   jobTitle: 'Research and development engineer',
   avatar: '/avatar.webp',
   intro: 'I build tools to search documents and check facts against their sources.',
-  bio: 'I’ve spent more than fifteen years building software. At OpenSanctions I build tools that let researchers check a claim about a politician against the exact sentence it came from.',
+  bio: 'I build tools that help people find things out.',
   work: [
     ['OpenSanctions', 'Lead the EveryPolitician project'],
     ['Insight', 'Build tools for journalists exploring large document collections'],
     ['Follow the Money', 'Worked as a full-stack developer from 2021 to 2025']
   ],
   links: {
-    Writing: '/articles/',
     GitHub: 'https://github.com/monneyboi/',
     LinkedIn: 'https://www.linkedin.com/in/johanschuijt/'
   },
