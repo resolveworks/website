@@ -1,6 +1,6 @@
 ---
 title: "Projects - Resolve."
-description: "Explore EveryPolitician, Data Frosch and our tools for document research, web search, dictation and shared memory."
+description: "A selection of our work in data journalism, research and software development."
 ---
 
 # Projects

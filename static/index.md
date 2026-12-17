@@ -1,6 +1,6 @@
 ---
-title: "Software & data engineering for work that matters - Resolve."
-description: "Open software and data engineering: AI agents, interfaces for working with data, and full-stack product development for organizations with a mission."
+title: "Resolve. — Research and development for work that matters"
+description: "We’re Ada and Johan, a small R&D unit in the mountains of Austria. We build tools that help people find things out."
 ---
 
 # We change the world.

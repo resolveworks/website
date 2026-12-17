@@ -55,17 +55,20 @@ export const organization = {
   },
   vatID: business.vat,
   address: { '@type': 'PostalAddress', ...business.postalAddress },
+  location: { '@type': 'Country', name: business.operatingCountry },
   founder: { '@id': johanPerson['@id'] },
   member: people.map((person) => ({ '@id': person['@id'] })),
   sameAs: [business.githubOrg, business.bluesky, business.register.url],
   knowsAbout: [
-    'AI',
-    'Machine Learning',
-    'LLM',
-    'Entity Resolution',
-    'Data Engineering',
+    'Research and Development',
+    'Data Journalism',
+    'Investigative Journalism',
     'Software Engineering',
-    'Open Data'
+    'Data Engineering',
+    'Artificial Intelligence',
+    'Open Data',
+    'Information Retrieval',
+    'Fact-checking'
   ]
 };
 

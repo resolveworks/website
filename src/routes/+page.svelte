@@ -1,6 +1,6 @@
 <script>
   import business from '$lib/data/business.json';
-  import { SITE_URL, SITE_DESCRIPTIONS, pageTitle, mailtoHref, formatDate } from '$lib/site.js';
+  import { SITE_NAME, SITE_URL, SITE_DESCRIPTIONS, mailtoHref, formatDate } from '$lib/site.js';
   import { organization, people, website } from '$lib/schema.js';
   import Seo from '$lib/components/Seo.svelte';
   import Hero from '$lib/components/Hero.svelte';
@@ -11,12 +11,13 @@
   import talks from '$lib/data/talks.json';
 
   let { data } = $props();
+  const socialTitle = 'Research and development for work that matters';
 </script>
 
 <Seo
-  title={pageTitle('Software & data engineering for work that matters')}
+  title={`${SITE_NAME} — ${socialTitle}`}
   description={SITE_DESCRIPTIONS.home}
-  socialTitle="Software & data engineering for work that matters"
+  {socialTitle}
   ogImage={`${SITE_URL}/og/home.png`}
 />
 
