@@ -5,7 +5,7 @@ description: "Open software and data engineering: AI agents, interfaces for work
 
 # We change the world.
 
-Together with the people and organizations who dare to look ahead.
+Together with the people doing work that matters.
 
 [Hire us](mailto:hello@resolve.works?subject=Up%20for%20a%20coffee%3F&body=Hi%20Ada%20and%20Johan%2C%0A%0AWe're%20curious%20about%20how%20you%20could%20help%20us%20with%20our%20current%20challenge.%0A%0A...%0A%0ABest%20regards%2C%0A...) [See our work](https://resolve.works/#work)
 

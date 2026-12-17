@@ -28,7 +28,7 @@
   <main>
     <Hero
       title="We change the world."
-      tagline="Together with the people and organizations who dare to look ahead."
+      tagline="Together with the people doing work that matters."
     >
       <a href={mailtoHref(business.contact.subject, business.contact.body)}>
         <span aria-hidden="true">→</span>
