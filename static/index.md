@@ -3,9 +3,9 @@ title: "Software & data engineering for work that matters - Resolve."
 description: "Open software and data engineering: AI agents, interfaces for working with data, and full-stack product development for organizations with a mission."
 ---
 
-# Most IT work is pointless.
+# We change the world.
 
-We take on the part that isn't: hard software and data problems for organizations doing work that matters.
+Together with the people and organizations who dare to look ahead.
 
 [Hire us](mailto:hello@resolve.works?subject=Up%20for%20a%20coffee%3F&body=Hi%20Ada%20and%20Johan%2C%0A%0AWe're%20curious%20about%20how%20you%20could%20help%20us%20with%20our%20current%20challenge.%0A%0A...%0A%0ABest%20regards%2C%0A...) [See our work](https://resolve.works/#work)
 

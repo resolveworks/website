@@ -27,8 +27,8 @@
 
   <main>
     <Hero
-      title="Most IT work is pointless."
-      tagline="We take on the part that isn't: hard software and data problems for organizations doing work that matters."
+      title="We change the world."
+      tagline="Together with the people and organizations who dare to look ahead."
     >
       <a href={mailtoHref(business.contact.subject, business.contact.body)}>
         <span aria-hidden="true">→</span>
