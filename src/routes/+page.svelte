@@ -41,7 +41,7 @@
     </Hero>
 
     <section id="work" class="section section-dark">
-      <h2>Resolve is a small research and development unit in the mountains of Austria.</h2>
+      <h2>Resolve. A small R&amp;D unit in the mountains of Austria.</h2>
       <Features columns={2}>
         <li>
           <h3>EveryPolitician</h3>
