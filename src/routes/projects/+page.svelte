@@ -39,34 +39,38 @@
       </p>
       <Features columns={3}>
         <li>
-          <h3>The website</h3>
+          <h3>Mapping political power</h3>
           <p>
-            We built <a href="https://everypolitician.org/">EveryPolitician.org</a> so you can look up a person and
-            see the offices they’ve held, or start with an office and see who’s held it over time.
+            We built <a href="https://everypolitician.org/">EveryPolitician.org</a> so you can follow a politician’s
+            career, or start with a political office and see who’s held it over time.
+          </p>
+          <p>
+            <a href="https://tech-news.wikimedia.de/2026/07/20/everypolitician/">Read the Wikimedia interview <span aria-hidden="true">↗</span></a>
           </p>
         </li>
         <li>
-          <h3>PoliLoom</h3>
+          <h3>Checking the facts</h3>
           <p>
-            When AI suggests a missing fact for Wikidata, <a href="https://loom.everypolitician.org/">PoliLoom</a>
-            shows you the <a href="https://discuss.opensanctions.org/t/poliloom-loom-for-weaving-politicians-data/121/18">exact sentence</a>
-            it came from. You decide whether the evidence supports the claim before submitting it.
+            With <a href="https://loom.everypolitician.org/">PoliLoom</a>, anyone can help improve the political
+            data in Wikidata. AI suggests a missing fact and shows you exactly where it found it. You decide
+            whether the evidence holds up.
+          </p>
+          <p>
+            <a href="https://discuss.opensanctions.org/t/poliloom-loom-for-weaving-politicians-data/121">Read the development log <span aria-hidden="true">↗</span></a>
           </p>
         </li>
         <li>
-          <h3>Research &amp; development</h3>
+          <h3>Weighing the evidence</h3>
           <p>
-            What happens when a new cabinet takes office and the old list disappears? We use
-            <a href="https://github.com/opensanctions/pravda">Pravda</a> to save snapshots of web pages. With
-            <a href="https://github.com/opensanctions/funes">Funes</a> we’re experimenting with reconstructing terms
-            of office from passages in those sources.
+            How do you reconstruct the political history of the world from information scattered across the
+            internet? We’re researching how to combine evidence from different sources, deal with contradictions
+            and establish what we can trust.
+          </p>
+          <p>
+            <a href="https://discuss.opensanctions.org/t/funes-pravda-spider-for-discovering-politician-sources/322">Read the research log <span aria-hidden="true">↗</span></a>
           </p>
         </li>
       </Features>
-      <p>
-        <a href="https://discuss.opensanctions.org/t/funes-pravda-spider-for-discovering-politician-sources/322/6">Read the research log</a>
-        · <a href="https://blog.wikimedia.de/2026/07/08/everypolitician-mit-wikidata/">Wikimedia Deutschland interview</a>
-      </p>
     </section>
 
     <section id="data-frosch" class="section section-light">

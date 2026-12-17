@@ -9,19 +9,23 @@ description: "Explore EveryPolitician, Data Frosch and our tools for document re
 
 Who was in office when a contract was signed? Today’s list of ministers won’t tell you. You need to know who held the post on a particular date, and where that information came from. That’s the problem we’re working on at [OpenSanctions](https://www.opensanctions.org/).
 
--   **The website**
+-   **Mapping political power**
 
-    We built [EveryPolitician.org](https://everypolitician.org/) so you can look up a person and see the offices they’ve held, or start with an office and see who’s held it over time.
+    We built [EveryPolitician.org](https://everypolitician.org/) so you can follow a politician’s career, or start with a political office and see who’s held it over time.
 
--   **PoliLoom**
+    [Read the Wikimedia interview](https://tech-news.wikimedia.de/2026/07/20/everypolitician/)
 
-    When AI suggests a missing fact for Wikidata, [PoliLoom](https://loom.everypolitician.org/) shows you the [exact sentence](https://discuss.opensanctions.org/t/poliloom-loom-for-weaving-politicians-data/121/18) it came from. You decide whether the evidence supports the claim before submitting it.
+-   **Checking the facts**
 
--   **Research & development**
+    With [PoliLoom](https://loom.everypolitician.org/), anyone can help improve the political data in Wikidata. AI suggests a missing fact and shows you exactly where it found it. You decide whether the evidence holds up.
 
-    What happens when a new cabinet takes office and the old list disappears? We use [Pravda](https://github.com/opensanctions/pravda) to save snapshots of web pages. With [Funes](https://github.com/opensanctions/funes) we’re experimenting with reconstructing terms of office from passages in those sources.
+    [Read the development log](https://discuss.opensanctions.org/t/poliloom-loom-for-weaving-politicians-data/121)
 
-[Read the research log](https://discuss.opensanctions.org/t/funes-pravda-spider-for-discovering-politician-sources/322/6) · [Wikimedia Deutschland interview](https://blog.wikimedia.de/2026/07/08/everypolitician-mit-wikidata/)
+-   **Weighing the evidence**
+
+    How do you reconstruct the political history of the world from information scattered across the internet? We’re researching how to combine evidence from different sources, deal with contradictions and establish what we can trust.
+
+    [Read the research log](https://discuss.opensanctions.org/t/funes-pravda-spider-for-discovering-politician-sources/322)
 
 ## Data Frosch
 
