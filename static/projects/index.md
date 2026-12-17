@@ -45,32 +45,42 @@ Data Frosch brings together journalists who might otherwise never meet. We’re 
 
 ## Insight
 
-Insight started in the newsroom at Follow the Money, where a single freedom of information request could land you with thousands of pages to read. With Insight you can ask a question about the documents and follow the citations in the answer back to the original passages.
+A single freedom of information request can land you with thousands of pages of documents. Somewhere in those pages is the answer to a question you haven’t thought of asking yet.
 
-We’re exploring how journalists can work on a collection together while keeping the documents and search indexes on their own computers. Insight is a research project, not yet ready for production use.
+Insight started in the newsroom at Follow the Money. Today, we’re exploring how journalists can search, interrogate and share large collections of documents without having to hand them over to a third party.
+
+Documents live on your computer and synchronise directly with your colleagues. Ask a question and follow the citations in the answer back to the original passages.
+
+Insight is an ongoing research project.
 
 [Follow Insight on GitHub](https://github.com/resolveworks/insight)
 
 ## Pathfinder
 
-We built Pathfinder so we could check a research agent’s work on a phone. Ask a question and it searches the web, reads pages and opens PDFs. Tap a search to see what turned up or open a page to see what the agent read.
+We quite like AI agents. We’re less fond of having to choose a favourite.
 
-The Android app talks directly to the search and AI providers you choose. You can switch models halfway through a conversation.
+Pathfinder is a research agent for Android. It searches the web, reads websites and opens documents on your behalf. You can follow along, inspect what it finds and take the conversation in a different direction.
+
+Bring your own search engine and language models. You can even change your mind halfway through a conversation.
 
 [Get Pathfinder for Android](https://usepathfinder.eu/)
 
 ## Scribe
 
-We wanted to dictate a message on GrapheneOS without sending a recording anywhere. So we built a voice keyboard for Android. Switch to Scribe, speak and the text appears in the app you’re already using.
+We wanted a good voice keyboard for GrapheneOS. So we made one.
 
-Once you’ve downloaded a speech model, dictation works offline. Scribe keeps no transcript history.
+Scribe lets you dictate text anywhere you would normally use a keyboard on your Android phone. Speech recognition runs entirely on the device. Nothing gets recorded, nothing gets sent anywhere, and it works just as well without an internet connection.
 
 [Get Scribe on GitHub](https://github.com/resolveworks/scribe)
 
 ## Memex
 
-Who has the spare key? Someone knows, but the answer is buried in a group chat. Tell Memex once and anyone you share it with can ask later, even in a different language.
+What if you could give anything a memory?
 
-We built Memex to remember the small things a group relies on. If nobody’s told it the answer yet, it can keep the question open until someone fills in the gap.
+A house could remember the last time the roof leaked. A garden could remember what grew well last summer. A project could remember why you decided against a perfectly reasonable idea three years ago.
+
+Memex is a memory you can talk to. Tell it what you know, ask it what it remembers. If it doesn’t know the answer, it can remember the question.
+
+Keep it to yourself, share it with other people, or give your AI agent the link.
 
 [Try Memex](https://usememex.eu/)
