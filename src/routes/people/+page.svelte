@@ -9,31 +9,31 @@
   import Seo from '$lib/components/Seo.svelte';
   import Visualization from '$lib/components/Visualization.svelte';
 
-  const teamPage = {
+  const peoplePage = {
     '@context': 'https://schema.org',
     '@type': 'AboutPage',
-    name: 'Team',
-    url: `${SITE_URL}/team/`,
-    description: SITE_DESCRIPTIONS.team,
+    name: 'People',
+    url: `${SITE_URL}/people/`,
+    description: SITE_DESCRIPTIONS.people,
     about: organization,
     mainEntity: people
   };
 </script>
 
 <Seo
-  title={pageTitle('Team')}
-  socialTitle="Team"
-  description={SITE_DESCRIPTIONS.team}
-  ogImage={`${SITE_URL}/og/team.png`}
+  title={pageTitle('People')}
+  socialTitle="People"
+  description={SITE_DESCRIPTIONS.people}
+  ogImage={`${SITE_URL}/og/people.png`}
 />
 
-<div class="team-page">
+<div class="people-page">
   <div class="visualization-container">
-    <Visualization embeddingsKey="team" />
+    <Visualization embeddingsKey="people" />
   </div>
 
   <main>
-    <Hero title="Team" size="small" intro="We’re Ada and Johan, partners at Resolve." />
+    <Hero title="People" size="small" intro="We’re Ada and Johan, partners at Resolve." />
 
     {#each team as partner}
       <section class="section section-light">
@@ -66,4 +66,4 @@
   </main>
 </div>
 
-<JsonLd data={teamPage} />
+<JsonLd data={peoplePage} />

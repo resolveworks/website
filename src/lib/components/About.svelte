@@ -14,6 +14,6 @@
   {/each}
 </Features>
 <address>
-  <a href="/team/">Meet the team <span aria-hidden="true">→</span></a> ·
+  <a href="/people/">Meet the team <span aria-hidden="true">→</span></a> ·
   <a href={`mailto:${business.email}`}>{business.email}</a>
 </address>

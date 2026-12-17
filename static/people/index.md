@@ -1,9 +1,9 @@
 ---
-title: "Team - Resolve."
+title: "People - Resolve."
 description: "Meet Ada Homolova, data journalist and trainer, and Johan Schuijt, research and development engineer. Explore their work and get in touch."
 ---
 
-# Team
+# People
 
 We’re Ada and Johan, partners at Resolve.
 

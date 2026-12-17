@@ -23,8 +23,8 @@
     </div>
     <address>
       <dl>
-        <dt>Team</dt>
-        <dd><a href="/team/">{ada.name} and {johan.name}</a></dd>
+        <dt>People</dt>
+        <dd><a href="/people/">{ada.name} and {johan.name}</a></dd>
         <dt>GitHub</dt>
         <dd><a href={business.githubOrg}>{business.githubOrg}</a></dd>
         <dt>Email</dt>

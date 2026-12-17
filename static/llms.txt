@@ -16,7 +16,7 @@ Every page has a markdown version at the same path with `index.md` appended (e.g
 
 - [Homepage](https://resolve.works/): Featured projects, the team, writing and speaking
 - [Projects](https://resolve.works/projects/): Our work in data journalism, research and software development
-- [Team](https://resolve.works/team/): The partners, their individual contributions and how to get in touch
+- [People](https://resolve.works/people/): The partners, their individual contributions and how to get in touch
 - [Articles](https://resolve.works/articles/): Essays on tools, data and the open web
 
 ## Optional

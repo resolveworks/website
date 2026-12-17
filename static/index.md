@@ -39,7 +39,7 @@ Together with the people doing work that matters.
 
     **Research and development engineer**
 
-[Meet the team](https://resolve.works/team/) · [hello@resolve.works](mailto:hello@resolve.works)
+[Meet the team](https://resolve.works/people/) · [hello@resolve.works](mailto:hello@resolve.works)
 
 ## We think in public.
 
