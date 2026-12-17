@@ -36,7 +36,7 @@
 />
 
 <main>
-  <Hero title="Articles" size="small" intro="What we think about while the machines run." />
+  <Hero title="Articles" size="small" />
 
   <section class="section section-light">
     <ul class="article-list">

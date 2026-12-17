@@ -1,11 +1,9 @@
 ---
 title: "Articles - Resolve."
-description: "What we think about while the machines run. Our day-to-day experiences from software and data engineering practice."
+description: "Articles on the problems and questions we encounter in our work."
 ---
 
 # Articles
-
-What we think about while the machines run.
 
 -   **[Build your own](https://resolve.works/articles/build-your-own/)**
 
