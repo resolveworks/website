@@ -11,8 +11,6 @@ We take on the part that isn't: hard software and data problems for organization
 
 ## Resolve is a small research and development unit in the mountains of Austria.
 
-## Our work
-
 -   **EveryPolitician**
 
     **Who holds power, where and when?**

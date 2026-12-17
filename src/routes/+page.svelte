@@ -40,12 +40,8 @@
       </a>
     </Hero>
 
-    <section class="section section-light">
-      <h2>Resolve is a small research and development unit in the mountains of Austria.</h2>
-    </section>
-
     <section id="work" class="section section-dark">
-      <h2>Our work</h2>
+      <h2>Resolve is a small research and development unit in the mountains of Austria.</h2>
       <Features columns={2}>
         <li>
           <h3>EveryPolitician</h3>
