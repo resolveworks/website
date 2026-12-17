@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://resolve.works/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://resolve.works/articles/</loc>
@@ -31,6 +31,10 @@
   <url>
     <loc>https://resolve.works/articles/the-tool-is-not-the-author/</loc>
     <lastmod>2026-12-16</lastmod>
+  </url>
+  <url>
+    <loc>https://resolve.works/projects/</loc>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://resolve.works/team/</loc>

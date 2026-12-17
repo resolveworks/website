@@ -9,69 +9,43 @@ We take on the part that isn't: hard software and data problems for organization
 
 [Contact us](mailto:hello@resolve.works?subject=Up%20for%20a%20coffee%3F&body=Hi%20Ada%20and%20Johan%2C%0A%0AWe're%20curious%20about%20how%20you%20could%20help%20us%20with%20our%20current%20challenge.%0A%0A...%0A%0ABest%20regards%2C%0A...) [See our work](https://resolve.works/#work)
 
-## Something resembling a plan.
+## Resolve is a small research and development unit in the mountains of Austria.
 
-Every engagement starts with the best plan we can make — and the near-certainty that real data will punch holes in it. What stays fixed is how we work: in the open, in small pieces, with you close enough to steer.
+## Our work
 
--   **Show, don't tell.**
+-   **EveryPolitician**
 
-    You judge **working software** running against your data, early enough that changing course is still cheap.
+    **Who holds power, where and when?**
 
--   **Dead ends included.**
+    We’re building a global database of political officeholders and the tools to check each claim against the source it came from.
 
-    We write down **what didn't work** and why. Read Johan’s [PoliLoom devlog](https://discuss.opensanctions.org/t/poliloom-loom-for-weaving-politicians-data/121) to see what that looks like.
+    [Explore EveryPolitician](https://resolve.works/projects/#everypolitician)
 
--   **You keep the keys.**
+-   **Data Frosch**
 
-    **Code, documentation, and a team** that understands what's running. Built to hand over, not to be needed.
+    **How do you find a story in a spreadsheet?**
 
-## What we do
+    We run a community where journalists bring the data they’re working with, learn from each other and follow leads together.
 
-Fifteen years of production work keeps circling back to the same set of capabilities:
+    [Explore Data Frosch](https://resolve.works/projects/#data-frosch)
 
--   **AI agents & search**
+[All projects](https://resolve.works/projects/)
 
-    Structured facts from unstructured documents, and agents that do the research. Underneath both is hybrid search, reconciling records across sources and languages over millions of entities.
+## About us
 
--   **Interfaces for working with data**
+-   ![Ada Homolova](https://resolve.works/ada.webp)**Ada Homolova**
 
-    Review screens, research tools, search frontends: interfaces where people judge, correct and explore. Built for people whose work depends on the data being right.
+    **Data journalist and trainer**
 
--   **The full stack**
+    I investigate stories across borders and teach journalists how to find leads in data.
 
-    Database, pipelines, API, the interface people work with, and the servers it runs on—auth, backups, deploys and monitoring included.
+-   ![Johan Schuijt](https://resolve.works/avatar.webp)**Johan Schuijt**
 
--   **Stay up to date**
+    **Research and development engineer**
 
-    We continuously experiment. The field changes, so we change with it. Curiosity drives us to explore how new technology can move us forward.
+    I build tools to search documents and check facts against their sources.
 
-## Current work
-
-- **Project** — [PoliLoom](https://loom.everypolitician.org), part of [EveryPolitician](https://everypolitician.org/): structuring politicians' data for investigators and the accountability sector.
-- **Client** — [OpenSanctions](https://www.opensanctions.org/)
-- **Role** — Johan Schuijt — project lead, EveryPolitician (2025–present)
-
--   **The problem**
-
-    Assemble and verify structured politician data from Wikipedia/Wikidata and the wider web, across languages, ensuring provenance, correctness, and scale.
-
--   **Solution highlights**
-
-    **Two-stage extraction pipeline**: LLM extracts free-text positions → hybrid search maps to existing entities → LLM reconciles.
-
-    **Fast hybrid search**: Meilisearch with OpenAI embeddings for combined semantic and lexical entity matching
-
-    **Source verification**: web sources archived as MHTML via Playwright and reviewed through a FastAPI + Next.js confirmation UI
-
--   **Impact**
-
-    **Receipts**: Every extracted fact links to the exact sentence in the archived source page, highlighted for the evaluator.
-
-    **Upstream**: Confirmed statements are pushed to Wikidata on the evaluator's behalf.
-
-    **It learns**: Rejected statements feed back into improving the extraction.
-
-LLM entity reconciliation actually works well, and with human-in-the-loop verification, it's both accurate and accountable. [Read the devlog](https://discuss.opensanctions.org/t/poliloom-loom-for-weaving-politicians-data/121), or the [Wikimedia Deutschland interview](https://blog.wikimedia.de/2026/07/08/everypolitician-mit-wikidata/) about the project. The [Kolkhoz & Pravda projects](https://discuss.opensanctions.org/t/kolkhoz-pravda/322) ask the next question: can the same ideas work on any page — and how do you find the pages worth reading?
+[Meet the team](https://resolve.works/team/) · [hello@resolve.works](mailto:hello@resolve.works)
 
 ## Writing & speaking
 
@@ -94,57 +68,3 @@ We think in public — essays on this site, talks at conferences and meetups.
 - **[PoliLoom: Verification-First AI for Political Data in Wikidata](https://opensanctions.github.io/wikidatacon2025/)** — WikiDataCon 2025 — Johan Schuijt and Brenna Maeve · November 2, 2025
 - **[Finding connections](https://resolveworks.github.io/nodes2025/)** — Road to NODES 2025 (Neo4j) — Johan Schuijt · September 1, 2025
 - **[Finding connections: transform your document collections into a graph visualisation](https://resolveworks.github.io/dataharvest2025/)** — Dataharvest 2025 — Johan Schuijt and Lasse Edfast · May 23, 2025
-
-## About us
-
--   ![Ada Homolova](https://resolve.works/ada.webp)**Ada Homolova**
-
-    **Data journalist and trainer**
-
-    I investigate stories across borders and teach journalists how to find leads in data.
-
--   ![Johan Schuijt](https://resolve.works/avatar.webp)**Johan Schuijt**
-
-    **Research and development engineer**
-
-    I build tools to search documents and check facts against their sources.
-
-[Meet the team](https://resolve.works/team/) · [hello@resolve.works](mailto:hello@resolve.works)
-
-## Frequently asked questions
-
-**What kinds of problems are you best at solving?**
-
-Data problems where information is scattered, unstructured, or trapped in formats that don't talk to each other. Think: extracting structured facts from thousands of documents, connecting data across systems, or building pipelines that turn messy inputs into something reliable and searchable.
-
-We strive for simple solutions. If your problem is better solved with a spreadsheet or a well-written SQL query, we'll tell you that.
-
-**How involved does our team need to be?**
-
-More at the start, less over time. Early on we need access to the people who understand the problem—what's painful, what the data looks like, what "good enough" means. That might be a few hours in the first week or two.
-
-During prototyping we'll share work frequently and need feedback. Once we're building for real, involvement drops to occasional check-ins and testing. By handover, the goal is that your team understands what's running and can operate it without us.
-
-**What does a typical project timeline look like?**
-
-It depends entirely on the problem. A small integration might take a few weeks; a complex data pipeline with verification workflows takes months and evolves as we learn what works.
-
-What we can promise: we ship early and often. You'll see working pieces within the first few weeks, not a big reveal after months of silence.
-
-**Who owns the code?**
-
-You do. Everything we build for you is yours—code, configurations, documentation. We prefer to build things that could be open-sourced if you wanted, and we'll actively suggest it when it makes sense. No vendor lock-in, no proprietary dependencies that tie you to us.
-
-**Do you also build the user interface, or just the backend?**
-
-Both. Johan designs and builds the full system—data pipelines, APIs, and interfaces. A clear UI isn't optional; it's what makes the difference between a tool that gets used and one that gets abandoned.
-
-**What do you charge?**
-
-People hire us when the problem matters and the result has to hold up—if the deciding factor is price, we're probably not the right hire.
-
-**What do you need from us to figure out if we're a good fit?**
-
-A conversation about the problem, and why it matters. We work best with organizations doing something meaningful: journalism, accountability, public interest, open data, or businesses that genuinely care about doing good work rather than just scaling revenue.
-
-If your goal is "add AI to make investors happy," we're probably not a match. If you're trying to solve a real problem and want to understand what you're building, let's talk.

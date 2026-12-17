@@ -333,11 +333,13 @@ footer.section {
   color: var(--text-color-light);
 }
 
+.section-dark a,
 footer.section a,
 footer.section a:visited {
   color: var(--color-gray);
 }
 
+.section-dark a:hover,
 footer.section a:hover {
   color: var(--text-color-light);
 }
