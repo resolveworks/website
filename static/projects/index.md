@@ -25,21 +25,23 @@ Who was in office when a contract was signed? Today’s list of ministers won’
 
 ## Data Frosch
 
-Sometimes you’re the only person in the newsroom who works with data. Who do you ask to check your maths? We started [Data Frosch](https://datafrosch.fun/) so journalists could bring each other the questions they get stuck on, from their first spreadsheet to a cross-border investigation.
+Being the only person in a newsroom who works with data can be a lonely affair. Working freelance, even more so. Sometimes what you need is someone to look over your shoulder and tell you that, yes, that number does look a little strange.
 
--   **The Pond**
+Data Frosch brings together journalists who might otherwise never meet. We’re exploring how technology can help them learn from each other.
 
-    In [The Pond](https://datafrosch.fun/pond.html) you can get a second opinion on a chart, ask how someone else tackled a problem or bring a question to a live session. We collect tips and upcoming events in a monthly newsletter.
+-   **Meeting people**
 
--   **Training**
+    Some of the most useful conversations happen around the coffee machine. How do you make room for those conversations when everyone works somewhere else?
 
-    Who put a giant inflatable chicken near the White House? In one of our sessions, the search for an answer starts with 51 pages of permit applications. Our [step-by-step guide](https://datafrosch.fun/blog/extract-data-from-pdfs-with-frisket.html) shows how to turn them into a spreadsheet and check the results.
+-   **Sharing knowledge**
 
--   **Mentorship**
+    A lot of what we learn in our day-to-day work never makes it into a textbook. How do we make it easier to share that knowledge with others?
 
-    Bring a story you’re working on to a [one-to-one session](https://datafrosch.fun/mentorship.html). We can help you find the right dataset, make your first map or test whether an AI tool is reliable enough for your reporting.
+-   **Learning together**
 
-[Browse the recordings, guides and newsletters](https://datafrosch.fun/resources.html)
+    Learning rarely happens in a single afternoon. You try something, get stuck, ask a question and try again. How do we help people stay connected throughout that process?
+
+[Visit Data Frosch](https://datafrosch.fun/)
 
 ## Insight
 

@@ -32,7 +32,7 @@
     >
       <a href={mailtoHref(business.contact.subject, business.contact.body)}>
         <span aria-hidden="true">→</span>
-        Contact us
+        Hire us
       </a>
       <a href="#work" class="secondary">
         <span aria-hidden="true">↓</span>
@@ -58,10 +58,10 @@
         </li>
         <li>
           <h3>Data Frosch</h3>
-          <p><b>How do you find a story in a spreadsheet?</b></p>
+          <p><b>How do you learn from people you’ve never met?</b></p>
           <p>
-            We run a community where journalists bring the data they’re working with, learn from each other and
-            follow leads together.
+            Journalists across Europe face many of the same problems, often working in isolation. With Data Frosch,
+            we’re exploring how to bring them together to share what they know.
           </p>
           <p><a href="/projects/#data-frosch">Explore Data Frosch <span aria-hidden="true">→</span></a></p>
         </li>

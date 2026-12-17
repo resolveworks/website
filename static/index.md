@@ -7,7 +7,7 @@ description: "Open software and data engineering: AI agents, interfaces for work
 
 We take on the part that isn't: hard software and data problems for organizations doing work that matters.
 
-[Contact us](mailto:hello@resolve.works?subject=Up%20for%20a%20coffee%3F&body=Hi%20Ada%20and%20Johan%2C%0A%0AWe're%20curious%20about%20how%20you%20could%20help%20us%20with%20our%20current%20challenge.%0A%0A...%0A%0ABest%20regards%2C%0A...) [See our work](https://resolve.works/#work)
+[Hire us](mailto:hello@resolve.works?subject=Up%20for%20a%20coffee%3F&body=Hi%20Ada%20and%20Johan%2C%0A%0AWe're%20curious%20about%20how%20you%20could%20help%20us%20with%20our%20current%20challenge.%0A%0A...%0A%0ABest%20regards%2C%0A...) [See our work](https://resolve.works/#work)
 
 ## Resolve is a small research and development unit in the mountains of Austria.
 
@@ -23,9 +23,9 @@ We take on the part that isn't: hard software and data problems for organization
 
 -   **Data Frosch**
 
-    **How do you find a story in a spreadsheet?**
+    **How do you learn from people you’ve never met?**
 
-    We run a community where journalists bring the data they’re working with, learn from each other and follow leads together.
+    Journalists across Europe face many of the same problems, often working in isolation. With Data Frosch, we’re exploring how to bring them together to share what they know.
 
     [Explore Data Frosch](https://resolve.works/projects/#data-frosch)
 
