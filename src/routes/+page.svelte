@@ -41,7 +41,7 @@
     </Hero>
 
     <section id="work" class="section section-dark">
-      <h2>Resolve. A small R&amp;D unit in the mountains of Austria.</h2>
+      <h2>A small R&amp;D unit in the mountains of Austria.</h2>
       <Features columns={2}>
         <li>
           <h3>EveryPolitician</h3>
@@ -66,13 +66,12 @@
     </section>
 
     <section class="section section-light">
-      <h2>About us</h2>
+      <h2>It’s about people.</h2>
       <About />
     </section>
 
     <section class="section section-light">
-      <h2>Writing &amp; speaking</h2>
-      <p>We think in public — essays on this site, talks at conferences and meetups.</p>
+      <h2>We think in public.</h2>
       <div class="writing-speaking">
         <div>
           <h3>Latest articles</h3>

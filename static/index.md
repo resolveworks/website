@@ -9,7 +9,7 @@ We take on the part that isn't: hard software and data problems for organization
 
 [Hire us](mailto:hello@resolve.works?subject=Up%20for%20a%20coffee%3F&body=Hi%20Ada%20and%20Johan%2C%0A%0AWe're%20curious%20about%20how%20you%20could%20help%20us%20with%20our%20current%20challenge.%0A%0A...%0A%0ABest%20regards%2C%0A...) [See our work](https://resolve.works/#work)
 
-## Resolve. A small R&D unit in the mountains of Austria.
+## A small R&D unit in the mountains of Austria.
 
 -   **EveryPolitician**
 
@@ -29,7 +29,7 @@ We take on the part that isn't: hard software and data problems for organization
 
 [All projects](https://resolve.works/projects/)
 
-## About us
+## It’s about people.
 
 -   ![Ada Homolova](https://resolve.works/ada.webp)**Ada Homolova**
 
@@ -45,9 +45,7 @@ We take on the part that isn't: hard software and data problems for organization
 
 [Meet the team](https://resolve.works/team/) · [hello@resolve.works](mailto:hello@resolve.works)
 
-## Writing & speaking
-
-We think in public — essays on this site, talks at conferences and meetups.
+## We think in public.
 
 ### Latest articles
 
