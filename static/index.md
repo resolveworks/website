@@ -31,13 +31,13 @@ Together with the people doing work that matters.
 
 ## It’s about people.
 
--   ![Ada Homolova](https://resolve.works/ada.webp)**Ada Homolova**
-
-    **Data journalist and trainer**
-
 -   ![Johan Schuijt](https://resolve.works/avatar.webp)**Johan Schuijt**
 
     **Research and development engineer**
+
+-   ![Ada Homolova](https://resolve.works/ada.webp)**Ada Homolova**
+
+    **Data journalist and trainer**
 
 [Meet the team](https://resolve.works/people/) · [hello@resolve.works](mailto:hello@resolve.works)
 
