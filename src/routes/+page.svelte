@@ -55,10 +55,10 @@
         </li>
         <li>
           <h3>Data Frosch</h3>
-          <p><b>How do you learn from people you’ve never met?</b></p>
+          <p><b>Sharing the joys of working with data</b></p>
           <p>
-            Journalists across Europe face many of the same problems, often working in isolation. With Data Frosch,
-            we’re exploring how to bring them together to share what they know.
+            Data Frosch is a community where data journalists and other data specialists learn from each other.
+            We publish a monthly newsletter and offer regular, free online training.
           </p>
           <p><a href="/projects/#data-frosch">Explore Data Frosch <span aria-hidden="true">→</span></a></p>
         </li>

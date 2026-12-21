@@ -21,9 +21,9 @@ Together with the people doing work that matters.
 
 -   **Data Frosch**
 
-    **How do you learn from people you’ve never met?**
+    **Sharing the joys of working with data**
 
-    Journalists across Europe face many of the same problems, often working in isolation. With Data Frosch, we’re exploring how to bring them together to share what they know.
+    Data Frosch is a community where data journalists and other data specialists learn from each other. We publish a monthly newsletter and offer regular, free online training.
 
     [Explore Data Frosch](https://resolve.works/projects/#data-frosch)
 

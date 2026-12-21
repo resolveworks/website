@@ -29,21 +29,19 @@ Who was in office when a contract was signed? Today’s list of ministers won’
 
 ## Data Frosch
 
-Being the only person in a newsroom who works with data can be a lonely affair. Working freelance, even more so. Sometimes what you need is someone to look over your shoulder and tell you that, yes, that number does look a little strange.
+Data Frosch helps journalists and data specialists tell stories with data. We teach the practical skills that get you from a question to a story: finding and cleaning datasets, building charts that make your findings clear, and knowing when code or AI tools can help.
 
-Data Frosch brings together journalists who might otherwise never meet. We’re exploring how technology can help them learn from each other.
+-   **The Pond community**
 
--   **Meeting people**
+    The Pond is a place to ask the questions you’d normally ask the person at the next desk. Bring a strange-looking number or a chart you’re not sure about, and learn how others would approach it.
 
-    Some of the most useful conversations happen around the coffee machine. How do you make room for those conversations when everyone works somewhere else?
+-   **Free online resources and training**
 
--   **Sharing knowledge**
+    Join a free online training session or explore resources at your own pace. We also send a monthly newsletter with things worth reading and trying.
 
-    A lot of what we learn in our day-to-day work never makes it into a textbook. How do we make it easier to share that knowledge with others?
+-   **1:1 mentoring**
 
--   **Learning together**
-
-    Learning rarely happens in a single afternoon. You try something, get stuck, ask a question and try again. How do we help people stay connected throughout that process?
+    Bring a project you’re working on or a skill you want to get better at. We’ll work through it with you, whether you’re figuring out what to ask of a dataset or deciding how to show what you found.
 
 [Visit Data Frosch](https://datafrosch.fun/)
 
