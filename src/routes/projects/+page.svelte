@@ -85,34 +85,30 @@
     <section id="data-frosch" class="section section-light">
       <h2>Data Frosch</h2>
       <p>
-        Being the only person in a newsroom who works with data can be a lonely affair. Working freelance, even
-        more so. Sometimes what you need is someone to look over your shoulder and tell you that, yes, that number
-        does look a little strange.
-      </p>
-      <p>
-        Data Frosch brings together journalists who might otherwise never meet. We’re exploring how technology can
-        help them learn from each other.
+        Data Frosch helps journalists and data specialists tell stories with data. We teach the practical skills
+        that get you from a question to a story: finding and cleaning datasets, building charts that make your
+        findings clear, and knowing when code or AI tools can help.
       </p>
       <Features columns={3}>
         <li>
-          <h3>Meeting people</h3>
+          <h3>The Pond community</h3>
           <p>
-            Some of the most useful conversations happen around the coffee machine. How do you make room for those
-            conversations when everyone works somewhere else?
+            The Pond is a place to ask the questions you’d normally ask the person at the next desk. Bring a
+            strange-looking number or a chart you’re not sure about, and learn how others would approach it.
           </p>
         </li>
         <li>
-          <h3>Sharing knowledge</h3>
+          <h3>Free online resources and training</h3>
           <p>
-            A lot of what we learn in our day-to-day work never makes it into a textbook. How do we make it easier
-            to share that knowledge with others?
+            Join a free online training session or explore resources at your own pace. We also send a monthly
+            newsletter with things worth reading and trying.
           </p>
         </li>
         <li>
-          <h3>Learning together</h3>
+          <h3>1:1 mentoring</h3>
           <p>
-            Learning rarely happens in a single afternoon. You try something, get stuck, ask a question and try again.
-            How do we help people stay connected throughout that process?
+            Bring a project you’re working on or a skill you want to get better at. We’ll work through it with
+            you, whether you’re figuring out what to ask of a dataset or deciding how to show what you found.
           </p>
         </li>
       </Features>
