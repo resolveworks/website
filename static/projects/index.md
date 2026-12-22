@@ -67,7 +67,7 @@ Insight started in the newsroom at Follow the Money. Today, we’re exploring ho
 
 Insight is an ongoing research project.
 
-[Follow Insight on GitHub](https://github.com/resolveworks/insight)
+[Explore Insight](https://useinsight.eu/)  ·  [GitHub](https://github.com/resolveworks/insight)
 
 -   **Pathfinder**
 
@@ -77,7 +77,7 @@ Insight is an ongoing research project.
 
     Bring your own search engine and language models. You can even change your mind halfway through a conversation.
 
-    [Get Pathfinder for Android](https://usepathfinder.eu/)
+    [Get Pathfinder for Android](https://usepathfinder.eu/)  ·  [GitHub](https://github.com/resolveworks/pathfinder)
 
 -   **Memex**
 
@@ -89,7 +89,7 @@ Insight is an ongoing research project.
 
     Keep it to yourself, share it with other people, or give your AI agent the link.
 
-    [Try Memex](https://usememex.eu/)
+    [Try Memex](https://usememex.eu/)  ·  [GitHub](https://github.com/resolveworks/memex)
 
 -   **Scribe**
 

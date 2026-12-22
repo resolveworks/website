@@ -22,6 +22,15 @@
   ogImage={`${SITE_URL}/og/projects.png`}
 />
 
+{#snippet projectLinks(name, label)}
+  {@const slug = name.toLowerCase()}
+  <p>
+    <a href="https://use{slug}.eu/">{label} <span aria-hidden="true">↗</span></a>
+    &nbsp;·&nbsp;
+    <a href="https://github.com/resolveworks/{slug}" aria-label="{name} on GitHub">GitHub <span aria-hidden="true">↗</span></a>
+  </p>
+{/snippet}
+
 <div class="projects-page">
   <div class="visualization-container">
     <Visualization embeddingsKey="projects" />
@@ -144,9 +153,7 @@
         </li>
       </Features>
       <p>Insight is an ongoing research project.</p>
-      <p>
-        <a href="https://github.com/resolveworks/insight">Follow Insight on GitHub <span aria-hidden="true">↗</span></a>
-      </p>
+      {@render projectLinks('Insight', 'Explore Insight')}
     </section>
 
     <section class="section section-light">
@@ -162,7 +169,7 @@
             Bring your own search engine and language models. You can even change your mind halfway through a
             conversation.
           </p>
-          <p><a href="https://usepathfinder.eu/">Get Pathfinder for Android <span aria-hidden="true">↗</span></a></p>
+          {@render projectLinks('Pathfinder', 'Get Pathfinder for Android')}
         </li>
         <li id="memex">
           <h2>Memex</h2>
@@ -176,7 +183,7 @@
             the answer, it can remember the question.
           </p>
           <p>Keep it to yourself, share it with other people, or give your AI agent the link.</p>
-          <p><a href="https://usememex.eu/">Try Memex <span aria-hidden="true">↗</span></a></p>
+          {@render projectLinks('Memex', 'Try Memex')}
         </li>
         <li id="scribe">
           <h2>Scribe</h2>
