@@ -21,9 +21,9 @@ Together with the people doing work that matters.
 
 -   **Data Frosch**
 
-    **Sharing the joys of working with data**
+    **Knowledge is for sharing.**
 
-    Data Frosch is a community where data journalists and other data specialists learn from each other. We publish a monthly newsletter and offer regular, free online training.
+    We like working with data. We also like talking to people about how they work with data. With Data Frosch, we share what we know, learn from others and make that knowledge freely available to everyone.
 
     [Explore Data Frosch](https://resolve.works/projects/#data-frosch)
 

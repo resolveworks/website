@@ -29,19 +29,19 @@ Who was in office when a contract was signed? Today’s list of ministers won’
 
 ## Data Frosch
 
-Data Frosch helps journalists and data specialists tell stories with data. We teach the practical skills that get you from a question to a story: finding and cleaning datasets, building charts that make your findings clear, and knowing when code or AI tools can help.
+With Data Frosch, we share what we’ve learned about telling stories with data, from finding and cleaning datasets to building charts that make the findings clear.
 
--   **The Pond community**
+-   **Sharing what we know**
 
-    The Pond is a place to ask the questions you’d normally ask the person at the next desk. Bring a strange-looking number or a chart you’re not sure about, and learn how others would approach it.
+    Much of what we know about working with data comes from doing it. We turn that experience into practical training and educational resources, freely available to anyone who wants to learn.
 
--   **Free online resources and training**
+-   **Learning from others**
 
-    Join a free online training session or explore resources at your own pace. We also send a monthly newsletter with things worth reading and trying.
+    There are a lot of clever people out there solving problems we haven’t even thought of. We seek them out and share what we discover.
 
--   **1:1 mentoring**
+-   **Bringing people together**
 
-    Bring a project you’re working on or a skill you want to get better at. We’ll work through it with you, whether you’re figuring out what to ask of a dataset or deciding how to show what you found.
+    Sometimes the most interesting part of a training session is the conversation afterwards. We built The Pond to give those conversations a place to continue.
 
 [Visit Data Frosch](https://datafrosch.fun/)
 

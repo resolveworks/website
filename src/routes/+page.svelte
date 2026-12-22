@@ -55,10 +55,10 @@
         </li>
         <li>
           <h3>Data Frosch</h3>
-          <p><b>Sharing the joys of working with data</b></p>
+          <p><b>Knowledge is for sharing.</b></p>
           <p>
-            Data Frosch is a community where data journalists and other data specialists learn from each other.
-            We publish a monthly newsletter and offer regular, free online training.
+            We like working with data. We also like talking to people about how they work with data. With Data
+            Frosch, we share what we know, learn from others and make that knowledge freely available to everyone.
           </p>
           <p><a href="/projects/#data-frosch">Explore Data Frosch <span aria-hidden="true">→</span></a></p>
         </li>
